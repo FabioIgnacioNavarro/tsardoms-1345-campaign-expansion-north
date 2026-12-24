@@ -1,10 +1,10 @@
-# AGENTS.md — Tsardoms 3.0 North Extension Submod
+# AGENTS.md — Tsardoms 1345: Campaign Expansion North
 
 Guía operativa para agentes de IA que modifiquen o depuren este submod.
 
 ## 1. Arquitectura y rutas
 
-- **Repositorio (overlay + scripts):** `D:\NachoRepositorios\tsardoms-north-submod`
+- **Repositorio (overlay + scripts):** `D:\Games\tsardoms-1345-campaign-expansion-north`
 - **Instalación viva del juego:** `D:\Games\Medieval II - Total War`
 - **Mod base destino:** `D:\Games\Medieval II - Total War\mods\Tsardoms-3.0`
 - **Mod fuente de referencia:** `D:\Games\Medieval II - Total War\mods\Fall_of_Constantinople_2.0`
@@ -39,6 +39,7 @@ Guía operativa para agentes de IA que modifiquen o depuren este submod.
 ## 4. Documentación de contexto
 
 - Leer `docs/HANDOFF_EXTENSION_NORTE_Y_UNIDADES.md` para conocer el estado histórico de la Fase 1 (extensión del mapa al norte, personajes 1345, títulos, estandartes) y la Fase 2 (importación de unidades FoC 2.0 y facciones con M2EX).
+- Para manipular texturas, retratos, banners o modelos de campaña y batalla, leer y seguir siempre la skill `.agents/skills/mtw2-textures-and-models/SKILL.md` (incluye la obligación de mostrar una vista previa `.png` en la respuesta).
 
 ## 5. Convenciones de respuesta y validación
 

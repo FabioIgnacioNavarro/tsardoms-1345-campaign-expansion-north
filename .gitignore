@@ -16,6 +16,7 @@ overlay/eopData/eopScriptsexpandedDiplomacyList.lua
 
 # Local-only backups or archives
 _backup_*/
+previews/
 *.zip
 *.7z
 *.rar
