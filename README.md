@@ -7,6 +7,7 @@ Este repositorio utiliza el esquema de **overlay + scripts**: no incluye los ~12
 - `tools/` — Scripts de construcción, parcheo y sincronización (`sync_overlay.py`).
 - `overlay/` — Espejo exacto de los archivos modificados y añadidos respecto a `mods/Tsardoms-3.0/`.
 - `docs/` — Documentación y notas de traspaso (`HANDOFF_EXTENSION_NORTE_Y_UNIDADES.md`).
+- `CHANGELOG.md` — Historial cronológico de cambios del submod.
 - `.agents/skills/` — Skills operativas del repositorio (texturas/modelos de campaña y batalla, etc.).
 - `AGENTS.md` — Guía operativa para agentes de IA que trabajen en este proyecto.
 

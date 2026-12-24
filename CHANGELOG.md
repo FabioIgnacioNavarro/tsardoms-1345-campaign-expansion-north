@@ -1,0 +1,50 @@
+# Changelog — Tsardoms 1345: Campaign Expansion North
+
+Registro cronológico de cambios del submod para **Medieval II: Total War (`Tsardoms-3.0` / `M2EX`)**.
+
+## [2026-12-24] — Repositorio, Skill de texturas y documentación
+- Inicializado repositorio independiente en modo **overlay + scripts** en `D:\Games\tsardoms-1345-campaign-expansion-north` y publicado en GitHub (`main`).
+- Añadido `tools/sync_overlay.py` (`status`, `export`, `export --add`, `deploy --clean-cache`) con 141 archivos en `overlay/` (`58,94 MB`).
+- Añadido `AGENTS.md` con rutas, flujo de Git/sincronización y reglas técnicas de Medieval II / M2EX / EOP.
+- Añadida skill `.agents/skills/mtw2-textures-and-models/SKILL.md` documentando manipulación de texturas/modelos de campaña y batalla con salida obligatoria en `.png`.
+- Creado `CHANGELOG.md` y actualizado `docs/HANDOFF_EXTENSION_NORTE_Y_UNIDADES.md` al estado real del proyecto.
+
+## [2026-12-22] — Facción #32: Reino de Polonia (`poland`) + arte 1345 + landmarks
+- **Prueba `M2EX` >31 facciones (`tools/add_poland_faction.py`):**
+  - Añadida la facción jugable `poland` (Reino de Polonia) como facción **#32**, confirmando soporte para más de 31 facciones en `M2EX`.
+- **Logotipos, sprites UI y edificios de Cracovia (`tools/finish_poland_assets.py`):**
+  - Registrados sprites de logo de Polonia en `data/ui/shared.sd` y `data/ui/strategy.sd`.
+  - Portados 4 edificios históricos de 1345 para Cracovia desde FoC 2.0: `vawel_castle`, `florians_gate`, `saint_marys_basilica`, `sukiennice`.
+- **Política de asentamientos polaca (`tools/port_poland_policy.py`):**
+  - Portada `poland_settlement_policy` desde FoC 2.0 con sus 17 iconos `#northern_european_poland_*.tga`, textos en español (fallback inglés) y `core_poland` en `Krakow_Region` y `Pilzno_Region`.
+  - Registrada tabla de catálogo en `eopData/eopScripts/FactionCatalogueTables.lua` y ajustes en `data/descr_ex.txt`.
+- **Rondas de corrección y pulido de Polonia (`fix_poland_issues.py`, `fix_poland_round2.py`–`round6.py`):**
+  - **Ronda 2:** nombre de región `Pequeña Polonia`, agentes polacos con nombres/rasgos/coordenadas propias, reclutamiento de Polonia en `export_descr_buildings.txt` y `export_descr_unit.txt`.
+  - **Ronda 3:** texturas de Cracovia (`krakow.tga/.dds`, `mariacka.tga/.dds`), iconos de edificios en `eastern_european`, color de facción carmesí/blanco (`190,25,30` / `240,240,240`), limpieza de artefactos en `FACTION_LOGO_POLAND`, unidad `Polish Feudal Knights` (`Caballeros polacos`).
+  - **Ronda 4:** reemplazado `mariacka.tga.dds` corrupto por DDS DXT5 válido; añadido `6 poland` a `polish_knights_ug1` en `battle_models.modeldb` (texturas + attachments); tarjetas UI de `Polish_Knights` y `Polish_Feudal_Knights`; diferenciación entre `Caballeros polacos` y `Caballeros polacos mercenarios`; nombres limpios en `data/text/names.txt`.
+  - **Ronda 5:** corregidos saltos de línea literales `\n` en `export_units.txt` y portados modelos de Polonia desde FoC (`pol_captain.tga`).
+  - **Ronda 6:** eliminado general rebelde duplicado `Zdenek_13` en Sandomierz, corregido título duplicado `Rey Rey Spycimir` (`%S` en `expanded.txt`), renombrado `Stanislaw Sandomierski` y portado auxiliar `crown_king_of_poland`.
+- **Banners, DDS y texturas de campaña estilo 1345 (`polish_banner_and_textures.py`, `apply_poland_dxt5_and_textures.py`, `craft_polish_textures_from_foc.py`):**
+  - `#banner_symbol_poland.dds` y `_rebels.dds` generados en `128×128 A8R8G8B8` con 8 mipmaps y `.cas` en minúsculas en `descr_sm_factions.txt`.
+  - Cuadrante inferior derecho de `data/banners/symbols4.tga` (`standard_index 15`) actualizado con escudo circular carmesí y águila Piast.
+  - Limpiado borde cuadrado de `FACTION_LOGO_POLAND` en `stratpage_02.tga` en las 7 culturas.
+  - Texturas `512×512` RGBA TGA sin comprimir de líder, heredero y noble (`pol_general_5_leader_ts.tga`, `pol_general_4_heir_ts.tga`, `pol_general_3_noble_ts.tga`) creadas sobre bases nativas de `Tsardoms-3.0` (Bohemia) para UV exacto.
+  - Texturas de batalla `pol_northern_flag.texture` y `pol_northern_officer.texture` añadidas en `data/unit_models/_units/poland/textures/`.
+- **Landmarks y evento de Borgoña (`tools/apply_landmarks_and_burgundy.py`):**
+  - Añadidos landmarks históricos (Praga, Cracovia, Kiev, Cilli) y evento `MARY_OF_BURGUNDY_RISING` / `BURGUNDIAN_UNITS 1` desde FoC 2.0.
+
+## [2026-12-21 / 2026-12-22] — Fase 2A: Importación de unidades FoC 2.0 y reclutamiento
+- **Importación de unidades (`tools/import_foc_units.py`):**
+  - Importadas 38 unidades de combate desde `Fall_of_Constantinople_2.0` (monturas, proyectiles, bloques de `battle_models.modeldb` con conteo exacto de cabecera, `.mesh`/`.texture`/`.spr`, textos en `export_units.txt` y tarjetas UI).
+- **Reclutamiento y mercenarios (`tools/wire_foc_recruitment.py`):**
+  - Añadidos `hidden_resources` (`buda`, `cilli`, `ferrara`, `core_kiev`) en `descr_regions.txt`.
+  - Vinculadas reglas `recruit_pool` y condición `GOTHIC_ARMOR` en `export_descr_buildings.txt`.
+  - Añadidas regiones norteñas y pools mercenarios husitas y de la estepa en `descr_mercenaries.txt`.
+
+## [2026-12-19 / 2026-12-21] — Fase 1: Extensión Norte del mapa, historia, títulos y arte
+- Todo automatizado de forma idempotente en `tools/extend_tsardoms_north.py`:
+  - **Mapa y orografía:** extensión de 21 filas en `map_regions.tga` (`396×330`) y 42 filas en mapas HD (`793×661`), corredor del Dniéper navegable y 13 regiones nuevas (`Prague`, `Opava`, `Nurnberg`, `Krakow`, `Pilzno`/Sandomierz, `Lwow`, `Krzemieniec`/Volinia, `Kyiv`, `Urach`, `Cherkasy`, `Cremnicia`, `Heidelberg`, `Frankfurt`).
+  - **Personajes 1345, biografías y retratos:** 11 personajes históricos, biografías en `export_vnvs.txt` y `export_descr_character_traits.txt`, retratos `69×96` de `Johann_II_Hohenzollern` y `Rudolf_II_Wittelsbach`, y modelo Hohenzollern (`wur_general_3_noble_5_Hohenzolern_ts.tga`).
+  - **Fuertes, guarniciones y renombrados:** fuertes alemanes/húngaros/polacos, `Worms`, `Frankenstein`, `Schaffhausen` deduplicado, brujas en `campaign_script.txt` y guarniciones rebeldes.
+  - **Títulos, EOP y estandartes:** títulos de FoC en español + `count_palatine_of_rhine`, `prince_elector_palatine`, `reichsschultheiss_of_frankfurt` (`41×41`, `50×50`, `64×64`), `ancmap2.lua`, `titlesList.lua`, `symbols27.tga` y `Banners.lua`.
+  - **Universidades y textos:** `charles_university`, `jagiellonian_university`, limpieza de líneas partidas en `export_units.txt` y `historic_events.txt`, alcance de `Burg Crossbowmen` (`160 → 120`).
