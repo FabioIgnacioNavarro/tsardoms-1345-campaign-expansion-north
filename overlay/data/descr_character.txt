@@ -457,7 +457,7 @@ strat_model		hun_general
 strat_model		boh_general_3_noble_5_Podiebrad											  
 strat_model		jan_zizka
 strat_model		hussite_general
-battle_model	hun_general
+battle_model	pol_general
 battle_equip	gladius, chainmail shirt helmet and rectangular shield
 
 

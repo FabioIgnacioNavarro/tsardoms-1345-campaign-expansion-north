@@ -29822,6 +29822,8 @@ monitor_event FactionTurnStart FactionIsLocal
 	change_battle_model hungary heir eur_heir
 	change_battle_model bohemia leader hun_king
 	change_battle_model bohemia heir eur_heir
+	change_battle_model poland leader hun_king
+	change_battle_model poland heir eur_heir
 	change_battle_model croatia leader hun_king
 	change_battle_model croatia heir eur_heir
 	change_battle_model bosnia leader bsn_king
@@ -29868,6 +29870,8 @@ monitor_event FactionTurnStart FactionIsLocal
 	change_battle_model trinacria heir eur_heir
 	change_battle_model bohemia leader hun_king
 	change_battle_model bohemia heir eur_heir
+	change_battle_model poland leader hun_king
+	change_battle_model poland heir eur_heir
 	change_battle_model austria leader hun_king
 	change_battle_model austria heir eur_heir
 	change_battle_model bavaria leader hun_king
@@ -30048,6 +30052,19 @@ monitor_event BecomesFactionLeader FactionType bohemia
 end_monitor
 monitor_event BecomesFactionHeir FactionType bohemia
 	change_battle_model bohemia heir eur_heir
+end_monitor
+
+monitor_event BecomesFactionLeader FactionType poland
+	change_battle_model poland leader hun_king
+end_monitor
+monitor_event BecomesFactionHeir FactionType poland
+	change_battle_model poland heir eur_heir
+end_monitor
+
+monitor_event FactionTurnStart FactionType poland
+	change_battle_model poland leader hun_king
+	change_battle_model poland heir eur_heir
+	terminate_monitor
 end_monitor
 
 monitor_event BecomesFactionLeader FactionType austria

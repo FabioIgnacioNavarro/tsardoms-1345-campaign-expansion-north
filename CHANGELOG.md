@@ -2,6 +2,16 @@
 
 Registro cronológico de cambios del submod para **Medieval II: Total War (`Tsardoms-3.0` / `M2EX`)**.
 
+## [2026-12-24] — Rey, Heredero y General polacos en batalla + mejoras FoC 2.0
+- **Rey (`hun_king`) y Heredero (`eur_heir`) polacos (`tools/craft_poland_royal_battle_textures.py`):**
+  - Añadidas entradas `6 poland` en `battle_models.modeldb` y monitores `ROYAL BATTLE MODELS` en `campaign_script.txt` (`change_battle_model poland leader hun_king` / `heir eur_heir`).
+  - Creadas texturas propias `pol_king.texture`, `pol_king_att.texture`, `pol_heir.texture` y `pol_heir_att.texture` (capas y tabardos carmesí con Águila Piast, 5 escudos y 4 paños polacos/lituanos sin flecha de Lis).
+- **General polaco 1345 (`pol_general`, `tools/craft_pol_general_knight.py`):**
+  - Creado bloque propio `11 pol_general` (`985 → 986`) sobre `polish_knights_ug1_lod0.mesh` (bacinete 1345, sin sallet ni bug de rodilla) con `pol_general_knight.texture` usando únicamente heráldica principal Piast y Lituania (Águila Piast, Cruz Jagellón y Vytis).
+  - Asignado `battle_model pol_general` a `faction poland` en `descr_character.txt` (y `hun_captain` con base bohemia).
+- **Mejoras de armadura de FoC 2.0 conectadas:**
+  - Enlazadas las texturas/attachments polacos existentes en `battle_models.modeldb` para `burg_spearmen_ug1/ug2`, `burg_halberdiers_ug1`, `pavise_spearmen_ug1`, `austrian_heavy_crossbowmen_ug1`, `pavise_crossbowmen_ug1`, `mounted_sergeants_ug1` y `austrian_bodyguard_ug2`.
+
 ## [2026-12-24] — Banderín a cuadrículas, oficial lituano restaurado y cobertura `6 poland` completa
 - **Caballeros feudales polacos (`polish_feudal_knights_ug1.texture`):**
   - Reemplazado el banderín rojo de la flecha de Lis por el banderín rojiblanco a cuadrículas (cabeza de toro coronada) de los caballeros polacos mercenarios para mayor variedad heráldica.

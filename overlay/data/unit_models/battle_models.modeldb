@@ -1,4 +1,4 @@
-22 serialization::archive 3 0 0 0 0 985 0 0
+22 serialization::archive 3 0 0 0 0 986 0 0
 5 blank 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 24 mount_royal_barded_horse 
 1 1 
@@ -5899,9 +5899,9 @@
 74 unit_models/_units/hungary/textures/hungarian_bodyguard_ug1_normal.texture 
 41 unit_sprites/slave_hun_captain_sprite.spr 
 6 poland
-67 unit_models/_units/hungary/textures/hungarian_bodyguard_ug1.texture 
+66 unit_models/_units/bohemia/textures/bohemian_bodyguard_ug1.texture 
 74 unit_models/_units/hungary/textures/hungarian_bodyguard_ug1_normal.texture 
-43 unit_sprites/hungary_hun_captain_sprite.spr 
+50 unit_sprites/shadow_hungary_hun_captain_sprite.spr 
 6
 7 hungary 
 74 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att.texture 
@@ -5919,7 +5919,7 @@
 74 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att.texture 
 81 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att_normal.texture 0
 6 poland
-74 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att.texture 
+73 unit_models/_units/bohemia/attachments/bohemian_bodyguard_ug1_att.texture 
 81 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att_normal.texture 0 
 4 
 4 None 
@@ -27818,7 +27818,7 @@
 73 unit_models/_units/croatia/attachments/croatian_sergeants_ug1_att.texture 
 81 unit_models/_units/hungary/attachments/hungarian_sergeants_ug1_att_normal.texture 0
 6 poland 
-73 unit_models/_units/bohemia/attachments/bohemian_sergeants_ug1_att.texture 
+70 unit_models/_units/poland/attachments/polish_sergeants_ug1_att.texture 
 81 unit_models/_units/hungary/attachments/hungarian_sergeants_ug1_att_normal.texture 0  
 1 
 5 horse 
@@ -34098,7 +34098,7 @@
 63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
 70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
 6 poland 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
+66 unit_models/_Units/poland/attachments/burg_militia_ug1_att.texture 
 70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0 
 1 
 4 None 
@@ -34334,7 +34334,7 @@
 65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
 74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 poland 
-67 unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture 
+66 unit_models/_Units/poland/attachments/burg_militia_ug1_att.texture 
 74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0 
 1 
 4 None 
@@ -34529,7 +34529,7 @@
 74 unit_models/_Units/slave/attachments/rebel_pavise_spearmen_ug1_att.texture 
 86 unit_models/_Units/austria/attachments/austrian_pavise_spearmen_ug1_att_normal.texture 0
 6 poland 
-79 unit_models/_Units/bohemia/attachments/bohemian_pavise_spearmen_ug1_att.texture 
+76 unit_models/_Units/poland/attachments/polish_pavise_spearmen_ug1_att.texture 
 86 unit_models/_Units/austria/attachments/austrian_pavise_spearmen_ug1_att_normal.texture 0  
 1 
 4 None 
@@ -35081,7 +35081,7 @@
 75 unit_models/_Units/austria/textures/dienstleute_infantry_ug1_normal.texture 
 62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr
 6 poland 
-68 unit_models/_Units/austria/textures/dienstleute_infantry_ug1.texture 
+64 unit_models/_Units/poland/textures/heavy_crossbowmen_ug1.texture 
 75 unit_models/_Units/austria/textures/dienstleute_infantry_ug1_normal.texture 
 62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr  
 5
@@ -35199,7 +35199,7 @@
 78 unit_models/_Units/austria/textures/austrian_pavise_crossbowmen_normal.texture 
 48 unit_sprites/slave_pavise_crossbowmen_sprite.spr
 6 poland 
-71 unit_models/_Units/bohemia/textures/bohemian_pavise_crossbowmen.texture 
+68 unit_models/_Units/poland/textures/polish_pavise_crossbowmen.texture 
 78 unit_models/_Units/austria/textures/austrian_pavise_crossbowmen_normal.texture 
 50 unit_sprites/austria_pavise_crossbowmen_sprite.spr 
 7
@@ -35222,7 +35222,7 @@
 74 unit_models/_Units/slave/attachments/rebel_pavise_crossbow_ug1_att.texture 
 86 unit_models/_Units/austria/attachments/austrian_pavise_crossbow_ug1_att_normal.texture 0
 6 poland 
-79 unit_models/_Units/bohemia/attachments/bohemian_pavise_crossbow_ug1_att.texture 
+76 unit_models/_Units/poland/attachments/polish_pavise_crossbow_ug1_att.texture 
 86 unit_models/_Units/austria/attachments/austrian_pavise_crossbow_ug1_att_normal.texture 0  
 1 
 4 None 
@@ -35598,7 +35598,7 @@
 71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug1_sprite.spr
 6 poland 
-64 unit_models/_Units/bohemia/textures/burg_halberdiers_ug1.texture 
+63 unit_models/_Units/poland/textures/burg_halberdiers_ug1.texture 
 71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug1_sprite.spr  
 32
@@ -39180,7 +39180,7 @@
 68 unit_models/_Units/slave/attachments/rebel_bodyguard_ug2_att.texture 
 80 unit_models/_Units/austria/attachments/austrian_bodyguard_ug2_att_normal.texture 0
 6 poland 
-73 unit_models/_Units/bohemia/attachments/bohemian_bodyguard_ug2_att.texture 
+70 unit_models/_Units/poland/attachments/polish_bodyguard_ug2_att.texture 
 80 unit_models/_Units/austria/attachments/austrian_bodyguard_ug2_att_normal.texture 0 
 1 
 5 horse 
@@ -57225,6 +57225,33 @@
 2 
 18 MTW2_Sword_Primary 14 fs_test_shield 
 16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002 
+11 pol_general 
+1 1 
+53 unit_models/_Units/mercs/polish_knights_ug1_lod0.mesh 6400 
+2
+6 poland 
+61 unit_models/_Units/poland/textures/pol_general_knight.texture 
+67 unit_models/_Units/mercs/textures/polish_knights_ug1_normal.texture 
+47 unit_sprites/merc_polish_knights_ug1_sprite.spr 
+5 slave 
+61 unit_models/_Units/poland/textures/pol_general_knight.texture 
+67 unit_models/_Units/mercs/textures/polish_knights_ug1_normal.texture 
+47 unit_sprites/merc_polish_knights_ug1_sprite.spr 
+2
+6 poland 
+61 unit_models/_Units/poland/textures/pol_general_knight.texture 
+67 unit_models/_Units/mercs/textures/polish_knights_ug1_normal.texture 0 
+5 slave 
+61 unit_models/_Units/poland/textures/pol_general_knight.texture 
+67 unit_models/_Units/mercs/textures/polish_knights_ug1_normal.texture 0 
+1 
+5 horse 
+13 MTWM_HR_Lance 13 MTW2_HR_Sword 
+2 
+21 MTW2_HR_Lance_Primary 14 fs_test_shield 
+2 
+18 MTW2_Sword_Primary 14 fs_test_shield 
+16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002 
 18 polish_knights_ug2 
 1 1 
 53 unit_models/_Units/mercs/polish_knights_ug2_lod0.mesh 6400 
@@ -58440,7 +58467,7 @@
 8 hun_king 
 1 1 
 46 unit_models/_units/eur_king/hun_king_lod0.mesh 6400 
-6
+7
 7 hungary 
 53 unit_models/_units/eur_king/textures/hun_king.texture 
 60 unit_models/_units/eur_king/textures/hun_king_normal.texture 0 
@@ -58458,8 +58485,12 @@
 60 unit_models/_units/eur_king/textures/hun_king_normal.texture 0  
 7 croatia 
 53 unit_models/_units/eur_king/textures/cro_king.texture 
-60 unit_models/_units/eur_king/textures/hun_king_normal.texture 0 
-6
+60 unit_models/_units/eur_king/textures/hun_king_normal.texture 0
+6 poland 
+51 unit_models/_Units/poland/textures/pol_king.texture 
+60 unit_models/_units/eur_king/textures/hun_king_normal.texture 
+0  
+7
 7 hungary 
 60 unit_models/_units/eur_king/attachments/hun_king_att.texture 
 55 unit_models/_units/eur_king/attachments/normal1.texture 0 
@@ -58477,7 +58508,10 @@
 55 unit_models/_units/eur_king/attachments/normal1.texture 0 
 7 croatia 
 60 unit_models/_units/eur_king/attachments/cro_king_att.texture
-55 unit_models/_units/eur_king/attachments/normal1.texture 0 
+55 unit_models/_units/eur_king/attachments/normal1.texture 0
+6 poland 
+58 unit_models/_Units/poland/attachments/pol_king_att.texture 
+55 unit_models/_units/eur_king/attachments/normal1.texture 0  
 4 
 4 None 
 14 MTW2_Swordsman 0 
@@ -58503,7 +58537,7 @@
 8 eur_heir 
 1 1 
 46 unit_models/_units/eur_king/eur_heir_lod0.mesh 6400 
-8 
+9 
 7 hungary 
 53 unit_models/_units/eur_king/textures/hun_heir.texture 
 60 unit_models/_units/eur_king/textures/aus_heir_normal.texture 0 
@@ -58527,8 +58561,12 @@
 60 unit_models/_units/eur_king/textures/eur_heir_normal.texture 0 
 7 bavaria
 53 unit_models/_units/eur_king/textures/bav_heir.texture 
-60 unit_models/_units/eur_king/textures/eur_heir_normal.texture 0 
-8 
+60 unit_models/_units/eur_king/textures/eur_heir_normal.texture 0
+6 poland 
+51 unit_models/_Units/poland/textures/pol_heir.texture 
+60 unit_models/_units/eur_king/textures/aus_heir_normal.texture 
+0  
+9 
 7 hungary 
 60 unit_models/_units/eur_king/attachments/hun_king_att.texture 
 55 unit_models/_units/eur_king/attachments/normal1.texture 0 
@@ -58552,7 +58590,10 @@
 55 unit_models/_units/eur_king/attachments/normal1.texture 0
 7 bavaria
 60 unit_models/_units/eur_king/attachments/bav_heir_att.texture 
-55 unit_models/_units/eur_king/attachments/normal1.texture 0 
+55 unit_models/_units/eur_king/attachments/normal1.texture 0
+6 poland 
+58 unit_models/_Units/poland/attachments/pol_heir_att.texture 
+55 unit_models/_units/eur_king/attachments/normal1.texture 0  
 4 
 4 None 
 14 MTW2_Swordsman 0 
@@ -58676,8 +58717,8 @@
 60 unit_models/_units/croatia/textures/croatian_general.texture 
 68 unit_models/_units/hungary/textures/hungarian_general_normal.texture 0 
 6 poland
-65 unit_models/_Units/austria/textures/austrian_gothic_noble.texture
-70 unit_models/_Units/austria/textures/gothic_armour_noble_normal.texture 0
+54 unit_models/_Units/poland/textures/pol_general.texture
+68 unit_models/_units/hungary/textures/hungarian_general_normal.texture 0
 7
 7 hungary 
 60 unit_models/_units/eur_king/attachments/hun_king_att.texture 
@@ -58698,8 +58739,8 @@
 60 unit_models/_units/eur_king/attachments/cro_king_att.texture 
 55 unit_models/_units/eur_king/attachments/normal1.texture 0 
 6 poland
-65 unit_models/_Units/austria/textures/austrian_gothic_noble.texture
-80 unit_models/_Units/austria/attachments/austrian_bodyguard_ug2_att_normal.texture 0
+61 unit_models/_Units/poland/attachments/pol_general_att.texture
+55 unit_models/_units/eur_king/attachments/normal1.texture 0
 4 
 4 None 
 14 MTW2_Swordsman 0 
