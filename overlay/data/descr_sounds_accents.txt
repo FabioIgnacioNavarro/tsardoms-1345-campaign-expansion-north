@@ -1,0 +1,35 @@
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;
+
+accent English
+
+
+accent Scottish
+
+
+accent French
+    factions rhodes
+
+accent German
+    factions austria, bavaria
+
+accent Mediterranean
+    factions byzantium, kantakouzenos, ragusa, albania, slave
+
+accent East_European
+    factions hungary, croatia, bosnia, serbia, bulgaria, wallachia, moldova, shadow_serbia, bohemia, poland
+
+accent Arabic
+    factions ottoman, aydin, karaman
+
+accent Mongolian
+    factions tatars, timurids
+
+accent Italian
+    factions florence, genoa, milan, venice, papal_states, naples, achaia
+
+accent Spanish
+    factions trinacria
+
+accent Swiss
+    factions switzerland

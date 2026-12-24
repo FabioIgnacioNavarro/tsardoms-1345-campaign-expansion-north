@@ -1,0 +1,1921 @@
+;
+;	Tsardoms alpha 0.1
+;	 mod rebuild, overhaul clean-up
+;	 by dcadastro, 2017-2018
+;
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;; crusade or jihad targets (in the order of preference chosen by the AI) ;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+Rome_Province
+Rome
+	papal_states
+	Roman_Rebels
+	219 217 227
+	core_papal, core_achaia, aor_italy, regional_capital, coastal, crusade, hospitaller_knights_chapter_house
+	5
+	4
+	religions { catholic 92 orthodox 2 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 6 hussite 0 heretic 0 }
+Smyrna_Region
+	Smyrna
+	aydin
+	Greek_Rebels
+	223 223 223
+	core_rhodes, core_achaia, core_turkish, core_byzantine, regional_capital, coastal, jihad, aor_anatolia, hospitaller_knights_chapter_house
+	5
+	1
+	religions { catholic 5 orthodox 50 borthodox 0 sorthodox 0 krstjani 0 islam 42 judaism 3 hussite 0 heretic 0 }
+Brunn_Region
+	Brunn
+	bohemia
+	Margravate_of_Moravia_Rebels
+	172 0 35
+	core_bohemia, regional_capital, mines, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	3
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 10 }		
+Rhodes_Region
+	Rhodes
+	rhodes
+	Greek_Rebels
+	95 75 252
+	core_rhodes, core_achaia, core_byzantine, regional_capital, coastal, jihad, maritime_colony, hospitaller_knights_chapter_house
+	5
+	2
+	religions { catholic 22 orthodox 70 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 8 hussite 0 heretic 0 }
+Constantinople_Region
+	Constantinople
+	byzantium
+	Greek_Rebels
+	72 75 102
+	core_byzantine, core_achaia, core_turkish, regional_capital, coastal, jihad, constantinople, silkroad
+	5
+	20
+	religions { catholic 20 orthodox 61 borthodox 0 sorthodox 0 krstjani 0 islam 7 judaism 8 hussite 0 heretic 4 }
+Zadar_Region
+	Zadar
+	croatia
+	Dalmatian_Rebels
+	54 138 54
+	core_croatia, core_hungary, coastal, hospitaller_knights_chapter_house, core_venice
+	5
+	2
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 2 }
+Lepanto_Region
+	Lepanto
+	naples
+	Greek_Rebels
+	70 68 100
+	core_byzantine, core_achaia, coastal, core_naples, no_pirates
+	5
+	1
+	religions { catholic 20 orthodox 80 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Varna_Region
+	Varna
+	bulgaria
+	Despotate_of_Dobrudzha_Rebels
+	193 157 255
+	core_bulgaria, coastal
+	5
+	3
+	religions { catholic 20 orthodox 15 borthodox 65 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Nesebar_Region
+	Nesebar
+	bulgaria
+	Bulgarian_Rebels
+	245 255 81
+	core_bulgaria, core_byzantine, coastal
+	5
+	3
+	religions { catholic 15 orthodox 30 borthodox 45 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 5 }
+Pegai_Region
+	Pegai
+	byzantium
+	Greek_Rebels
+	55 50 133
+	core_byzantine, core_turkish, coastal, jihad, mines, aor_anatolia, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 100 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Kallipolis_Region
+	Kallipolis
+	byzantium
+	Greek_Rebels
+	136 31 31
+	core_byzantine, core_achaia, core_turkish, coastal, jihad
+	5
+	1
+	religions { catholic 10 orthodox 85 borthodox 0 sorthodox 0 krstjani 0 islam 5 judaism 0 hussite 0 heretic 0 }
+Iznik_Region
+	Iznik
+	ottoman
+	Osmanli_Rebels
+	231 212 49
+	core_turkish, core_achaia, core_byzantine, regional_capital, coastal, jihad, aor_anatolia, silkroad, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 30 borthodox 0 sorthodox 0 krstjani 0 islam 70 judaism 0 hussite 0 heretic 0 }
+Adrianople_Region
+	Adrianople
+	byzantium
+	Greek_Rebels
+	117 193 73
+	core_byzantine, core_turkish, regional_capital, jihad
+	5
+	6
+	religions { catholic 5 orthodox 85 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 5 }
+Tarnovo_Region
+	Tarnovo
+	bulgaria
+	Bulgarian_Rebels
+	209 201 181
+	core_bulgaria, regional_capital, jihad
+	5
+	4
+	religions { catholic 10 orthodox 0 borthodox 85 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 5 }
+Wien_Region
+	Wien
+	austria
+	Austrian_Rebels
+	184 119 125
+	core_austria, regional_capital, river_trade, no_pirates, jihad, mines, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	2
+	religions { catholic 89 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 10 hussite 0 heretic 1 }
+Buda_Region
+	Buda
+	hungary
+	Hungarian_Rebels
+	193 168 190
+	core_hungary, regional_capital, river_trade, no_pirates, mines, jihad, teutonic_knights_chapter_house, hospitaller_knights_chapter_house, buda
+	5
+	2
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 0 }
+Candia_Region
+	Candia
+	venice
+	Cretan_Rebels
+	42 119 125
+	core_venice, core_achaia, core_byzantine, regional_capital, coastal, maritime_colony
+	5
+	6
+	religions { catholic 20 orthodox 80 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Nicosie_Region
+	Nicosie
+	rhodes
+	Kingdom_of_Cyprus_Rebels
+	198 193 238
+	core_byzantine, core_achaia, core_rhodes, regional_capital, coastal, maritime_colony, mines, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	4
+	religions { catholic 22 orthodox 75 borthodox 0 sorthodox 0 krstjani 0 islam 1 judaism 2 hussite 0 heretic 0 }	
+
+;;;;;;;;;;;;;;;;;;;;;;;;;; end of crusade or jihad targets ;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+Pozega_Region
+	Pozega
+	hungary
+	Slavonian_Rebels
+	255 149 255
+	core_hungary, core_croatia
+	5
+	0
+	religions { catholic 88 orthodox 0 borthodox 0 sorthodox 10 krstjani 0 islam 0 judaism 0 hussite 0 heretic 2 }
+Zagreb_Region
+	Zagreb
+	hungary
+	Slavonian_Rebels
+	46 211 46
+	core_hungary, core_croatia, hospitaller_knights_chapter_house
+	5
+	2
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 10 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Bihac_Region
+	Bihac
+	croatia
+	Croatian_Rebels
+	203 8 246
+	core_croatia, core_hungary, core_bosnia
+	5
+	1
+	religions { catholic 93 orthodox 0 borthodox 0 sorthodox 0 krstjani 4 islam 0 judaism 0 hussite 0 heretic 3 }
+Knin_Region
+	Knin
+	croatia
+	Croatian_Rebels
+	28 54 92
+	core_croatia, core_hungary, coastal, regional_capital
+	5
+	2
+	religions { catholic 93 orthodox 0 borthodox 0 sorthodox 0 krstjani 4 islam 0 judaism 0 hussite 0 heretic 3 }
+Split_Region
+	Split
+	croatia
+	Duchy_of_Split_Rebels
+	131 168 203
+	core_croatia, core_venice, core_hungary, coastal
+	5
+	1
+	religions { catholic 100 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Ston_Region
+	Ston
+	ragusa
+	Dalmatian_Rebels
+	210 100 74
+	core_ragusa, coastal
+	5
+	1
+	religions { catholic 40 orthodox 45 borthodox 0 sorthodox 0 krstjani 15 islam 0 judaism 0 hussite 0 heretic 0 }
+Ragusa_Region
+	Ragusa
+	ragusa
+	Ragusan_Rebels
+	132 129 101
+	core_ragusa, aor_albania, regional_capital, coastal
+	5
+	2
+	religions { catholic 89 orthodox 0 borthodox 0 sorthodox 4 krstjani 4 islam 0 judaism 0 hussite 0 heretic 3 }
+Blagaj_Region
+	Blagaj
+	bosnia
+	Duchy_of_Zachlumia_Rebels
+	210 159 30
+	core_bosnia, core_serbia, coastal
+	5
+	1
+	religions { catholic 23 orthodox 0 borthodox 0 sorthodox 54 krstjani 14 islam 0 judaism 0 hussite 0 heretic 9 }
+Jajce_Region
+	Jajce
+	bosnia
+	Croatian_Rebels
+	229 224 167
+	core_bosnia
+	5
+	1
+	religions { catholic 41 orthodox 0 borthodox 0 sorthodox 0 krstjani 59 islam 0 judaism 0 hussite 0 heretic 0 }
+Doboj_Region
+	Doboj
+	bosnia
+	Bosnian_Rebels
+	122 138 62
+	core_bosnia
+	5
+	1
+	religions { catholic 52 orthodox 0 borthodox 0 sorthodox 9 krstjani 39 islam 0 judaism 0 hussite 0 heretic 0 }
+Srebrenik_Region
+	Srebrenik
+	bosnia
+	Bosnian_Rebels
+	206 73 26
+	core_bosnia, mines, saxon_quarter
+	5
+	1
+	religions { catholic 52 orthodox 0 borthodox 0 sorthodox 9 krstjani 39 islam 0 judaism 0 hussite 0 heretic 0 }
+Bobovac_Region
+	Bobovac
+	bosnia
+	Bosnian_Rebels
+	206 179 168
+	core_bosnia, mines, regional_capital, saxon_quarter
+	5
+	1
+	religions { catholic 8 orthodox 0 borthodox 0 sorthodox 3 krstjani 87 islam 0 judaism 0 hussite 0 heretic 2 }
+Kotor_Region
+	Kotor
+	serbia
+	Principality_of_Zeta_Rebels
+	0 255 255
+	core_serbia, core_ragusa, core_bosnia, coastal, saxon_quarter, core_venice
+	5
+	2
+	religions { catholic 10 orthodox 0 borthodox 0 sorthodox 80 krstjani 0 islam 0 judaism 0 hussite 0 heretic 10 }
+Skadar_Region
+	Skadar
+	serbia
+	Principality_of_Zeta_Rebels
+	195 86 83
+	core_serbia, aor_albania, coastal, core_albania, core_venice, no_pirates
+	5
+	1
+	religions { catholic 25 orthodox 5 borthodox 0 sorthodox 70 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Uzice_Region
+	Uzice
+	serbia
+	Serbian_Rebels
+	100 211 211
+	core_serbia, mines
+	5
+	1
+	religions { catholic 5 orthodox 0 borthodox 0 sorthodox 95 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Ras_Region
+	Ras
+	serbia
+	Serbian_Rebels
+	200 197 166
+	core_serbia
+	5
+	2
+	religions { catholic 0 orthodox 5 borthodox 0 sorthodox 95 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Prizren_Region
+	Prizren
+	serbia
+	Serbian_Rebels
+	158 73 26
+	core_serbia, mines, regional_capital, saxon_quarter
+	5
+	6
+	religions { catholic 0 orthodox 10 borthodox 0 sorthodox 90 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Novo_Brdo_Region
+	Novo_Brdo
+	serbia
+	Serbian_Rebels
+	99 118 89
+	core_serbia, mines, saxon_quarter
+	5
+	2
+	religions { catholic 10 orthodox 0 borthodox 0 sorthodox 90 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Nis_Region
+	Nis
+	serbia
+	Serbian_Rebels
+	21 48 105
+	core_serbia
+	5
+	2
+	religions { catholic 2 orthodox 5 borthodox 5 sorthodox 88 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Skopje_Region
+	Skopje
+	serbia
+	Serbian_Rebels
+	171 209 79
+	core_serbia, mines, regional_capital, saxon_quarter
+	5
+	2
+	religions { catholic 0 orthodox 0 borthodox 20 sorthodox 80 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Ohrid_Region
+	Ohrid
+	serbia
+	Serbian_Rebels
+	171 0 35
+	core_albania, core_serbia, aor_albania, no_pirates
+	5
+	1
+	religions { catholic 10 orthodox 80 borthodox 0 sorthodox 10 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Prilep_Region
+	Prilep
+	serbia
+	Lordship_of_Prilep_Rebels
+	81 200 81
+	core_serbia, mines
+	5
+	1
+	religions { catholic 0 orthodox 10 borthodox 0 sorthodox 90 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Stip_Region
+	Stip
+	serbia
+	Principality_of_Velbazd_Rebels
+	54 68 54
+	core_serbia, core_bulgaria, mines
+	5
+	1
+	religions { catholic 0 orthodox 5 borthodox 20 sorthodox 75 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Rudnik_Region
+	Rudnik
+	serbia
+	Serbian_Rebels
+	177 236 124
+	core_serbia, mines, saxon_quarter
+	5
+	1
+	religions { catholic 5 orthodox 0 borthodox 0 sorthodox 95 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Branicevo_Region
+	Branicevo
+	serbia
+	Serbian_Rebels
+	73 52 117
+	core_serbia, river_trade, no_pirates, mines
+	5
+	1
+	religions { catholic 0 orthodox 5 borthodox 5 sorthodox 90 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Nandorfehervar_Region
+	Nandorfehervar
+	hungary
+	Kingdom_of_Lower_Syrmia_Rebels
+	68 73 92
+	core_hungary, core_serbia, regional_capital, river_trade, no_pirates
+	5
+	3
+	religions { catholic 80 orthodox 20 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Bdin_Region
+	Bdin
+	bulgaria
+	Tsardom_of_Bdin_Rebels
+	114 175 181
+	core_bulgaria, regional_capital, river_trade, no_pirates, mines, saxon_quarter
+	5
+	2
+	religions { catholic 20 orthodox 0 borthodox 70 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 10 }
+Sredets_Region
+	Sredets
+	bulgaria
+	Bulgarian_Rebels
+	81 128 244
+	core_bulgaria, mines
+	5
+	2
+	religions { catholic 5 orthodox 0 borthodox 85 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 10 }
+Tsepina_Region
+	Tsepina
+	bulgaria
+	Bulgarian_Rebels
+	163 154 190
+	core_bulgaria, saxon_quarter
+	5
+	1
+	religions { catholic 0 orthodox 45 borthodox 35 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 20 }
+Plovdiv_Region
+	Plovdiv
+	bulgaria
+	Bulgarian_Rebels
+	62 0 0
+	core_bulgaria
+	5
+	4
+	religions { catholic 5 orthodox 30 borthodox 35 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 25 }
+Lovets_Region
+	Lovets
+	bulgaria
+	Lordship_of_Lovets_Rebels
+	215 38 209
+	core_bulgaria, river_trade, no_pirates
+	5
+	1
+	religions { catholic 10 orthodox 0 borthodox 90 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Nikopol_Region
+	Nikopol
+	bulgaria
+	Bulgarian_Rebels
+	3 56 0
+	core_bulgaria, river_trade, no_pirates
+	5
+	2
+	religions { catholic 10 orthodox 0 borthodox 90 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Drastar_Region
+	Drastar
+	bulgaria
+	Bulgarian_Rebels
+	28 221 255
+	core_bulgaria, river_trade, no_pirates
+	5
+	2
+	religions { catholic 10 orthodox 10 borthodox 80 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Karvuna_Region
+	Karvuna
+	bulgaria
+	Despotate_of_Dobrudzha_Rebels
+	114 19 50
+	core_bulgaria, core_romania, coastal, no_pirates
+	5
+	2
+	religions { catholic 10 orthodox 30 borthodox 55 sorthodox 0 krstjani 0 islam 2 judaism 0 hussite 0 heretic 3 }
+Galata_Region
+	Galata
+	genoa
+	Greek_Rebels
+	0 23 223
+	core_genoa, core_achaia, core_byzantine, core_turkish, coastal, maritime_colony
+	5
+	2
+	religions { catholic 22 orthodox 63 borthodox 0 sorthodox 0 krstjani 0 islam 5 judaism 7 hussite 0 heretic 3 }
+Raidestos_Region
+	Raidestos
+	byzantium
+	Greek_Rebels
+	220 181 23
+	core_byzantine, core_turkish, coastal
+	5
+	4
+	religions { catholic 5 orthodox 95 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Didymoteichon_Region
+	Didymoteichon
+	kantakouzenos
+	Greek_Rebels
+	176 60 181
+	core_byzantine, coastal
+	5
+	4
+	religions { catholic 5 orthodox 90 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 5 }
+Christoupolis_Region
+	Christoupolis
+	kantakouzenos
+	Greek_Rebels
+	35 9 70
+	core_byzantine, coastal
+	5
+	1
+	religions { catholic 8 orthodox 87 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 5 }
+Serrai_Region
+	Serrai
+	kantakouzenos
+	Greek_Rebels
+	242 156 255
+	core_byzantine, coastal, no_pirates
+	5
+	2
+	religions { catholic 5 orthodox 85 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 5 }
+Salonica_Region
+	Salonica
+	kantakouzenos
+	Zealots_of_Thessalonica_Rebels
+	219 201 0
+	core_byzantine, core_achaia, thesallonika, no_pirates, regional_capital, coastal
+	5
+	16
+	religions { catholic 10 orthodox 75 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 15 hussite 0 heretic 0 }
+Berroia_Region
+	Berroia
+	kantakouzenos
+	Greek_Rebels
+	117 102 128
+	core_byzantine, coastal
+	5
+	2
+	religions { catholic 5 orthodox 90 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Kastoria_Region
+	Kastoria
+	kantakouzenos
+	Greek_Rebels
+	129 158 4
+	core_serbia, core_byzantine, mines, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 80 borthodox 0 sorthodox 15 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Kruje_Region
+	Kruje
+	albania
+	Albanian_Rebels
+	53 134 172
+	core_albania, core_byzantine, aor_albania, coastal
+	5
+	2
+	religions { catholic 25 orthodox 45 borthodox 0 sorthodox 30 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Durazzo_Region
+	Durazzo
+	albania
+	Albanian_Rebels
+	228 231 73
+	core_albania, core_byzantine, core_venice, core_naples, aor_albania, regional_capital, coastal
+	5
+	6
+	religions { catholic 30 orthodox 65 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Valona_Region
+	Valona
+	albania
+	Despotate_of_Valona_Rebels
+	73 74 22
+	core_albania, core_achaia, core_byzantine, aor_albania, coastal
+	5
+	2
+	religions { catholic 25 orthodox 65 borthodox 0 sorthodox 10 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Ioannina_Region
+	Ioannina
+	kantakouzenos
+	Despotate_of_Epirus_Rebels
+	0 120 0
+	core_albania, core_achaia, core_byzantine, aor_albania, coastal, no_pirates
+	5
+	2
+	religions { catholic 10 orthodox 80 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 10 hussite 0 heretic 0 }
+Larissa_Region
+	Larissa
+	kantakouzenos
+	Greek_Rebels
+	254 255 149
+	core_byzantine, core_achaia, coastal
+	5
+	2
+	religions { catholic 5 orthodox 95 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Neopatria_Region
+	Neopatria
+	achaia
+	Greek_Rebels
+	255 81 81
+	core_achaia, core_byzantine, coastal
+	5
+	1
+	religions { catholic 10 orthodox 90 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Athens_Region
+	Athens
+	achaia
+	Greek_Rebels
+	106 99 203
+	core_byzantine, core_achaia, teutonic_knights_chapter_house, hospitaller_knights_chapter_house, coastal, regional_capital
+	5
+	4
+	religions { catholic 20 orthodox 75 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Corinth_Region
+	Corinth
+	achaia
+	Greek_Rebels
+	219 217 0
+	core_byzantine, core_achaia, hospitaller_knights_chapter_house, coastal
+	5
+	2
+	religions { catholic 20 orthodox 80 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Patras_Region
+	Patras
+	achaia
+	Archbishopric_of_Patras
+	249 81 255
+	core_byzantine, core_achaia, teutonic_knights_chapter_house, hospitaller_knights_chapter_house, coastal
+	5
+	1
+	religions { catholic 25 orthodox 70 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Andreville_Region
+	Andreville
+	achaia
+	Principality_of_Achaia
+	35 215 188
+	core_byzantine, core_achaia, teutonic_knights_chapter_house, hospitaller_knights_chapter_house, coastal
+	5
+	1
+	religions { catholic 25 orthodox 75 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Modon_Region
+	Modon
+	achaia
+	Greek_Rebels
+	68 39 100
+	core_byzantine, core_achaia, coastal, maritime_colony, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	0
+	religions { catholic 30 orthodox 65 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Mystras_Region
+	Mystras
+	byzantium
+	Despotate_of_Morea
+	167 89 50
+	core_byzantine, core_achaia, regional_capital, coastal, hospitaller_knights_chapter_house, coastal, regional_capital
+	5
+	3
+	religions { catholic 15 orthodox 75 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 5 }
+Pest_Region
+	Pest
+	hungary
+	Hungarian_Rebels
+	122 14 144
+	core_hungary, river_trade, no_pirates, mines
+	5
+	2
+	religions { catholic 96 orthodox 1 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 1 }
+Pozsony_Region
+	Pozsony
+	hungary
+	Slovak_Rebels
+	62 75 39
+	core_hungary, regional_capital, river_trade, no_pirates, mines
+	5
+	0
+	religions { catholic 99 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 0 }
+Veszprem_Region
+	Veszprem
+	hungary
+	Hungarian_Rebels
+	110 54 92
+	core_hungary, river_trade, no_pirates, hospitaller_knights_chapter_house
+	5
+	0
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 1 }
+Pecs_Region
+	Pecs
+	hungary
+	Hungarian_Rebels
+	255 228 0
+	core_hungary, river_trade, no_pirates
+	5
+	0
+	religions { catholic 95 orthodox 0 borthodox 0 sorthodox 1 krstjani 0 islam 0 judaism 2 hussite 0 heretic 2 }
+Ujlak_Region
+	Ujlak
+	hungary
+	Syrmian_Rebels
+	0 156 255
+	core_hungary, river_trade, no_pirates
+	5
+	1
+	religions { catholic 83 orthodox 4 borthodox 0 sorthodox 4 krstjani 0 islam 0 judaism 0 hussite 0 heretic 9 }
+Temesvar_Region
+	Temesvar
+	hungary
+	Banat_Rebels
+	28 221 69
+	core_hungary, river_trade, no_pirates, mines
+	5
+	2
+	religions { catholic 50 orthodox 45 borthodox 0 sorthodox 5 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Varad_Region
+	Varad
+	hungary
+	Hungarian_Rebels
+	17 77 54
+	core_hungary, hospitaller_knights_chapter_house, mines
+	5
+	2
+	religions { catholic 60 orthodox 32 borthodox 0 sorthodox 5 krstjani 0 islam 0 judaism 3 hussite 0 heretic 0 }
+Debrecen_Region
+	Debrecen
+	hungary
+	Hungarian_Rebels
+	219 54 227
+	core_hungary, regional_capital
+	5
+	2
+	religions { catholic 96 orthodox 1 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 1 }
+Kassa_Region
+	Kassa
+	hungary
+	Slovak_Rebels
+	225 177 147
+	core_hungary, mines, saxon_quarter
+	5
+	2
+	religions { catholic 92 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 3 }
+Beszterce_Region
+	Beszterce
+	hungary
+	Transylvanian_Rebels
+	20 50 234
+	core_hungary, core_romania, aor_transylvania, mines, saxon_quarter
+	5
+	2
+	religions { catholic 40 orthodox 60 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Gyulafehervar_Region
+	Gyulafehervar
+	hungary
+	Transylvanian_Rebels
+	231 60 104
+	core_hungary, core_romania, aor_transylvania, regional_capital, mines, saxon_quarter
+	5
+	2
+	religions { catholic 30 orthodox 65 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Fagaras_Region
+	Fagaras
+	wallachia
+	Duchy_of_Fagaras_Rebels
+	201 174 140
+	core_romania, core_hungary, aor_transylvania, hospitaller_knights_chapter_house, saxon_quarter
+	5
+	1
+	religions { catholic 15 orthodox 83 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 2 }
+Kronstadt_Region
+	Kronstadt
+	hungary
+	Saxon_Rebels
+	120 63 123
+	core_hungary, core_romania, aor_transylvania, mines, teutonic_knights_chapter_house, saxon_quarter
+	5
+	2
+	religions { catholic 32 orthodox 65 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 3 hussite 0 heretic 0 }
+Severin_Region
+	Severin
+	wallachia
+	Banate_of_Severin_Rebels
+	225 220 92
+	core_romania, core_hungary, river_trade, no_pirates, mines
+	5
+	2
+	religions { catholic 34 orthodox 50 borthodox 10 sorthodox 5 krstjani 0 islam 0 judaism 0 hussite 0 heretic 1 }
+Craiova_Region
+	Craiova
+	wallachia
+	Oltenian_Rebels
+	149 27 35
+	core_romania, core_bulgaria, river_trade, no_pirates
+	5
+	1
+	religions { catholic 7 orthodox 85 borthodox 5 sorthodox 2 krstjani 0 islam 0 judaism 0 hussite 0 heretic 1 }
+Arges_Region
+	Arges
+	wallachia
+	Muntenian_Rebels
+	92 149 68
+	core_romania, core_bulgaria, regional_capital, saxon_quarter
+	5
+	4
+	religions { catholic 5 orthodox 89 borthodox 5 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 1 }
+Targoviste_Region
+	Targoviste
+	wallachia
+	Muntenian_Rebels
+	43 127 213
+	core_romania, core_bulgaria, regional_capital, river_trade, no_pirates
+	5
+	4
+	religions { catholic 8 orthodox 85 borthodox 5 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 1 }
+Giurgiu_Region
+	Giurgiu
+	wallachia
+	Muntenian_Rebels
+	177 255 243
+	core_romania, core_bulgaria, river_trade, no_pirates
+	5
+	1
+	religions { catholic 5 orthodox 76 borthodox 15 sorthodox 0 krstjani 0 islam 2 judaism 1 hussite 0 heretic 1 }
+Braila_Region
+	Braila
+	wallachia
+	Muntenian_Rebels
+	255 177 249
+	core_romania, core_bulgaria, river_trade, no_pirates
+	5
+	2
+	religions { catholic 7 orthodox 70 borthodox 10 sorthodox 0 krstjani 0 islam 10 judaism 1 hussite 0 heretic 2 }
+Chilia_Region
+	Chilia
+	moldova
+	Bessarabian_Rebels
+	114 0 255
+	core_romania, core_tatar, coastal
+	5
+	2
+	religions { catholic 10 orthodox 65 borthodox 2 sorthodox 0 krstjani 0 islam 10 judaism 3 hussite 0 heretic 10 }
+Cetatea_Alba_Region
+	Cetatea_Alba
+	moldova
+	Bessarabian_Rebels
+	176 156 56
+	core_romania, core_tatar, coastal
+	5
+	2
+	religions { catholic 10 orthodox 65 borthodox 2 sorthodox 0 krstjani 0 islam 10 judaism 3 hussite 0 heretic 10 }
+Iasi_Region
+	Iasi
+	moldova
+	Moldavian_Rebels
+	146 0 0
+	core_romania, regional_capital
+	5
+	1
+	religions { catholic 20 orthodox 70 borthodox 2 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 7 }
+Targu_Neamt_Region
+	Targu_Neamt
+	moldova
+	Moldavian_Rebels
+	43 231 18
+	core_romania, mines, saxon_quarter
+	5
+	2
+	religions { catholic 16 orthodox 75 borthodox 3 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 5 }
+Suceava_Region
+	Suceava
+	moldova
+	Moldavian_Rebels
+	0 122 134
+	core_romania, mines, aor_suceava
+	5
+	2
+	religions { catholic 17 orthodox 69 borthodox 2 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 11 }
+Hotin_Region
+	Hotin
+	moldova
+	Moldavian_Rebels
+	103 141 84
+	core_romania
+	5
+	1
+	religions { catholic 20 orthodox 70 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 5 }
+Halicz_Region
+	Halicz
+	moldova
+	Principality_of_Galicia-Volhynia_Rebels
+	219 54 92
+	core_hungary, core_romania, core_tatar, aor_steppe, mines
+	5
+	2
+	religions { catholic 40 orthodox 60 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Kamianets_Region
+	Kamianets
+	moldova
+	Podolian_Rebels
+	107 85 136
+	core_romania, core_tatar, aor_steppe, mines
+	5
+	2
+	religions { catholic 40 orthodox 60 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }	
+Bratzlav_Region
+	Bratzlav
+	moldova
+	Ruthenian_Rebels
+	13 25 101
+	core_tatar, aor_steppe
+	5
+	2
+	religions { catholic 0 orthodox 90 borthodox 0 sorthodox 0 krstjani 0 islam 10 judaism 0 hussite 0 heretic 0 }
+Ozu-Cale_Region
+	Ozu-Cale
+	tatars
+	Tatar_Rebels
+	216 79 32
+	core_tatar, aor_steppe, coastal
+	5
+	1
+	religions { catholic 0 orthodox 40 borthodox 0 sorthodox 0 krstjani 0 islam 45 judaism 5 hussite 0 heretic 10 }
+Oleski_Region
+	Oleski
+	tatars
+	Tatar_Rebels
+	106 174 163
+	core_tatar, aor_steppe, coastal
+	5
+	0
+	religions { catholic 0 orthodox 25 borthodox 0 sorthodox 0 krstjani 0 islam 65 judaism 0 hussite 0 heretic 10 }
+Qirim_Region
+	Qirim
+	tatars
+	Crimean_Rebels
+	63 216 192
+	core_tatar, aor_steppe, regional_capital, coastal, maritime_colony
+	5
+	4
+	religions { catholic 0 orthodox 5 borthodox 0 sorthodox 0 krstjani 0 islam 70 judaism 5 hussite 0 heretic 20 }
+Caffa_Region
+	Caffa
+	genoa
+	Crimean_Rebels
+	219 120 0
+	core_genoa, core_byzantine, core_tatar, aor_steppe, coastal, maritime_colony
+	5
+	2
+	religions { catholic 21 orthodox 45 borthodox 0 sorthodox 0 krstjani 0 islam 15 judaism 10 hussite 0 heretic 9 }
+Pola_Region
+	Pola
+	venice
+	Istrian_Rebels
+	201 142 216
+	core_venice, aor_italy, coastal
+	5
+	1
+	religions { catholic 100 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Udine_Region
+	Udine
+	venice
+	Patriarchate_of_Aquileia_Rebels
+	145 125 0
+	core_venice, aor_italy, coastal, mines
+	5
+	3
+	religions { catholic 100 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Treviso_Region
+	Treviso
+	venice
+	Signoria_of_Treviso_Rebels
+	185 0 35
+	core_venice, aor_italy
+	5
+	2
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 0 }
+Venezia_Region
+	Venezia
+	venice
+	Venetian_Rebels
+	113 159 124
+	core_venice, aor_italy, regional_capital, coastal, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	26
+	religions { catholic 94 orthodox 1 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Padova_Region
+	Padova
+	venice
+	Commune_of_Padua_Rebels
+	196 49 213
+	core_venice, aor_italy, regional_capital, teutonic_knights_chapter_house
+	5
+	16
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 1 }
+Verona_Region
+	Verona
+	milan
+	Commune_of_Verona_Rebels
+	110 130 108
+	core_venice, aor_italy, no_pirates
+	5
+	24
+	religions { catholic 95 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Brescia_Region
+	Brescia
+	milan
+	Signoria_of_Brescia_Rebels
+	46 182 46
+	core_milan, aor_italy, no_pirates
+	5
+	20
+	religions { catholic 95 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 3 hussite 0 heretic 2 }
+Como_Region
+	Como
+	milan
+	County_of_Como_Rebels
+	172 73 26
+	core_milan, aor_italy, no_pirates
+	5
+	1
+	religions { catholic 100 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Milan_Region
+	Milan
+	milan
+	Lombard_Rebels
+	109 5 5
+	core_milan, aor_italy, regional_capital, mines, hospitaller_knights_chapter_house, aor_milan, no_pirates
+	5
+	20
+	religions { catholic 95 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 3 hussite 0 heretic 2 }
+Asti_Region
+	Asti
+	milan
+	County_of_Asti_Rebels
+	0 168 255
+	aor_italy
+	5
+	4
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 2 }
+Genova_Region
+	Genova
+	genoa
+	Ligurian_Rebels
+	12 66 62
+	core_genoa, aor_italy, regional_capital, coastal, mines, hospitaller_knights_chapter_house
+	5
+	16
+	religions { catholic 93 orthodox 4 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 1 }
+Parma_Region
+	Parma
+	milan
+	Commune_of_Parma_Rebels
+	255 205 0
+	core_milan, aor_italy
+	5
+	2
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 0 }
+Modena_Region
+	Modena
+	milan
+	Duchy_of_Modena_Rebels
+	63 63 213
+	aor_italy
+	5
+	6
+	religions { catholic 99 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 0 }
+Ferrara_Region
+	Ferrara
+	venice
+	Duchy_of_Ferrara_Rebels
+	66 192 215
+	core_papal, aor_italy, coastal, ferrara
+	5
+	2
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 10 hussite 0 heretic 0 }
+Ravenna_Region
+	Ravenna
+	papal_states
+	Romagnan_Rebels
+	129 208 75
+	core_papal, aor_italy, coastal, core_venice, no_pirates
+	5
+	12
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 1 }
+Bologna_Region
+	Bologna
+	papal_states
+	Signoria_of_Bologna_Rebels
+	99 64 108
+	core_papal, aor_italy, regional_capital, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	14
+	religions { catholic 97 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 3 hussite 0 heretic 0 }
+Firenze_Region
+	Firenze
+	florence
+	Tuscan_Rebels
+	195 129 203
+	core_florence, aor_italy, regional_capital, hospitaller_knights_chapter_house
+	5
+	18
+	religions { catholic 88 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 10 }
+Lucca_Region
+	Lucca
+	florence
+	Republic_of_Lucca_Rebels
+	238 0 0
+	core_florence, aor_italy, regional_capital, coastal
+	5
+	10
+	religions { catholic 97 orthodox 2 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 1 }
+Pisa_Region
+	Pisa
+	florence
+	Republic_of_Pisa_Rebels
+	203 159 129
+	core_florence, aor_italy, regional_capital, coastal, mines, hospitaller_knights_chapter_house
+	5
+	14
+	religions { catholic 89 orthodox 2 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 8 hussite 0 heretic 1 }
+Siena_Region
+	Siena
+	florence
+	Republic_of_Siena_Rebels
+	51 116 177
+	core_florence, aor_italy, regional_capital, coastal, mines
+	5
+	26
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 0 }
+Arezzo_Region
+	Arezzo
+	florence
+	Tuscan_Rebels
+	215 220 154
+	core_florence, aor_italy, mines
+	5
+	4
+	religions { catholic 98 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 0 }
+Urbino_Region
+	Urbino
+	papal_states
+	Duchy_of_Urbino_Rebels
+	236 95 188
+	core_papal, aor_italy
+	5
+	2
+	religions { catholic 97 orthodox 1 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 0 }
+Ancona_Region
+	Ancona
+	papal_states
+	March_of_Ancona_Rebels
+	105 135 15
+	core_papal, aor_italy, coastal
+	5
+	12
+	religions { catholic 90 orthodox 5 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 4 hussite 0 heretic 1 }
+Perugia_Region
+	Perugia
+	papal_states
+	Signoria_of_Perugia_Rebels
+	127 151 112
+	core_papal, aor_italy
+	5
+	6
+	religions { catholic 99 orthodox 1 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Spoleto_Region
+	Spoleto
+	papal_states
+	Duchy_of_Spoleto_Rebels
+	70 33 41
+	core_papal, aor_italy, mines
+	5
+	4
+	religions { catholic 97 orthodox 1 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 1 }
+Aquila_Region
+	Aquila
+	naples
+	Neapolitan_Rebels
+	0 222 248
+	core_naples, aor_italy, coastal
+	5
+	4
+	religions { catholic 88 orthodox 7 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Napoli_Region
+	Napoli
+	naples
+	Neapolitan_Rebels
+	225 37 39
+	core_naples, core_achaia, core_trinacria, aor_italy, regional_capital, coastal, mines, hospitaller_knights_chapter_house
+	5
+	9
+	religions { catholic 88 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 1 }
+Salerno_Region
+	Salerno
+	naples
+	Principality_of_Salerno_Rebels
+	241 239 78
+	core_naples, core_achaia, core_trinacria, aor_italy, coastal
+	5
+	2
+	religions { catholic 93 orthodox 7 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+San_Severo_Region
+	San_Severo
+	naples
+	Neapolitan_Rebels
+	46 184 46
+	core_naples, core_achaia, aor_italy, coastal
+	5
+	0
+	religions { catholic 91 orthodox 3 borthodox 0 sorthodox 0 krstjani 0 islam 1 judaism 5 hussite 0 heretic 0 }
+Bari_Region
+	Bari
+	naples
+	Apulian_Rebels
+	224 129 129
+	core_naples, core_achaia, aor_italy, regional_capital, coastal, teutonic_knights_chapter_house
+	5
+	2
+	religions { catholic 95 orthodox 5 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Taranto_Region
+	Taranto
+	naples
+	Principality_of_Taranto_Rebels
+	80 129 171
+	core_naples, core_achaia, core_trinacria, aor_italy, coastal, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	4
+	religions { catholic 90 orthodox 9 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 0 }
+Lecce_Region
+	Lecce
+	naples
+	County_of_Lecce_Rebels
+	198 99 223
+	core_naples, core_achaia, core_trinacria, aor_italy, aor_albania, coastal
+	5
+	2
+	religions { catholic 90 orthodox 9 borthodox 0 sorthodox 0 krstjani 0 islam 1 judaism 0 hussite 0 heretic 0 }
+Potenza_Region
+	Potenza
+	naples
+	Neapolitan_Rebels
+	140 138 180
+	core_naples, core_achaia, core_trinacria, aor_italy, coastal, hospitaller_knights_chapter_house
+	5
+	3
+	religions { catholic 84 orthodox 15 borthodox 0 sorthodox 0 krstjani 0 islam 1 judaism 0 hussite 0 heretic 0 }
+Cosenza_Region
+	Cosenza
+	naples
+	Calabrian_Rebels
+	47 121 47
+	core_naples, core_trinacria, aor_italy, aor_albania, coastal, hospitaller_knights_chapter_house
+	5
+	1
+	religions { catholic 90 orthodox 9 borthodox 0 sorthodox 0 krstjani 0 islam 1 judaism 0 hussite 0 heretic 0 }
+Gorz_Region
+	Gorz
+	austria
+	County_of_Gorizia_Rebels
+	76 147 208
+	core_austria
+	5
+	0
+	religions { catholic 97 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 3 hussite 0 heretic 0 }
+Laibach_Region
+	Laibach
+	austria
+	Duchy_of_Carniola_Rebels
+	198 231 228
+	core_austria, coastal, mines, teutonic_knights_chapter_house
+	5
+	1
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 10 hussite 0 heretic 0 }
+Cilli_Region
+	Cilli
+	austria
+	County_of_Cilli_Rebels
+	164 38 103
+	core_austria, cilli
+	5
+	2
+	religions { catholic 94 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 6 hussite 0 heretic 0 }
+Sankt_Veit_Region
+	Sankt_Veit
+	austria
+	Duchy_of_Carinthia_Rebels
+	71 183 140
+	core_austria, mines, teutonic_knights_chapter_house
+	5
+	1
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 10 hussite 0 heretic 0 }
+Gratz_Region
+	Gratz
+	austria
+	Duchy_of_Styria_Rebels
+	146 157 228
+	core_austria, mines, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	1
+	religions { catholic 93 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 7 hussite 0 heretic 0 }
+Linz_Region
+	Linz
+	austria
+	Austrian_Rebels
+	241 192 78
+	core_austria, mines
+	5
+	0
+	religions { catholic 96 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 4 hussite 0 heretic 0 }
+Salzburg_Region
+	Salzburg
+	bavaria
+	Archbishopric_of_Salzburg_Rebels
+	148 156 173
+	core_austria, regional_capital, mines
+	5
+	4
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 10 hussite 0 heretic 0 }
+Innsbruck_Region
+	Innsbruck
+	bavaria
+	County_of_Tyrol_Rebels
+	33 70 11
+	core_austria, core_bavaria, mines
+	5
+	2
+	religions { catholic 95 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Trient_Region
+	Trient
+	bavaria
+	County_of_Tyrol_Rebels
+	35 74 234
+	core_austria, mines, teutonic_knights_chapter_house, no_pirates
+	5
+	1
+	religions { catholic 94 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 6 hussite 0 heretic 0 }
+Chur_Region
+	Chur
+	switzerland
+	Bishopric_of_Chur_Rebels
+	230 194 61
+	core_swiss
+	5
+	0
+	religions { catholic 99 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 0 }
+Zurich_Region
+	Zurich
+	switzerland
+	Swiss_Rebels
+	133 84 127
+	core_swiss, regional_capital, hospitaller_knights_chapter_house, no_pirates
+	5
+	2
+	religions { catholic 93 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 5 }
+Luzern_Region
+	Luzern
+	switzerland
+	Swiss_Rebels
+	59 62 193
+	core_swiss, mines, hospitaller_knights_chapter_house, no_pirates
+	5
+	2
+	religions { catholic 100 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Bern_Region
+	Bern
+	switzerland
+	Swiss_Rebels
+	195 143 203
+	core_swiss, mines, teutonic_knights_chapter_house
+	5
+	2
+	religions { catholic 100 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Ceske_Budejovice_Region
+	Ceske_Budejovice
+	bohemia
+	Bohemian_Rebels
+	230 216 61
+	core_bohemia, mines
+	5
+	1
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 10 }	
+Straubing_Region
+	Straubing
+	bavaria
+	Duchy_of_Bavaria_Rebels
+	59 62 165
+	core_bavaria
+	5
+	0
+	religions { catholic 96 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 2 }
+Munchen_Region
+	Munchen
+	bavaria
+	Duchy_of_Bavaria_Rebels
+	179 195 170
+	core_bavaria, regional_capital, mines, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	6
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 10 hussite 0 heretic 0 }
+Ingolstadt_Region
+	Ingolstadt
+	bavaria
+	Duchy_of_Bavaria_Rebels
+	156 124 96
+	core_bavaria
+	5
+	2
+	religions { catholic 97 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 1 }
+Augsburg_Region
+	Augsburg
+	bavaria
+	Swabian_Rebels
+	136 14 144
+	core_bavaria, teutonic_knights_chapter_house
+	5
+	24
+	religions { catholic 94 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 6 hussite 0 heretic 0 }
+Konstanz_Region
+	Konstanz
+	bavaria
+	Prince-Bishopric_of_Constance_Rebels
+	219 73 0
+	core_bavaria, teutonic_knights_chapter_house, hospitaller_knights_chapter_house, no_pirates
+	5
+	3
+	religions { catholic 94 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 2 hussite 0 heretic 4 }
+Freiburg_Region
+	Freiburg
+	austria
+	County_of_Freiburg_Rebels
+	178 255 225
+	core_bavaria, core_austria, mines, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	2
+	religions { catholic 89 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 9 hussite 0 heretic 2 }
+Stuttgart_Region
+	Stuttgart
+	austria
+	Duchy_of_Wurttemberg_Rebels
+	255 181 0
+	core_bavaria, teutonic_knights_chapter_house
+	5
+	2
+	religions { catholic 89 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 1 judaism 8 hussite 0 heretic 2 }
+Strassburg_Region
+	Strassburg
+	austria
+	Bishopric_of_Strassburg_Rebels
+	129 252 103
+	core_bavaria, teutonic_knights_chapter_house
+	5
+	24
+	religions { catholic 89 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 10 hussite 0 heretic 1 }
+Uskudar_Region
+	Uskudar
+	ottoman
+	Osmanli_Rebels
+	117 73 92
+	core_turkish, core_byzantine, coastal, aor_anatolia
+	5
+	1
+	religions { catholic 5 orthodox 60 borthodox 0 sorthodox 0 krstjani 0 islam 35 judaism 0 hussite 0 heretic 0 }
+Iznikmid_Region
+	Iznikmid
+	ottoman
+	Osmanli_Rebels
+	84 81 36
+	core_turkish, core_byzantine, coastal, aor_anatolia, no_pirates
+	5
+	0
+	religions { catholic 0 orthodox 33 borthodox 0 sorthodox 0 krstjani 0 islam 65 judaism 2 hussite 0 heretic 0 }
+Eskisehir_Region
+	Eskisehir
+	ottoman
+	Osmanli_Rebels
+	50 133 57
+	core_turkish, core_byzantine, aor_anatolia, silkroad
+	5
+	0
+	religions { catholic 0 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 90 judaism 0 hussite 0 heretic 0 }
+Bursa_Region
+	Bursa
+	ottoman
+	Osmanli_Rebels, mines
+	165 52 36
+	core_turkish, core_byzantine, regional_capital, coastal, mines, aor_anatolia, silkroad, no_pirates
+	5
+	6
+	religions { catholic 0 orthodox 20 borthodox 0 sorthodox 0 krstjani 0 islam 78 judaism 2 hussite 0 heretic 0 }
+Balik_Hisar_Region
+	Balik_Hisar
+	ottoman
+	Beylik_of_Karesi_Rebels
+	206 163 52
+	core_turkish, core_byzantine, mines, aor_anatolia, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 15 borthodox 0 sorthodox 0 krstjani 0 islam 85 judaism 0 hussite 0 heretic 0 }
+Bergama_Region
+	Bergama
+	ottoman
+	Beylik_of_Karesi_Rebels
+	169 87 158
+	core_turkish, core_byzantine, coastal, mines, aor_anatolia
+	5
+	0
+	religions { catholic 0 orthodox 25 borthodox 0 sorthodox 0 krstjani 0 islam 75 judaism 0 hussite 0 heretic 0 }
+Manisa_Region
+	Manisa
+	aydin
+	Beylik_of_Saruhan_Rebels
+	163 255 46
+	core_turkish, core_byzantine, regional_capital, coastal, aor_anatolia
+	5
+	6
+	religions { catholic 0 orthodox 23 borthodox 0 sorthodox 0 krstjani 0 islam 75 judaism 2 hussite 0 heretic 0 }
+Guzelhisar_Region
+	Guzelhisar
+	aydin
+	Aydinid_Rebels
+	203 49 49
+	core_turkish, core_byzantine, regional_capital, coastal, aor_anatolia, no_pirates
+	5
+	2
+	religions { catholic 0 orthodox 16 borthodox 0 sorthodox 0 krstjani 0 islam 78 judaism 6 hussite 0 heretic 0 }
+Milas_Region
+	Milas
+	aydin
+	Beylik_of_Mentese_Rebels
+	255 38 122
+	core_turkish, core_byzantine, coastal, aor_anatolia
+	5
+	0
+	religions { catholic 0 orthodox 26 borthodox 0 sorthodox 0 krstjani 0 islam 70 judaism 4 hussite 0 heretic 0 }
+Beskaza_Region
+	Beskaza
+	karaman
+	Beylik_of_Teke_Rebels
+	35 57 22
+	core_turkish, core_byzantine, coastal, aor_anatolia, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 20 borthodox 0 sorthodox 0 krstjani 0 islam 75 judaism 0 hussite 0 heretic 5 }
+Adalia_Region
+	Adalia
+	karaman
+	Beylik_of_Teke_Rebels
+	136 152 81
+	core_turkish, coastal, aor_anatolia
+	5
+	2
+	religions { catholic 0 orthodox 20 borthodox 0 sorthodox 0 krstjani 0 islam 73 judaism 0 hussite 0 heretic 7 }
+Alaiye_Region
+	Alaiye
+	karaman
+	Karamanid_Rebels
+	59 62 195
+	core_turkish, coastal, mines, aor_karaman, aor_anatolia
+	5
+	1
+	religions { catholic 0 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 82 judaism 3 hussite 0 heretic 5 }
+Karaman_Region
+	Karaman
+	karaman
+	Karamanid_Rebels
+	147 74 74
+	core_turkish, coastal, aor_karaman, aor_anatolia
+	5
+	2
+	religions { catholic 0 orthodox 12 borthodox 0 sorthodox 0 krstjani 0 islam 88 judaism 0 hussite 0 heretic 0 }
+Philadelphia_Region
+	Philadelphia
+	byzantium
+	Greek_Rebels
+	48 184 160
+	core_byzantine, core_turkish, aor_anatolia
+	5
+	1
+	religions { catholic 0 orthodox 100 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Ladik_Region
+	Ladik
+	aydin
+	Beylik_of_Ladik_Rebels
+	83 136 54
+	core_turkish, aor_anatolia, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 15 borthodox 0 sorthodox 0 krstjani 0 islam 85 judaism 0 hussite 0 heretic 0 }
+Burdur_Region
+	Burdur
+	karaman
+	Beylik_of_Hamid_Rebels
+	164 237 226
+	core_turkish, aor_anatolia, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 2 borthodox 0 sorthodox 0 krstjani 0 islam 95 judaism 0 hussite 0 heretic 3 }
+Aksehir_Region
+	Aksehir
+	karaman
+	Beylik_of_Eshref_Rebels
+	176 48 48
+	core_turkish, aor_karaman, aor_anatolia, silkroad, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 87 judaism 3 hussite 0 heretic 0 }
+Konya_Region
+	Konya
+	karaman
+	Karamanid_Rebels
+	176 156 214
+	core_turkish, regional_capital, aor_karaman, aor_anatolia, silkroad, no_pirates
+	5
+	10
+	religions { catholic 0 orthodox 14 borthodox 0 sorthodox 0 krstjani 0 islam 82 judaism 4 hussite 0 heretic 0 }
+Usak_Region
+	Usak
+	ottoman
+	Beylik_of_Germiyan_Rebels
+	174 58 96
+	core_turkish, aor_anatolia
+	5
+	2
+	religions { catholic 0 orthodox 18 borthodox 0 sorthodox 0 krstjani 0 islam 80 judaism 2 hussite 0 heretic 0 }
+Kutahya_Region
+	Kutahya
+	ottoman
+	Beylik_of_Germiyan_Rebels
+	40 71 139
+	core_turkish, core_byzantine, mines, aor_anatolia
+	5
+	2
+	religions { catholic 0 orthodox 20 borthodox 0 sorthodox 0 krstjani 0 islam 80 judaism 0 hussite 0 heretic 0 }
+Kara_Hissar_Region
+	Kara_Hissar
+	karaman
+	Beylik_of_Sahib_Ata_Rebels
+	136 83 58
+	core_turkish, aor_anatolia, silkroad, no_pirates
+	5
+	1
+	religions { catholic 0 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 90 judaism 0 hussite 0 heretic 0 }
+Angora_Region
+	Angora
+	ottoman
+	Beylik_of_Ahi_Rebels
+	165 168 82
+	core_turkish, regional_capital, mines, aor_anatolia, silkroad
+	5
+	4
+	religions { catholic 0 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 87 judaism 2 hussite 0 heretic 1 }
+Kangri_Region
+	Kangri
+	ottoman
+	Beylik_of_Candar_Rebels
+	35 20 234
+	core_turkish, aor_anatolia
+	5
+	1
+	religions { catholic 0 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 90 judaism 0 hussite 0 heretic 0 }
+Bolu_Region
+	Bolu
+	ottoman
+	Osmanli_Rebels
+	28 221 242
+	core_turkish, core_byzantine, coastal, mines, aor_anatolia
+	5
+	2
+	religions { catholic 0 orthodox 20 borthodox 0 sorthodox 0 krstjani 0 islam 80 judaism 0 hussite 0 heretic 0 }
+Amastri_Region
+	Amastri
+	genoa
+	Greek_Rebels
+	244 182 16
+	core_genoa, core_byzantine, core_turkish, coastal, maritime_colony, aor_anatolia
+	5
+	0
+	religions { catholic 21 orthodox 68 borthodox 0 sorthodox 0 krstjani 0 islam 7 judaism 4 hussite 0 heretic 0 }
+Kastamonu_Region
+	Kastamonu
+	ottoman
+	Beylik_of_Candar_Rebels
+	219 150 139
+	core_turkish, core_byzantine, regional_capital, coastal, mines, aor_anatolia
+	5
+	6
+	religions { catholic 1 orthodox 25 borthodox 0 sorthodox 0 krstjani 0 islam 74 judaism 0 hussite 0 heretic 0 }
+Corfu_Region
+	Corfu
+	venice
+	Greek_Rebels
+	138 219 152
+	core_byzantine, core_venice, coastal, core_naples
+	5
+	1
+	religions { catholic 15 orthodox 85 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Kos_Region
+	Kos
+	rhodes
+	Greek_Rebels
+	3 99 38
+	core_rhodes, core_achaia, core_byzantine, coastal, maritime_colony, hospitaller_knights_chapter_house
+	5
+	1
+	religions { catholic 20 orthodox 75 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 5 hussite 0 heretic 0 }
+Nasso_Region
+	Nasso
+	venice
+	Duchy_of_Naxos_Rebels
+	22 82 57
+	core_venice, core_achaia, core_byzantine, coastal, maritime_colony
+	5
+	1
+	religions { catholic 20 orthodox 80 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Negroponte_Region
+	Negroponte
+	venice
+	Triarchy_of_Negroponte_Rebels
+	175 215 40
+	core_venice, core_achaia, core_byzantine, coastal, mines, maritime_colony
+	5
+	1
+	religions { catholic 8 orthodox 90 borthodox 0 sorthodox 1 krstjani 0 islam 0 judaism 1 hussite 0 heretic 0 }
+Chio_Region
+	Chio
+	genoa
+	Lordship_of_Chios_Rebels
+	57 72 42
+	core_genoa, core_achaia, core_byzantine, coastal, maritime_colony
+	5
+	1
+	religions { catholic 20 orthodox 80 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Mytilene_Region
+	Mytilene
+	genoa
+	Lordship_of_Lesbos_Rebels
+	167 148 168
+	core_byzantine, core_achaia, core_genoa, coastal, maritime_colony
+	5
+	4
+	religions { catholic 3 orthodox 93 borthodox 0 sorthodox 0 krstjani 0 islam 4 judaism 0 hussite 0 heretic 0 }
+Limnos_Region
+	Limnos
+	byzantium
+	Greek_Rebels
+	27 27 189
+	core_byzantine, core_achaia, coastal, maritime_colony
+	5
+	1
+	religions { catholic 2 orthodox 98 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Messina_Region
+	Messina
+	trinacria
+	Sicilian_Rebels
+	243 172 0
+	core_trinacria, core_naples, core_achaia, coastal, mines, aor_italy, teutonic_knights_chapter_house, hospitaller_knights_chapter_house
+	5
+	4
+	religions { catholic 80 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 5 judaism 5 hussite 0 heretic 0 }
+Palermo_Region
+	Palermo
+	trinacria
+	Sicilian_Rebels
+	144 31 0
+	core_trinacria, core_naples, core_achaia, regional_capital, coastal, aor_italy, teutonic_knights_chapter_house
+	5
+	24
+	religions { catholic 80 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 5 judaism 5 hussite 0 heretic 0 }
+Siracusa_Region
+	Siracusa
+	trinacria
+	Sicilian_Rebels
+	28 23 96
+	core_trinacria, core_naples, core_achaia, coastal, aor_italy
+	5
+	2
+	religions { catholic 80 orthodox 10 borthodox 0 sorthodox 0 krstjani 0 islam 5 judaism 5 hussite 0 heretic 0 }
+Cagliari_Region
+	Cagliari
+	trinacria
+	Giudicato_of_Cagliari_Rebels
+	23 74 91
+	core_trinacria, regional_capital, coastal, mines
+	5
+	2
+	religions { catholic 96 orthodox 2 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 2 }
+Bonifacio_Region
+	Bonifacio
+	genoa
+	Corsican_Rebels
+	229 243 56
+	core_genoa, coastal
+	5
+	1
+	religions { catholic 99 orthodox 1 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
+Theodoro_Region
+	Theodoro
+	byzantium
+	Principality_of_Theodoro_Rebels
+	199 39 19
+	core_byzantine, core_genoa, core_tatar, aor_steppe, mines, coastal, maritime_colony
+	5
+	7
+	religions { catholic 21 orthodox 47 borthodox 0 sorthodox 0 krstjani 0 islam 15 judaism 8 hussite 0 heretic 9 }
+
+;;;;;; NORTH EXTENSION (from FoC) ;;;;;;
+Prague_Region
+	Prague
+	bohemia
+	Bohemian_Rebels
+	45 183 134
+	core_bohemia, regional_capital, mines, prague
+	5
+	16
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 10 }
+Opava_Region
+	Opava
+	bohemia
+	Duchy_of_Silesia_Rebels
+	153 179 161
+	core_bohemia, mines
+	5
+	0
+	religions { catholic 90 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 10 }		
+Nurnberg_Region
+	Nurnberg
+	bavaria
+	Burgraviate_of_Nuremberg_Rebels
+	75 202 105
+	teutonic_knights_chapter_house, regional_capital, mines
+	5
+	2
+	religions { catholic 94 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 6 hussite 0 heretic 0 }
+Krakow_Region
+	Krakow
+	hungary
+	Polish_Rebels
+	47 114 193
+	regional_capital, mines, krakow, core_poland
+	5
+	7
+	religions { catholic 77 orthodox 11 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 7 hussite 0 heretic 5 }
+Pilzno_Region
+	Pilzno
+	hungary
+	Polish_Rebels
+	142 44 67
+	none, core_poland
+	5
+	1
+	religions { catholic 61 orthodox 24 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 9 hussite 0 heretic 6 }
+Lwow_Region
+	Lwow
+	moldova
+	Ruthenian_Rebels
+	154 203 164
+	regional_capital, aor_steppe, mines
+	5
+	5
+	religions { catholic 54 orthodox 29 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 9 hussite 0 heretic 8 }
+Krzemieniec_Region
+	Krzemieniec
+	moldova
+	Duchy_of_Lithuania_Rebels
+	181 173 101
+	core_tatar, aor_steppe
+	5
+	2
+	religions { catholic 17 orthodox 60 borthodox 0 sorthodox 0 krstjani 0 islam 10 judaism 0 hussite 0 heretic 13 }	
+Kyiv_Region
+	Kyiv
+	moldova
+	Ruthenian_Rebels
+	233 163 100
+	core_tatar, aor_steppe, regional_capital, core_kiev
+	5
+	15
+	religions { catholic 5 orthodox 65 borthodox 0 sorthodox 0 krstjani 0 islam 17 judaism 0 hussite 0 heretic 13 }
+Urach_Region
+	Urach
+	austria
+	Duchy_of_Wurttemberg_Rebels
+	167 108 176
+	none
+	5
+	2
+	religions { catholic 89 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 1 judaism 8 hussite 0 heretic 2 }
+Cherkasy_Region
+	Cherkasy
+	moldova
+	Ruthenian_Rebels
+	149 36 97
+	core_tatar, aor_steppe
+	5
+	0
+	religions { catholic 5 orthodox 55 borthodox 0 sorthodox 0 krstjani 0 islam 17 judaism 0 hussite 0 heretic 23 }
+Cremnicia_Region
+	Cremnicia
+	hungary
+	Slovak_Rebels
+	56 58 244
+	core_hungary, river_trade, no_pirates, mines, core_austria, saxon_quarter
+	5
+	4
+	religions { catholic 99 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 1 hussite 0 heretic 0 }
+Heidelberg_Region
+	Heidelberg
+	bavaria
+	Electorate_of_the_Palatinate_Rebels
+	202 128 224
+	marshes, tolls
+	5
+	2
+	religions { catholic 75 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 23 hussite 0 heretic 2 }
+Frankfurt_Region
+	Frankfurt
+	bavaria
+	Free_Imperial_City_of_Frankfurt_Rebels
+	69 37 102
+	river_trade, tolls, regional_capital
+	5
+	3
+	religions { catholic 86 orthodox 0 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 12 hussite 0 heretic 2 }

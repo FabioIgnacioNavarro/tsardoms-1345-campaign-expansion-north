@@ -1,0 +1,2020 @@
+;
+;	Tsardoms alpha 0.1
+;	 mod rebuild, overhaul clean-up
+;	 by dcadastro, 2017-2018
+;
+;
+;
+;	This file contains the character profession attributes, the idea being that a
+;	character has a certain set of skills and a current profession. The character
+;	is represented by his profession: if he is acting as a general, he will get
+;	represented as a general of a strat_model dictated by his combat skills.
+;
+;	This file gets parsed on application startup but is not otherwise referred to.
+;	The data format is thus:
+;
+;	;						indicates a comment ;-)
+;
+;	type					indicates a new character type
+;
+;								must be followed by id name string (phrase)
+;
+;	faction					indicates one or more factions which use the following
+;								strat_model descriptions, valid entries are these:
+;
+;								venice, sicily, milan, denmark,
+;								egypt, scotland, aztecs, mongols, turks, france,
+;								hre, england, portugal, poland, byzantium, moors,
+;								russia, spain, hungary, slave
+;
+;								if a given faction is not present in a given character
+;								type listing, that faction cannot use characters of that
+;								type - so not all factions have access to all character
+;								professions
+;
+;	dictionary				specifies dictionary entry for character type name
+;
+;								note that there is one dictionary entry per type per
+;								faction set, allowing different names for the same
+;								character type - ie a diplomat barabarian could be a
+;								'chieftain', while a southern_european might be a 'legatus'
+;
+;	strat_model				model to represent the character on the strategy map
+;
+;	battle_model			model to represent the character on the battle map (optional)
+;	battle_equip			equipment character has on the battle field must be followed by a  weapon type,
+;							(not missile weapon type) and armour type
+;
+;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+starting_action_points	80	; default value for all characters and pathfinding calculations
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+type			named character
+
+actions			moving_normal, moving_quickmarch, garrison, assault, attack, besiege, entrench, ambush, diplomacy, bribe, exchange, building_fort, building_watchtower
+wage_base		200
+starting_action_points	180
+
+faction			hungary
+dictionary		2
+strat_model		hun_general
+strat_model		hun_heir				          	; heir
+strat_model		hun_leader					        ; leader
+strat_model		hun_general
+strat_model		hun_general_3_noble_1_Anjou
+strat_model		hun_general_3_noble_2_Frankopan
+strat_model		hun_general_3_noble_4_Lackfi
+strat_model		hun_general_3_noble_3_Garai
+strat_model		hun_general_3_noble_5_Luxembourg
+strat_model		hun_general_3_noble_6_Hunyadi										  
+strat_model		hun_general
+battle_model	hun_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			croatia
+dictionary		2
+strat_model		hun_general
+strat_model		cro_heir				            ; heir
+strat_model		cro_leader					        ; leader
+strat_model		hun_general
+strat_model		cro_general_3_noble_1_Subic
+strat_model		cro_general_3_noble_2_Babonic
+strat_model		cro_general_3_noble_3_Kurjakovic
+strat_model		cro_general_3_noble_4_Nelipic
+strat_model		rhd_general
+strat_model		wur_general_3_noble_5_Hohenzolern
+strat_model		hun_general						
+battle_model	hun_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			bosnia
+dictionary		2
+strat_model		bsn_general
+strat_model		bsn_heir				          	 ; heir
+strat_model		bsn_leader					         ; leader
+strat_model		bsn_general
+strat_model		bsn_general_3_noble_1_Kotromanic
+strat_model		bsn_general_3_noble_2_Hrvatinic
+strat_model		bsn_general_3_noble_3_Kosaca
+strat_model		bsn_general_3_noble_4_Sankovic
+battle_model	bsn_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			ragusa
+dictionary		15
+strat_model		rag_general
+strat_model		rag_heir				          	  ; heir
+strat_model		rag_leader					          ; leader
+strat_model		rag_general
+strat_model		rag_general
+strat_model		rag_general
+strat_model		rag_general
+strat_model		rag_general
+battle_model	rag_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			serbia
+dictionary		2
+strat_model		srb_general
+strat_model		bul_heir				    	      ; heir
+strat_model		srb_leader					          ; leader
+strat_model		srb_general
+strat_model		srb_general_3_noble_1_Nemanjic
+strat_model		srb_general_3_noble_2_Vojinovic
+strat_model		srb_general_3_noble_3_Mladenovic
+strat_model		srb_general_3_noble_4_Mrnjavcevic
+strat_model		srb_general_3_noble_5_Hrebeljanovic 
+strat_model		srb_general_3_noble_6_Balsic
+strat_model		srb_general_3_noble_7_Dejanovic
+battle_model	srb_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			shadow_serbia
+dictionary		2
+strat_model		srb_general
+strat_model		bul_heir			        		  ; heir
+strat_model		srb_leader					          ; leader
+strat_model		srb_general_3_noble_1_Nemanjic
+strat_model		srb_general_3_noble_2_Vojinovic
+strat_model		srb_general_3_noble_3_Mladenovic
+strat_model		srb_general_3_noble_4_Mrnjavcevic
+strat_model		srb_general_3_noble_5_Hrebeljanovic 
+strat_model		srb_general_3_noble_6_Balsic
+strat_model		srb_general_3_noble_7_Dejanovic
+strat_model		srb_general
+battle_model	srb_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			albania
+dictionary		2
+strat_model		alb_general
+strat_model		karl_topia				    	      ; heir
+strat_model		skanderberg					          ; leader
+strat_model		alb_general
+strat_model		alb_general_3_noble_1_Thopia
+strat_model		alb_general_3_noble_2_Kastrioti
+strat_model		alb_general_3_noble_3_Muzaka
+strat_model		alb_general_3_noble_4_Arianiti
+strat_model		alb_general_3_noble_5_Dukagjini
+strat_model		alb_general
+strat_model		alb_general
+strat_model     alb_general
+battle_model	albanian_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			bulgaria
+dictionary		2
+strat_model		bul_general
+strat_model		bul_heir				        	  ; heir
+strat_model		bul_leader					          ; leader
+strat_model		bul_general
+strat_model		bul_general_3_noble_1_shishman
+strat_model		bul_general_3_noble_2_Stratsimir
+strat_model		bul_general_3_noble_3_Terter
+strat_model		bul_general_3_noble_4_Tsablak
+strat_model		bul_general
+battle_model	bul_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			wallachia
+dictionary		2
+strat_model		rom_general
+strat_model		wal_heir					          ; heir
+strat_model		bul_leader					          ; leader
+strat_model		rom_general
+strat_model		wal_general_3_noble_1_Basarab
+strat_model		wal_general_3_noble_2_Craiovescu
+strat_model		wal_general_3_noble_3_Florescu
+strat_model		wal_general_3_noble_4_Balaceanu
+battle_model	wal_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			moldova
+dictionary		2
+strat_model		rom_general
+strat_model		mld_heir					          ; heir
+strat_model		bul_leader					          ; leader
+strat_model		rom_general
+strat_model		mld_general_3_noble_1_Dragos
+strat_model		mld_general_3_noble_2_Bogdan-Musat
+strat_model		mld_general_3_noble_3_Arbore
+strat_model		mld_general_3_noble_4_Hajdau
+battle_model	mld_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			byzantium
+dictionary		2
+strat_model		byz_general
+strat_model		byz_heir					          ; heir
+strat_model		byz_leader					          ; leader
+strat_model		byz_general
+strat_model		byz_general
+strat_model		byz_general
+strat_model		byz_general
+strat_model		byz_general
+battle_model	byz_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			kantakouzenos
+dictionary		2
+strat_model		byz_general
+strat_model		byz_heir					          ; heir
+strat_model		byz_leader					          ; leader
+strat_model		byz_general
+strat_model		byz_general
+strat_model		byz_general
+strat_model		byz_general
+strat_model		byz_general
+strat_model		byz_general					 
+battle_model	byz_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			achaia
+dictionary		2
+strat_model		ach_general
+strat_model		ach_heir					          ; heir
+strat_model		ach_leader					          ; leader
+strat_model		ach_general
+strat_model		ach_general
+strat_model		ach_general
+strat_model		ach_general
+strat_model		ach_general
+strat_model		ach_general
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			rhodes
+dictionary		2
+strat_model		rhd_general
+strat_model		rhd_heir					          ; heir
+strat_model		rhd_leader					          ; leader
+strat_model		rhd_general
+strat_model		rhd_general
+strat_model		rhd_general
+strat_model		rhd_general
+strat_model		rhd_general
+strat_model		rhd_general
+strat_model		rhd_general
+strat_model		rhd_general								   
+battle_model	rhd_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			ottoman
+dictionary		2
+strat_model		tur_general
+strat_model		tur_heir					          ; heir
+strat_model		tur_leader					          ; leader
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+battle_model	turk_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			aydin
+dictionary		2
+strat_model		tur_general
+strat_model		tur_heir					          ; heir
+strat_model		tur_leader					          ; leader
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+battle_model	turk_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			karaman
+dictionary		2
+strat_model		tur_general
+strat_model		tur_heir					          ; heir
+strat_model		tur_leader					          ; leader
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+strat_model		tur_general
+battle_model	turk_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			tatars
+dictionary		2
+strat_model		tat_general
+strat_model		tat_heir				          ; heir
+strat_model		tat_leader				          ; leader
+strat_model		tat_general
+strat_model		tat_general
+strat_model		tat_general
+strat_model		tat_general
+strat_model		tat_general
+battle_model	timurid_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			timurids
+dictionary		2
+strat_model		tat_general
+strat_model		tat_heir				          ; heir
+strat_model		tat_leader				          ; leader
+strat_model		tat_general
+strat_model		tat_general
+strat_model		tat_general
+strat_model		tat_general
+strat_model		tat_general
+battle_model	timurid_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			venice
+dictionary		15
+strat_model		ita_general
+strat_model		itl_heir					          ; heir
+strat_model		ven_leader					          ; leader
+strat_model		ita_general
+strat_model		ita_noble_house_1
+strat_model		ita_noble_house_2
+strat_model		ita_noble_house_3
+strat_model		ita_noble_house_4
+strat_model		ita_noble_house_5
+strat_model		wur_general_3_noble_5_Hohenzolern
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			milan
+dictionary		15
+strat_model		ita_general
+strat_model		itl_heir					          ; heir
+strat_model		mil_leader					          ; leader
+strat_model		ita_general
+strat_model		ita_noble_house_1
+strat_model		ita_noble_house_2
+strat_model		ita_noble_house_3
+strat_model		ita_noble_house_4
+strat_model		ita_noble_house_5
+strat_model		wur_general_3_noble_5_Hohenzolern
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			genoa
+dictionary		15
+strat_model		ita_general
+strat_model		gen_heir					          ; heir
+strat_model		gen_leader					          ; leader
+strat_model		ita_general
+strat_model		ita_noble_house_1
+strat_model		ita_noble_house_2
+strat_model		ita_noble_house_3
+strat_model		ita_noble_house_4
+strat_model		ita_noble_house_5
+strat_model		wur_general_3_noble_5_Hohenzolern
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			florence
+dictionary		15
+strat_model		ita_general
+strat_model		itl_heir					          ; heir
+strat_model		flo_leader					          ; leader
+strat_model		ita_general
+strat_model		ita_noble_house_1
+strat_model		ita_noble_house_2
+strat_model		ita_noble_house_3
+strat_model		ita_noble_house_4
+strat_model		ita_noble_house_5
+strat_model		wur_general_3_noble_5_Hohenzolern
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			papal_states
+dictionary		15
+strat_model		ita_general; default level 0
+strat_model		jukoman_pope						; level 1, faction leader
+strat_model		ita_general						; dummy heir
+strat_model		ita_general
+strat_model		ita_general
+strat_model		ita_general
+strat_model		ita_general
+strat_model		ita_general
+strat_model		jukoman_pope
+strat_model		jukoman_pope
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			naples
+dictionary		15
+strat_model		ita_general
+strat_model		itl_heir					          ; heir
+strat_model		hun_leader					          ; leader
+strat_model		ita_general
+strat_model		ita_noble_house_1
+strat_model		ita_noble_house_2
+strat_model		ita_noble_house_3
+strat_model		ita_noble_house_4
+strat_model		ita_noble_house_5
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			trinacria
+dictionary		15
+strat_model		ita_general
+strat_model		hun_heir					          ; heir
+strat_model		bul_leader					          ; leader
+strat_model		ita_general
+strat_model		ita_noble_house_1
+strat_model		ita_noble_house_2
+strat_model		ita_noble_house_3
+strat_model		ita_noble_house_4
+strat_model		ita_noble_house_5
+battle_model	spn_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			bohemia
+dictionary		2
+strat_model		hun_general
+strat_model		hun_heir					          ; heir
+strat_model		hun_leader					          ; leader
+strat_model		hun_general
+strat_model		hun_general_3_noble_5_Luxembourg
+strat_model		boh_general_3_noble_2_Rosenberg
+strat_model		boh_general_3_noble_3_Kolowrat
+strat_model		hun_general								 
+strat_model		boh_general_3_noble_5_Podiebrad											  
+strat_model		jan_zizka
+strat_model		hussite_general
+battle_model	hun_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			poland
+dictionary		2
+strat_model		hun_general
+strat_model		hun_heir					          ; heir
+strat_model		hun_leader					          ; leader
+strat_model		hun_general
+strat_model		hun_general_3_noble_5_Luxembourg
+strat_model		boh_general_3_noble_2_Rosenberg
+strat_model		boh_general_3_noble_3_Kolowrat
+strat_model		hun_general								 
+strat_model		boh_general_3_noble_5_Podiebrad											  
+strat_model		jan_zizka
+strat_model		hussite_general
+battle_model	hun_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+
+faction			austria
+dictionary		2
+strat_model		hun_general
+strat_model		hun_heir					          ; heir
+strat_model		hun_leader					          ; leader
+strat_model		hun_general
+strat_model		aus_general_3_noble_1_Habsburg
+strat_model		aus_general_3_noble_2_von_Walsee
+strat_model		aus_general_3_noble_3_von_Cilli
+strat_model		aus_general_3_noble_4_von_Meinhardiner-Gorz											 
+strat_model		hun_general_3_noble_5_Luxembourg												  
+strat_model		wur_general_3_noble_5_Hohenzolern
+battle_model	hun_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			bavaria
+dictionary		2
+strat_model		hun_general
+strat_model		hun_heir					          ; heir
+strat_model		hun_leader					          ; leader
+strat_model		hun_general
+strat_model		bav_general_3_noble_1_Wittselbach
+strat_model		bav_general_3_noble_2_von_Hals
+strat_model		bav_general_3_noble_3_Leuchtenburg
+strat_model		bav_general_3_noble_4_von_Sattelbogen
+strat_model		aus_general_3_noble_6_von_Wurttemberg
+strat_model		wur_general_3_noble_5_Hohenzolern
+battle_model	hun_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			switzerland
+dictionary		2
+strat_model		swiss_general
+strat_model		swiss_heir					          ; heir
+strat_model		swiss_leader					      ; leader
+strat_model		swiss_general
+strat_model		swiss_general
+strat_model		swiss_general
+strat_model		swiss_general
+strat_model		swiss_general
+strat_model		swiss_general
+strat_model		wur_general_3_noble_5_Hohenzolern
+battle_model	swiss_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			slave
+dictionary		2
+strat_model		hun_general
+strat_model		hun_general
+strat_model		hun_general
+strat_model		hun_general
+strat_model		jan_zizka
+strat_model		hussite_captain
+strat_model		hussite_captain
+strat_model		albanian
+strat_model		albanian
+strat_model		albanian
+battle_model	hun_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+type			general
+
+actions	moving_normal, moving_quickmarch, garrison, assault, attack, besiege, entrench, ambush, exchange
+wage_base		50
+starting_action_points	160
+
+faction			hungary
+dictionary		2
+strat_model		hun_captain
+battle_model	hun_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			croatia
+dictionary		2
+strat_model		hun_captain
+battle_model	hun_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			bosnia
+dictionary		2
+strat_model		bsn_captain
+battle_model	bsn_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			ragusa
+dictionary		15
+strat_model		rag_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			serbia
+dictionary		2
+strat_model		srb_captain
+battle_model	srb_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			shadow_serbia
+dictionary		2
+strat_model		srb_captain
+battle_model	srb_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			albania
+dictionary		2
+strat_model		albanian
+battle_model	albanian_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			bulgaria
+dictionary		2
+strat_model		bul_captain
+battle_model	bul_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			wallachia
+dictionary		2
+strat_model		wal_captain
+battle_model	wal_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			moldova
+dictionary		2
+strat_model		mld_captain
+battle_model	mld_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			byzantium
+dictionary		2
+strat_model		byz_captain
+battle_model	byz_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			kantakouzenos
+dictionary		2
+strat_model		byz_captain
+battle_model	kat_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			achaia
+dictionary		2
+strat_model		ach_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			rhodes
+dictionary		2
+strat_model		rhd_captain
+battle_model	rhd_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			ottoman
+dictionary		2
+strat_model		ott_captain
+battle_model	tur_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			aydin
+dictionary		2
+strat_model		ayd_captain
+battle_model	tur_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			karaman
+dictionary		2
+strat_model		kar_captain
+battle_model	tur_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			tatars
+dictionary		2
+strat_model		tat_captain
+battle_model	timurid_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			timurids
+dictionary		2
+strat_model		tat_captain
+battle_model	timurid_general
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			venice
+dictionary		15
+strat_model		ita_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			milan
+dictionary		15
+strat_model		ita_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			genoa
+dictionary		15
+strat_model		ita_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			florence
+dictionary		15
+strat_model		ita_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			papal_states
+dictionary		15
+strat_model		ita_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			naples
+dictionary		15
+strat_model		ita_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			trinacria
+dictionary		15
+strat_model		ita_captain
+battle_model	ita_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			bohemia
+dictionary		2
+strat_model		hun_captain
+battle_model	hun_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			poland
+dictionary		2
+strat_model		hun_captain
+battle_model	hun_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+
+faction			austria
+dictionary		2
+strat_model		hun_captain
+battle_model	aus_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			bavaria
+dictionary		2
+strat_model		hun_captain
+battle_model	aus_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			switzerland
+dictionary		2
+strat_model		swiss_captain
+battle_model	swiss_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+faction			slave
+dictionary		2
+strat_model		hun_captain
+battle_model	hun_captain
+battle_equip	gladius, chainmail shirt helmet and rectangular shield
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+type			spy
+
+actions			moving_normal, spying
+wage_base		100
+starting_action_points	250
+
+faction			hungary
+dictionary		2
+strat_model		euro_spy
+
+faction			croatia
+dictionary		2
+strat_model		euro_spy
+
+faction			bosnia
+dictionary		2
+strat_model		euro_spy
+
+faction			ragusa
+dictionary		15
+strat_model		machiavello_spy
+
+faction			serbia
+dictionary		2
+strat_model		euro_spy
+
+faction			shadow_serbia
+dictionary		2
+strat_model		euro_spy
+
+faction			albania
+dictionary		2
+strat_model		euro_spy
+
+faction			bulgaria
+dictionary		2
+strat_model		blg_spy
+
+faction			wallachia
+dictionary		2
+strat_model		oim2_ee_spy
+
+faction			moldova
+dictionary		2
+strat_model		oim2_ee_spy
+
+faction			byzantium
+dictionary		2
+strat_model		byz_spy
+
+faction			kantakouzenos
+dictionary		2
+strat_model		byz_spy
+
+faction			achaia
+dictionary		2
+strat_model		machiavello_spy
+
+faction			rhodes
+dictionary		2
+strat_model		euro_spy
+
+faction			ottoman
+dictionary		2
+strat_model		anatolia_mus_spy
+
+faction			aydin
+dictionary		2
+strat_model		anatolia_mus_spy
+
+faction			karaman
+dictionary		2
+strat_model		anatolia_mus_spy
+
+faction			tatars
+dictionary		2
+strat_model		rusichi_nom_spy
+
+faction			timurids
+dictionary		2
+strat_model		rusichi_nom_spy
+
+faction			venice
+dictionary		15
+strat_model		machiavello_spy
+
+faction			milan
+dictionary		15
+strat_model		machiavello_spy
+
+faction			genoa
+dictionary		15
+strat_model		machiavello_spy
+
+faction			florence
+dictionary		15
+strat_model		machiavello_spy
+
+faction			papal_states
+dictionary		15
+strat_model		machiavello_spy
+
+faction			naples
+dictionary		15
+strat_model		machiavello_spy
+
+faction			trinacria
+dictionary		15
+strat_model		machiavello_spy
+
+faction			bohemia
+dictionary		2
+strat_model		machiavello_spy
+
+faction			poland
+dictionary		2
+strat_model		machiavello_spy
+
+
+faction			austria
+dictionary		2
+strat_model		machiavello_spy
+
+faction			bavaria
+dictionary		2
+strat_model		machiavello_spy
+
+faction			switzerland
+dictionary		2
+strat_model		machiavello_spy
+
+;faction		slave
+;dictionary		2
+;strat_model		northern_spy
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+type			assassin
+
+actions			moving_normal, assassinate, sabotage
+wage_base		200
+starting_action_points	250
+
+faction			hungary
+dictionary		2
+strat_model		euro_assassin
+
+faction			croatia
+dictionary		2
+strat_model		euro_assassin
+
+faction			bosnia
+dictionary		2
+strat_model		euro_assassin
+
+faction			ragusa
+dictionary		15
+strat_model		machiavello_assassin
+
+faction			serbia
+dictionary		2
+strat_model		euro_assassin
+
+faction			shadow_serbia
+dictionary		2
+strat_model		euro_assassin
+
+faction			albania
+dictionary		2
+strat_model		euro_assassin
+
+faction			bulgaria
+dictionary		2
+strat_model		blg_assassin
+
+faction			wallachia
+dictionary		2
+strat_model		oim2_ee_killer
+
+faction			moldova
+dictionary		2
+strat_model		oim2_ee_killer
+
+faction			byzantium
+dictionary		2
+strat_model		byz_assassin
+
+faction			kantakouzenos
+dictionary		2
+strat_model		byz_assassin
+
+faction			achaia
+dictionary		2
+strat_model		machiavello_assassin
+
+faction			rhodes
+dictionary		2
+strat_model		euro_assassin
+
+faction			ottoman
+dictionary		2
+strat_model		anatolia_mus_assassin
+
+faction			aydin
+dictionary		2
+strat_model		anatolia_mus_assassin
+
+faction			karaman
+dictionary		2
+strat_model		anatolia_mus_assassin
+
+faction			tatars
+dictionary		2
+strat_model		rusichi_nom_assassin
+
+faction			timurids
+dictionary		2
+strat_model		rusichi_nom_assassin
+
+faction			venice
+dictionary		15
+strat_model		machiavello_assassin
+
+faction			milan
+dictionary		15
+strat_model		machiavello_assassin
+
+faction			genoa
+dictionary		15
+strat_model		machiavello_assassin
+
+faction			florence
+dictionary		15
+strat_model		machiavello_assassin
+
+faction			papal_states
+dictionary		15
+strat_model		machiavello_assassin
+
+faction			naples
+dictionary		15
+strat_model		machiavello_assassin
+
+faction			trinacria
+dictionary		15
+strat_model		machiavello_assassin
+
+faction			bohemia
+dictionary		2
+strat_model		machiavello_assassin
+
+faction			poland
+dictionary		2
+strat_model		machiavello_assassin
+
+
+faction			austria
+dictionary		2
+strat_model		machiavello_assassin
+
+faction			bavaria
+dictionary		2
+strat_model		machiavello_assassin
+faction			switzerland
+dictionary		2
+strat_model		machiavello_assassin
+
+;faction		slave
+;dictionary		2
+;strat_model		assassin
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+type			diplomat
+
+actions			moving_normal, diplomacy, bribe
+wage_base		50
+starting_action_points	180
+
+faction			hungary
+dictionary		2
+strat_model		hungarian_ambassador
+
+faction			croatia
+dictionary		2
+strat_model		hungarian_ambassador
+
+faction			bosnia
+dictionary		2
+strat_model		hungarian_ambassador
+
+faction			ragusa
+dictionary		15
+strat_model		italian_ambassador
+
+faction			serbia
+dictionary		2
+strat_model		blg_diplomat
+
+faction			shadow_serbia
+dictionary		2
+strat_model		blg_diplomat
+
+faction			albania
+dictionary		2
+strat_model		blg_diplomat
+
+faction			bulgaria
+dictionary		2
+strat_model		blg_diplomat
+
+faction			wallachia
+dictionary		2
+strat_model		oim2_ee_diplomat
+
+faction			moldova
+dictionary		2
+strat_model		oim2_ee_diplomat
+
+faction			byzantium
+dictionary		2
+strat_model		byz_diplomat
+
+faction			kantakouzenos
+dictionary		2
+strat_model		byz_diplomat
+
+faction			achaia
+dictionary		2
+strat_model		italian_ambassador
+
+faction			rhodes
+dictionary		2
+strat_model		italian_ambassador
+
+faction			ottoman
+dictionary		2
+strat_model		ottoman_ambassador
+
+faction			aydin
+dictionary		2
+strat_model		aydin_ambassador
+
+faction			karaman
+dictionary		2
+strat_model		anatolia_mus_diplomat
+
+faction			tatars
+dictionary		2
+strat_model		anatolia_mongol_diplomat
+
+faction			timurids
+dictionary		2
+strat_model		anatolia_mongol_diplomat
+
+faction			venice
+dictionary		15
+strat_model		venetian_ambassador
+
+faction			milan
+dictionary		15
+strat_model		italian_ambassador
+
+faction			genoa
+dictionary		15
+strat_model		italian_ambassador
+
+faction			florence
+dictionary		15
+strat_model		italian_ambassador
+
+faction			papal_states
+dictionary		15
+strat_model		italian_ambassador
+
+faction			naples
+dictionary		15
+strat_model		italian_ambassador
+
+faction			trinacria
+dictionary		15
+strat_model		italian_ambassador
+
+faction			bohemia
+dictionary		2
+strat_model		imperial_ambassador
+
+faction			poland
+dictionary		2
+strat_model		imperial_ambassador
+
+
+faction			austria
+dictionary		2
+strat_model		imperial_ambassador
+
+faction			bavaria
+dictionary		2
+strat_model		imperial_ambassador
+
+faction			switzerland
+dictionary		2
+strat_model		hre_ambassador
+
+;faction			slave
+;dictionary		2
+;strat_model		diplomat
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+type			admiral
+
+actions			moving_normal, quick_sail, blockade, disembark, exchange
+wage_base		75
+starting_action_points	280
+
+faction			hungary
+dictionary		2
+strat_model		senate_admiral
+
+faction			croatia
+dictionary		2
+strat_model		macedon_admiral
+
+faction			bosnia
+dictionary		2
+strat_model		macedon_admiral
+
+faction			ragusa
+dictionary		15
+strat_model		macedon_admiral
+
+faction			serbia
+dictionary		2
+strat_model		macedon_admiral
+
+faction			shadow_serbia
+dictionary		2
+strat_model		macedon_admiral
+
+faction			albania
+dictionary		2
+strat_model		macedon_admiral
+
+faction			bulgaria
+dictionary		2
+strat_model		macedon_admiral
+
+faction			wallachia
+dictionary		2
+strat_model		parthia_admiral
+
+faction			moldova
+dictionary		2
+strat_model		parthia_admiral
+
+faction			byzantium
+dictionary		2
+strat_model		macedon_admiral
+
+faction			kantakouzenos
+dictionary		2
+strat_model		macedon_admiral
+
+faction			achaia
+dictionary		2
+strat_model		senate_admiral
+
+faction			rhodes
+dictionary		2
+strat_model		senate_admiral
+
+faction			ottoman
+dictionary		2
+strat_model		carthage_admiral
+
+faction			aydin
+dictionary		2
+strat_model		carthage_admiral
+
+faction			karaman
+dictionary		2
+strat_model		carthage_admiral
+
+faction			tatars
+dictionary		2
+strat_model		carthage_admiral
+
+faction			timurids
+dictionary		2
+strat_model		carthage_admiral
+
+faction			venice
+dictionary		15
+strat_model		macedon_admiral
+
+faction			milan
+dictionary		15
+strat_model		senate_admiral
+
+faction			genoa
+dictionary		15
+strat_model		senate_admiral
+
+faction			florence
+dictionary		15
+strat_model		macedon_admiral
+
+faction			papal_states
+dictionary		15
+strat_model		senate_admiral
+
+faction			naples
+dictionary		15
+strat_model		senate_admiral
+
+faction			trinacria
+dictionary		15
+strat_model		senate_admiral
+
+faction			bohemia
+dictionary		2
+strat_model		senate_admiral
+
+faction			poland
+dictionary		2
+strat_model		senate_admiral
+
+
+faction			austria
+dictionary		2
+strat_model		senate_admiral
+
+faction			bavaria
+dictionary		2
+strat_model		senate_admiral
+
+faction			switzerland
+dictionary		2
+strat_model		senate_admiral
+
+faction			slave
+dictionary		2
+strat_model		slave_admiral
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+type			princess
+
+actions			moving_normal, diplomacy, bribe, marry
+wage_base		250
+starting_action_points	160
+
+faction			hungary
+dictionary		2
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+
+faction			croatia
+dictionary		2
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+
+faction			bosnia
+dictionary		2
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+
+faction			ragusa
+dictionary		15
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+
+faction			serbia
+dictionary		2
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+
+faction			shadow_serbia
+dictionary		2
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+
+faction			albania
+dictionary		2
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+
+faction			bulgaria
+dictionary		2
+strat_model		blg_princess
+strat_model		blg_princess
+strat_model		blg_princess
+strat_model		blg_princess
+strat_model		blg_princess
+strat_model		blg_princess
+strat_model		blg_princess
+strat_model		blg_princess
+
+faction			wallachia
+dictionary		2
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+
+faction			moldova
+dictionary		2
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+strat_model		oim2_ee_princess
+
+faction			byzantium
+dictionary		2
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+
+faction			kantakouzenos
+dictionary		2
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+strat_model		byz_princess
+
+faction			achaia
+dictionary		2
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+
+faction			rhodes
+dictionary		2
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+strat_model		euro_princess
+
+faction			ottoman
+dictionary		2
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+
+faction			aydin
+dictionary		2
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+
+faction			karaman
+dictionary		2
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+strat_model		islamic_princess
+
+faction			tatars
+dictionary		2
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+
+faction			timurids
+dictionary		2
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+strat_model		rusichi_nom_princess
+
+faction			venice
+dictionary		15
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+
+faction			milan
+dictionary		15
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+
+faction			genoa
+dictionary		15
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+
+faction			florence
+dictionary		15
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+
+faction			papal_states ;should never appear in game
+dictionary		15
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+
+faction			naples
+dictionary		15
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+
+faction			trinacria
+dictionary		15
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+strat_model		oim2_spainish_princess
+
+faction			bohemia
+dictionary		2
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+
+faction			poland
+dictionary		2
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+
+
+faction			austria
+dictionary		2
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+
+faction			bavaria
+dictionary		2
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+
+faction			switzerland
+dictionary		2
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+strat_model		oim2_german_princess
+
+;faction			slave
+;dictionary		2
+;strat_model		princess
+;strat_model		princess
+;strat_model		princess
+;strat_model		princess
+;strat_model		princess
+;strat_model		princess
+;strat_model		princess
+;strat_model		princess
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+type			merchant
+
+actions			moving_normal, acquire
+wage_base		0
+starting_action_points	225
+
+faction			hungary
+dictionary		2
+strat_model		machiavello_merchant
+
+faction			bohemia
+dictionary		2
+strat_model		machiavello_merchant
+
+faction			poland
+dictionary		2
+strat_model		machiavello_merchant
+
+
+faction			croatia
+dictionary		2
+strat_model		machiavello_merchant
+
+faction			bosnia
+dictionary		2
+strat_model		northern_merchant
+
+faction			ragusa
+dictionary		15
+strat_model		machiavello_merchant
+
+faction			serbia
+dictionary		2
+strat_model		northern_merchant
+
+faction			shadow_serbia
+dictionary		2
+strat_model		northern_merchant
+
+faction			albania
+dictionary		2
+strat_model		northern_merchant
+
+faction			bulgaria
+dictionary		2
+strat_model		northern_merchant
+
+faction			wallachia
+dictionary		2
+strat_model		oim2_ee_merchant
+
+faction			moldova
+dictionary		2
+strat_model		oim2_ee_merchant
+
+faction			byzantium
+dictionary		2
+strat_model		southern_merchant
+
+faction			kantakouzenos
+dictionary		2
+strat_model		southern_merchant
+
+faction			achaia
+dictionary		2
+strat_model		machiavello_merchant
+
+faction			rhodes
+dictionary		2
+strat_model		machiavello_merchant
+
+faction			ottoman
+dictionary		2
+strat_model		islamic_merchant
+
+faction			aydin
+dictionary		2
+strat_model		islamic_merchant
+
+faction			karaman
+dictionary		2
+strat_model		islamic_merchant
+
+faction			tatars
+dictionary		2
+strat_model		islamic_merchant
+
+faction			timurids
+dictionary		2
+strat_model		islamic_merchant
+
+faction			venice
+dictionary		15
+strat_model		machiavello_merchant
+
+faction			milan
+dictionary		15
+strat_model		machiavello_merchant
+
+faction			genoa
+dictionary		15
+strat_model		machiavello_merchant
+
+faction			florence
+dictionary		15
+strat_model		machiavello_merchant
+
+faction			papal_states
+dictionary		15
+strat_model		machiavello_merchant
+
+faction			naples
+dictionary		15
+strat_model		machiavello_merchant
+
+faction			trinacria
+dictionary		15
+strat_model		machiavello_merchant
+
+faction			austria
+dictionary		2
+strat_model		machiavello_merchant
+
+faction			bavaria
+dictionary		2
+strat_model		machiavello_merchant
+faction			switzerland
+dictionary		2
+strat_model		machiavello_merchant
+
+;faction		slave
+;dictionary		2
+;strat_model		merchant
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+type			priest
+
+actions			moving_normal, denounce
+wage_base		50
+starting_action_points	80
+
+faction			hungary
+dictionary		2
+strat_model		euro_priest_1_presbyter						; default model
+strat_model		euro_priest_2_bishop						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			croatia
+dictionary		2
+strat_model		euro_priest_1_presbyter						; default model
+strat_model		euro_priest_2_bishop						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			bosnia
+dictionary		2
+strat_model		euro_priest_1_presbyter						; default model
+strat_model		euro_priest_2_bishop						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			ragusa
+dictionary		15
+strat_model		machiavello_priest					; default model
+strat_model		machiavello_vescovo					; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			serbia
+dictionary		2
+strat_model		byz_priest_1_presbyter					; lvl 0
+strat_model		byz_priest_2_bishop					; lvl 1
+strat_model		byz_priest_3_archbishop					; lvl 2
+strat_model		byz_priest_4_metropolitan				; lvl 3
+strat_model		byz_priest_5_patriarch					; lvl 4
+
+faction			shadow_serbia
+dictionary		2
+strat_model		byz_priest_1_presbyter					; lvl 0
+strat_model		byz_priest_2_bishop					; lvl 1
+strat_model		byz_priest_3_archbishop					; lvl 2
+strat_model		byz_priest_4_metropolitan				; lvl 3
+strat_model		byz_priest_5_patriarch					; lvl 4
+
+faction			albania
+dictionary		2
+strat_model		byz_priest_1_presbyter					; lvl 0
+strat_model		byz_priest_2_bishop					; lvl 1
+strat_model		byz_priest_3_archbishop					; lvl 2
+strat_model		byz_priest_4_metropolitan				; lvl 3
+strat_model		byz_priest_5_patriarch					; lvl 4
+
+faction			bulgaria
+dictionary		2
+strat_model		byz_priest_1_presbyter					; lvl 0
+strat_model		byz_priest_2_bishop					; lvl 1
+strat_model		byz_priest_3_archbishop					; lvl 2
+strat_model		byz_priest_4_metropolitan				; lvl 3
+strat_model		byz_priest_5_patriarch					; lvl 4					; advanced priest
+
+faction			wallachia
+dictionary		2
+strat_model		oim2_russia_priest					; default model
+strat_model		oim2_russia_mitropolit					; medium level priest
+strat_model		oim2_pravosl_patriarch					; advanced priest
+
+faction			moldova
+dictionary		2
+strat_model		oim2_russia_priest					; default model
+strat_model		oim2_russia_mitropolit					; medium level priest
+strat_model		oim2_pravosl_patriarch					; advanced priest
+
+faction			byzantium
+dictionary		2
+strat_model		byz_priest_1_presbyter					; lvl 0
+strat_model		byz_priest_2_bishop					; lvl 1
+strat_model		byz_priest_3_archbishop					; lvl 2
+strat_model		byz_priest_4_metropolitan				; lvl 3
+strat_model		byz_priest_5_patriarch					; lvl 4
+
+faction			kantakouzenos
+dictionary		2
+strat_model		byz_priest_1_presbyter					; lvl 0
+strat_model		byz_priest_2_bishop					; lvl 1
+strat_model		byz_priest_3_archbishop					; lvl 2
+strat_model		byz_priest_4_metropolitan				; lvl 3
+strat_model		byz_priest_5_patriarch					; lvl 4
+
+faction			achaia
+dictionary		2
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			rhodes
+dictionary		2
+strat_model		euro_priest_1_presbyter						; default model
+strat_model		euro_priest_2_bishop						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			ottoman
+dictionary		2
+strat_model		anatolia_mus_ulem						; default model
+strat_model		anatolia_mus_ulem						; medium level priest
+strat_model		anatolia_mus_ulem						; advanced priest
+
+faction			aydin
+dictionary		2
+strat_model		anatolia_mus_ulem						; default model
+strat_model		anatolia_mus_ulem						; medium level priest
+strat_model		anatolia_mus_ulem						; advanced priest
+
+faction			karaman
+dictionary		2
+strat_model		anatolia_mus_ulem						; default model
+strat_model		anatolia_mus_ulem						; medium level priest
+strat_model		anatolia_mus_ulem						; advanced priest
+
+faction			tatars
+dictionary		2
+strat_model		anatolia_mus_ulem						; default model
+strat_model		anatolia_mus_ulem						; medium level priest
+strat_model		anatolia_mus_ulem						; advanced priest
+
+faction			timurids
+dictionary		2
+strat_model		anatolia_mus_ulem						; default model
+strat_model		anatolia_mus_ulem						; medium level priest
+strat_model		anatolia_mus_ulem						; advanced priest
+
+faction			venice
+dictionary		15
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			milan
+dictionary		15
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			genoa
+dictionary		15
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			florence
+dictionary		15
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			papal_states
+dictionary		15
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			naples
+dictionary		15
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			trinacria
+dictionary		15
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			bohemia
+dictionary		2
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			poland
+dictionary		2
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+
+faction			austria
+dictionary		2
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			bavaria
+dictionary		2
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+faction			switzerland
+dictionary		2
+strat_model		machiavello_priest						; default model
+strat_model		machiavello_vescovo						; medium level priest
+strat_model		machiavello_cardinale					; advanced priest
+
+;faction		slave
+;dictionary		2
+;strat_model		priest						; default model
+;strat_model		bishop						; medium level priest
+;strat_model		cardinal					; advanced priest
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+type			heretic
+
+actions			moving_normal
+wage_base		0
+starting_action_points	160
+
+faction			slave
+dictionary		2
+strat_model		heretic
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+type			witch
+
+actions			moving_normal
+wage_base		0
+starting_action_points	0
+
+faction			slave
+dictionary		2
+strat_model		witch
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+type			inquisitor
+
+actions			moving_normal, denounce
+wage_base		0
+starting_action_points	160
+
+faction			papal_states
+dictionary		15
+strat_model		inquisitor
+
+
+

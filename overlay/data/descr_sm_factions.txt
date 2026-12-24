@@ -1,0 +1,698 @@
+;
+;	Tsardoms alpha 0.1
+;	 mod rebuild, overhaul clean-up
+;	 by dcadastro, 2017-2018
+;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; faction description
+;;  logo_index          gets resolved from STRATEGY_SPRITE_PAGE
+;;  small_logo_index    gets resolved from SHARED_SPRITE_PAGE
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;1
+faction						hungary
+culture						northern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_hungary.cas
+rebel_symbol				models_strat/symbols/symbol_hungary_rebels.cas
+primary_colour				red 234, green 89, blue 70
+secondary_colour			red 0, green 128, blue 3
+loading_logo				loading_screen/symbols/symbol128_hungary.tga
+standard_index				19
+logo_index					FACTION_LOGO_HUNGARY
+small_logo_index			SMALL_FACTION_LOGO_HUNGARY
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;2
+faction						croatia
+culture						northern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_croatia.cas
+rebel_symbol				models_strat/symbols/symbol_croatia_rebels.cas
+primary_colour				red 237, green 217, blue 157
+secondary_colour			red 181, green 36, blue 36
+loading_logo				loading_screen/symbols/symbol128_hungary.tga
+standard_index				27
+logo_index					FACTION_LOGO_CROATIA
+small_logo_index			SMALL_FACTION_LOGO_CROATIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;3
+faction						bosnia
+culture						slavic
+religion					krstjani
+symbol						models_strat/symbols/symbol_bosnia.cas
+rebel_symbol				models_strat/symbols/symbol_bosnia_rebels.cas
+primary_colour				red 25, green 53, blue 160
+secondary_colour			red 239, green 239, blue 239
+loading_logo				loading_screen/symbols/symbol128_france.tga
+standard_index				4
+logo_index					FACTION_LOGO_BOSNIA
+small_logo_index			SMALL_FACTION_LOGO_BOSNIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;4
+faction						ragusa
+culture						southern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_ragusa.cas
+rebel_symbol				models_strat/symbols/symbol_ragusa_rebels.cas
+primary_colour				red 220, green 220, blue 220
+secondary_colour			red 155, green 155, blue 155
+loading_logo				loading_screen/symbols/symbol128_sicily.tga
+standard_index				8
+logo_index					FACTION_LOGO_RAGUSA
+small_logo_index			SMALL_FACTION_LOGO_RAGUSA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			no
+has_family_tree				no
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;5
+faction						serbia, shadowed_by shadow_serbia
+culture						slavic
+religion					sorthodox
+symbol						models_strat/symbols/symbol_serbia.cas
+rebel_symbol				models_strat/symbols/symbol_serbia_rebels.cas
+primary_colour				red 253, green 219, blue 0
+secondary_colour			red 225, green 139, blue 33
+loading_logo				loading_screen/symbols/symbol128_spain.tga
+standard_index				6
+logo_index					FACTION_LOGO_SERBIA
+small_logo_index			SMALL_FACTION_LOGO_SERBIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;6
+faction						shadow_serbia, shadowing serbia
+culture						slavic
+religion					sorthodox
+symbol						models_strat/symbols/symbol_shadow_serbia.cas
+rebel_symbol				models_strat/symbols/symbol_serbia_rebels.cas
+primary_colour				red 219, green 63, blue 46
+secondary_colour			red 236, green 139, blue 34
+loading_logo				loading_screen/symbols/symbol128_spain.tga
+standard_index				30
+logo_index					FACTION_LOGO_SHADOW_SERBIA
+small_logo_index			SMALL_FACTION_LOGO_SHADOW_SERBIA
+triumph_value				5
+custom_battle_availability	no
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;7
+
+faction						albania
+culture						slavic
+religion					orthodox
+symbol						models_strat/symbols/symbol_albania.cas
+rebel_symbol				models_strat/symbols/symbol_albania_rebels.cas
+primary_colour				red 13, green 103, blue 147
+secondary_colour			red 188, green 46, blue 46
+loading_logo				loading_screen/symbols/symbol128_slaves.tga
+standard_index				20
+logo_index					FACTION_LOGO_ALBANIA
+small_logo_index			SMALL_FACTION_LOGO_ALBANIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;8
+faction						bulgaria
+culture						slavic
+religion					borthodox
+symbol						models_strat/symbols/symbol_bulgaria.cas
+rebel_symbol				models_strat/symbols/symbol_bulgaria_rebels.cas
+primary_colour				red 243, green 187, blue 60
+secondary_colour			red 214, green 116, blue 63
+loading_logo				loading_screen/symbols/symbol128_bulgaria.tga
+standard_index				17
+logo_index					FACTION_LOGO_BULGARIA
+small_logo_index			SMALL_FACTION_LOGO_BULGARIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;9
+faction						wallachia
+culture						eastern_european
+religion					orthodox
+symbol						models_strat/symbols/symbol_wallachia.cas
+rebel_symbol				models_strat/symbols/symbol_wallachia_rebels.cas
+primary_colour				red 0, green 85, blue 147
+secondary_colour			red 249, green 187, blue 0
+loading_logo				loading_screen/symbols/symbol128_wallachia.tga
+standard_index				14
+logo_index					FACTION_LOGO_WALLACHIA
+small_logo_index			SMALL_FACTION_LOGO_WALLACHIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;10
+faction						moldova
+culture						eastern_european
+religion					orthodox
+symbol						models_strat/symbols/symbol_moldova.cas
+rebel_symbol				models_strat/symbols/symbol_moldova_rebels.cas
+primary_colour				red 166, green 1, blue 7
+secondary_colour			red 218, green 164, blue 0
+loading_logo				loading_screen/symbols/symbol128_moldova.tga
+standard_index				7
+logo_index					FACTION_LOGO_MOLDOVA
+small_logo_index			SMALL_FACTION_LOGO_MOLDOVA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;11
+faction						byzantium
+culture						greek
+religion					orthodox
+symbol						models_strat/symbols/symbol_byzantium.cas
+rebel_symbol				models_strat/symbols/symbol_byzantium_rebels.cas
+primary_colour				red 133, green 18, blue 137
+secondary_colour			red 104, green 8, blue 107
+loading_logo				loading_screen/symbols/symbol128_byzantium.tga
+standard_index				21
+logo_index					FACTION_LOGO_BYZANTIUM
+small_logo_index			SMALL_FACTION_LOGO_BYZANTIUM
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;12
+faction						kantakouzenos
+culture						greek
+religion					orthodox
+symbol						models_strat/symbols/symbol_kantakouzenos.cas
+rebel_symbol				models_strat/symbols/symbol_kantakouzenos_rebels.cas
+primary_colour				red 155, green 15, blue 60
+secondary_colour			red 228, green 152, blue 72
+loading_logo				loading_screen/symbols/symbol128_kantakouzenos.tga
+standard_index				23
+logo_index					FACTION_LOGO_KANTAKOUZENOS
+small_logo_index			SMALL_FACTION_LOGO_KANTAKOUZENOS
+triumph_value				5
+custom_battle_availability	no
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;13
+faction						achaia
+culture						mediterranean
+religion					catholic
+symbol						models_strat/symbols/symbol_achaia.cas
+rebel_symbol				models_strat/symbols/symbol_achaia_rebels.cas
+primary_colour				red 82, green 59, blue 217
+secondary_colour			red 240, green 168, blue 168
+loading_logo				loading_screen/symbols/symbol128_achaia.tga
+standard_index				26
+logo_index					FACTION_LOGO_ACHAIA
+small_logo_index			SMALL_FACTION_LOGO_ACHAIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		yes
+can_have_princess			no
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;14
+faction						rhodes
+culture						mediterranean
+religion					catholic
+symbol						models_strat/symbols/symbol_rhodes.cas
+rebel_symbol				models_strat/symbols/symbol_rhodes_rebels.cas
+primary_colour				red 219, green 63, blue 42
+secondary_colour			red 245, green 195, blue 185
+loading_logo				loading_screen/symbols/symbol128_rhodes.tga
+standard_index				12
+logo_index					FACTION_LOGO_RHODES
+small_logo_index			SMALL_FACTION_LOGO_RHODES
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		yes
+can_have_princess			no
+has_family_tree				no
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;15
+faction						ottoman
+culture						middle_eastern
+religion					islam
+symbol						models_strat/symbols/symbol_ottoman.cas
+rebel_symbol				models_strat/symbols/symbol_islamic_rebels.cas
+primary_colour				red 35, green 120, blue 6
+secondary_colour			red 255, green 210, blue 0
+loading_logo				loading_screen/symbols/symbol128_ottoman.tga
+standard_index				9
+logo_index					FACTION_LOGO_OTTOMAN
+small_logo_index			SMALL_FACTION_LOGO_OTTOMAN
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;16
+faction						aydin
+culture						middle_eastern
+religion					islam
+symbol						models_strat/symbols/symbol_aydin.cas
+rebel_symbol				models_strat/symbols/symbol_islamic_rebels.cas
+primary_colour				red 120, green 0, blue 2
+secondary_colour			red 0, green 0, blue 0
+loading_logo				loading_screen/symbols/symbol128_aydin.tga
+standard_index				5
+logo_index					FACTION_LOGO_AYDIN
+small_logo_index			SMALL_FACTION_LOGO_AYDIN
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;17
+faction						karaman
+culture						middle_eastern
+religion					islam
+symbol						models_strat/symbols/symbol_karaman.cas
+rebel_symbol				models_strat/symbols/symbol_islamic_rebels.cas
+primary_colour				red 0, green 0, blue 85
+secondary_colour			red 239, green 239, blue 239
+loading_logo				loading_screen/symbols/symbol128_karaman.tga
+standard_index				16
+logo_index					FACTION_LOGO_KARAMAN
+small_logo_index			SMALL_FACTION_LOGO_KARAMAN
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;18
+faction						tatars
+culture						middle_eastern
+religion					islam
+symbol						models_strat/symbols/symbol_tatars.cas
+rebel_symbol				models_strat/symbols/symbol_islamic_rebels.cas
+primary_colour				red 0, green 200, blue 255
+secondary_colour			red 255, green 255, blue 0
+loading_logo				loading_screen/symbols/symbol128_france.tga
+standard_index				10
+logo_index					FACTION_LOGO_TATARS
+small_logo_index			SMALL_FACTION_LOGO_TATARS
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;19
+faction						venice
+culture						southern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_venice.cas
+rebel_symbol				models_strat/symbols/symbol_italy_rebels.cas
+primary_colour				red 121, green 3, blue 3
+secondary_colour			red 221, green 176, blue 69
+loading_logo				loading_screen/symbols/symbol128_venice.tga
+standard_index				0
+logo_index					FACTION_LOGO_VENICE
+small_logo_index			SMALL_FACTION_LOGO_VENICE
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			no
+has_family_tree				no
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;20
+faction						milan
+culture						southern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_milan_new.cas
+rebel_symbol				models_strat/symbols/symbol_italy_rebels.cas
+primary_colour				red 129, green 174, blue 196
+secondary_colour			red 1, green 82, blue 9
+loading_logo				loading_screen/symbols/symbol128_milan.tga
+standard_index				2
+logo_index					FACTION_LOGO_MILAN
+small_logo_index			SMALL_FACTION_LOGO_MILAN
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;21
+faction						genoa
+culture						southern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_genoa.cas
+rebel_symbol				models_strat/symbols/symbol_italy_rebels.cas
+primary_colour				red 245, green 235, blue 235
+secondary_colour			red 196, green 27, blue 18
+loading_logo				loading_screen/symbols/symbol128_genoa.tga
+standard_index				13
+logo_index					FACTION_LOGO_GENOA
+small_logo_index			SMALL_FACTION_LOGO_GENOA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			no
+has_family_tree				no
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;22
+faction						florence
+culture						southern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_florence.cas
+rebel_symbol				models_strat/symbols/symbol_italy_rebels.cas
+primary_colour				red 230, green 170, blue 170
+secondary_colour			red 188, green 46, blue 46
+loading_logo				loading_screen/symbols/symbol128_florence.tga
+standard_index				24
+logo_index					FACTION_LOGO_FLORENCE
+small_logo_index			SMALL_FACTION_LOGO_FLORENCE
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			no
+has_family_tree				no
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;23
+faction						papal_states
+culture						southern_european
+religion					catholic
+special_faction_type				papal_faction
+symbol						models_strat/symbols/symbol_papal_states.CAS
+rebel_symbol				models_strat/symbols/symbol_papal_states_rebels.cas
+primary_colour				red 236, green 225, blue 131
+secondary_colour			red 221, green 176, blue 69
+loading_logo				loading_screen/symbols/symbol128_papal_states.tga
+standard_index				3
+logo_index					FACTION_LOGO_PAPAL_STATES
+small_logo_index			SMALL_FACTION_LOGO_PAPAL_STATES
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		no
+can_have_princess			no
+has_family_tree				no
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;24
+faction						naples
+culture						mediterranean
+religion					catholic
+symbol						models_strat/symbols/symbol_naples.cas
+rebel_symbol				models_strat/symbols/symbol_naples_rebels.cas
+primary_colour				red 0, green 16, blue 163
+secondary_colour			red 255, green 210, blue 0
+loading_logo				loading_screen/symbols/symbol128_naples.tga
+standard_index				1
+logo_index					FACTION_LOGO_NAPLES
+small_logo_index			SMALL_FACTION_LOGO_NAPLES
+triumph_value				5
+custom_battle_availability	yes
+can_sap						yes
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;25
+faction						trinacria
+culture						mediterranean
+religion					catholic
+symbol						models_strat/symbols/symbol_trinacria.cas
+rebel_symbol				models_strat/symbols/symbol_trinacria_rebels.cas
+primary_colour				red 243, green 147, blue 0
+secondary_colour			red 215, green 0, blue 0
+loading_logo				loading_screen/symbols/symbol128_trinacria.tga
+standard_index				18
+logo_index					FACTION_LOGO_TRINACRIA
+small_logo_index			SMALL_FACTION_LOGO_TRINACRIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		yes
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;26
+faction						bohemia
+culture						northern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_bohemia.cas
+rebel_symbol				models_strat/symbols/symbol_bohemia_rebels.cas
+primary_colour				red 135, green 0, blue 31
+secondary_colour			red 0, green 132, blue 255
+loading_logo				loading_screen/symbols/symbol128_austria.tga
+standard_index				28
+logo_index					FACTION_LOGO_BOHEMIA
+small_logo_index			SMALL_FACTION_LOGO_BOHEMIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;27
+faction						austria
+culture						northern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_austria_new.cas
+rebel_symbol				models_strat/symbols/symbol_hre_rebels.cas
+primary_colour				red 0, green 0, blue 0
+secondary_colour			red 255, green 210, blue 0
+loading_logo				loading_screen/symbols/symbol128_austria.tga
+standard_index				11
+logo_index					FACTION_LOGO_AUSTRIA
+small_logo_index			SMALL_FACTION_LOGO_AUSTRIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;28
+faction						bavaria
+culture						northern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_bavaria.cas
+rebel_symbol				models_strat/symbols/symbol_hre_rebels.cas
+primary_colour				red 0, green 128, blue 255
+secondary_colour			red 128, green 192, blue 255
+loading_logo				loading_screen/symbols/symbol128_bulgaria.tga
+standard_index				29
+logo_index					FACTION_LOGO_BAVARIA
+small_logo_index			SMALL_FACTION_LOGO_BAVARIA
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;29
+faction						switzerland
+culture						northern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_swiss.cas
+rebel_symbol				models_strat/symbols/symbol_hre_rebels.cas
+primary_colour				red 188, green 0, blue 7
+secondary_colour			red 244, green 244, blue 244
+loading_logo				loading_screen/symbols/symbol128_switzerland.tga
+standard_index				25
+logo_index					FACTION_LOGO_SWITZERLAND
+small_logo_index			SMALL_FACTION_LOGO_SWITZERLAND
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			no
+has_family_tree				no
+disband_to_pools                no
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;30
+faction						timurids, spawned_on_event
+culture						middle_eastern
+religion					islam
+symbol						models_strat/symbols/symbol_timurids.cas
+rebel_symbol				models_strat/symbols/symbol_islamic_rebels.cas
+primary_colour				red 0, green 0, blue 0
+secondary_colour			red 215, green 0, blue 0
+loading_logo				loading_screen/symbols/symbol128_timurids.tga
+standard_index				22
+logo_index					FACTION_LOGO_TIMURID
+small_logo_index			SMALL_FACTION_LOGO_TIMURID
+triumph_value				5
+custom_battle_availability		yes
+horde_min_units					10
+horde_max_units					19
+horde_max_units_reduction_every_horde		10
+horde_unit_per_settlement_population		250
+horde_min_named_characters			2
+horde_max_percent_army_stack			100
+horde_disband_percent_on_settlement_capture	0
+horde_unit					Timurid Horse Archers
+horde_unit					Timurid Lancers	
+horde_unit					Timurid Spearmen
+horde_unit					Sarbadar Heavy Infantry
+horde_unit					Turkmen Tribal Horsemen
+horde_unit					Tatar Horse Archers
+horde_unit					Tatar Foot Archers
+horde_unit					Kurdish Javelinmen
+horde_unit					ME Bombard
+can_sap						yes
+prefers_naval_invasions		no
+can_have_princess			no
+has_family_tree				yes
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;31
+faction						poland
+culture						northern_european
+religion					catholic
+symbol						models_strat/symbols/symbol_poland.cas
+rebel_symbol				models_strat/symbols/symbol_poland_rebels.cas
+primary_colour				red 235, green 235, blue 235
+secondary_colour			red 205, green 25, blue 25
+loading_logo				loading_screen/symbols/symbol128_poland.tga
+standard_index				15
+logo_index					FACTION_LOGO_POLAND
+small_logo_index			SMALL_FACTION_LOGO_POLAND
+triumph_value				5
+custom_battle_availability	yes
+can_sap						no
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				yes
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+faction						slave
+culture						southern_european
+religion					heretic
+;special_faction_type				slave_faction
+symbol						models_strat/symbols/symbol_slave.cas
+rebel_symbol				models_strat/symbols/symbol_slave.cas
+primary_colour				red 152, green 140, blue 91
+secondary_colour			red 112, green 98, blue 70
+loading_logo				loading_screen/symbols/symbol128_slaves.tga
+standard_index				31
+logo_index					FACTION_LOGO_REBELS
+small_logo_index			SMALL_FACTION_LOGO_REBELS
+triumph_value				5
+custom_battle_availability	no
+can_sap						yes
+prefers_naval_invasions		no
+can_have_princess			yes
+has_family_tree				no
+disband_to_pools                no

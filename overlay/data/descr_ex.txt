@@ -1,0 +1,338 @@
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Extended settings
+; Override any game parameters here.
+; This file is optional ? delete it to use defaults.
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Sound ? rolloff controls 3D distance attenuation
+; Lower values = sounds carry further
+; OG: 0.4 (designed for a zoomed-in camera)
+rolloff_factor 0.25
+
+; Strategy map sound rolloff (same scale as above)
+stratmap_rolloff_factor 0.4
+
+; Shrink campaign settlement labels as the camera pulls back (default false).
+;settlement_label_zoom true
+
+; Optional strategy-map colours: 0-255 sRGB; uncomment to override. Overlay alphas stay unchanged.
+; Agent/army/fleet/settlement selection and hover markers (default sRGB 66 230 0).
+;stratmap_selection_colour 66 230 0
+; Player movement range (default 0 255 32).
+;stratmap_own_extents_colour 0 255 32
+; Enemy movement range (default 255 255 0).
+;stratmap_enemy_extents_colour 255 255 0
+; Enemy zones of control (default 190 35 30).
+;stratmap_zoc_colour 190 35 30
+
+; Doppler pitch-shift from camera movement (0 = off, 1 = realistic)
+doppler_factor 0.3
+
+; Campaign move orders cut the character's idle or 'selected' animation short (blended) instead of
+; waiting for it to end. For long idle loops, such as a rocking ship. (default false)
+strat_move_cuts_idle false
+
+; Maximum number of factions (default in M2: 31, RTW: 21)
+; Increase to support more factions in mods
+max_factions 64
+
+; Battle camera height limits (above terrain, in world units)
+; Min: how close you can zoom in (default 0.1, floor 0.1)
+; Max: how far you can zoom out (default 100.0)
+camera_min_height 0.1
+camera_max_height 100.0
+
+; Instant camera snap with no rotation when clicking units or unit cards
+snap_battle_camera false
+
+; How fast the battle clock, sun and night advance. 1.0 is the current engine rate.
+battle_time_multiplier 1.0
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; UI
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Battle unit groups. Default (omit, or "new"): G makes a draggable line,
+; Ctrl+G locks the formation in place.
+; vanilla: G locks the formation (original TW), Ctrl+G stretches it into a line.
+;unit_group_mode vanilla
+
+; Hide character age display in UI (default false)
+hide_age false
+
+; Hide settlement upgrade population requirement (default false)
+hide_upgrade_pop false
+
+; Disable the player console (tilde key). Scripts still work. (default false)
+disable_console false
+
+; Classic campaign settlement panel in 20-unit games: building cards per row
+; (construction tab), unit cards per row (recruitment tab), both 1-16, and the
+; rows both tabs show (1-6). The cards are sized so the rows fill the panel.
+; The queues hold one row's worth (at least
+; the original 6 buildings and 9 units, at most 9 and 11).
+; 6, 9 and 2 are the original game's layout (default); 9, 11 and 3 match the
+; 40-unit layout. 40-unit games keep their own fixed layout.
+settlement_buildings_per_row 6
+settlement_units_per_row 9
+settlement_card_rows 2
+
+; Minimum seconds the main loading screen must stay visible before closing.
+; Useful so players can finish reading quote / tip text on fast machines.
+; 0 disables the delay entirely. Fractional values allowed.
+minimum_load_time 0
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Gameplay
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Any general can attempt night attacks regardless of traits (default false)
+easy_nightfight false
+
+; Limit each general to building/removing one watchtower per turn (default false)
+one_watchtower_per_general_per_turn false
+
+; Limit each general to building one fort per turn (default false)
+one_fort_per_general_per_turn false
+
+; Armies and fleets of factions you are not at war with (neutral or allied) do not block your movement:
+; paths go through their tiles (a move never ends on one) and they have no zone of control over you.
+; Settlements and forts block as before. (default false)
+pass_through_neutral_armies false
+
+; Frozen sea tiles: map_frozen.tga beside map_regions.tga (one pixel per tile, same size) marks sea tiles:
+;   white (255 255 255) = always frozen (glaciers), grey (128 128 128) = always frozen (a flat floe),
+;   light blue (128 192 255) = frozen on winter turns, black = open water.
+; Ships can't enter frozen tiles; a fleet on a tile that freezes is stuck there until the thaw (armies can
+; still board it or land from it, and nothing can attack it or be attacked by it). A port's dock tile is
+; never frozen. Without map_frozen.tga nothing changes. (default false)
+; The campaign editor paints map_frozen.tga in its Frozen sea mode (whatever this says) and saves it beside
+; map_regions.tga once the map has any ice.
+frozen_sea_tiles false
+; The floes drawn over frozen tiles (the glaciers are models in data/terrain/aerial_map/frozen_sea): the winter
+; ice's and the always-frozen floe's textures (repeating, under data/), how many tiles one repeat covers, and how
+; opaque they are (0..1).
+;frozen_sea_winter_texture terrain/aerial_map/frozen_sea/ice.tga
+;frozen_sea_texture_tiles 4
+;frozen_sea_winter_opacity 0.8
+;frozen_sea_floe_texture terrain/aerial_map/frozen_sea/ice2.tga
+;frozen_sea_floe_texture_tiles 4
+;frozen_sea_floe_opacity 1
+
+; Free-upkeep slots free the most expensive garrisoned units first (default false).
+; Set true to free the cheapest units first instead. Applies to free_upkeep and the
+; free_upkeep_infantry, free_upkeep_cavalry and free_upkeep_siege category slots.
+free_upkeep_cheap_first false
+
+; Protectorates (vassals) run their own invasion planning and may consider naval invasions
+; (default false = vanilla: a protectorate never plans invasions).
+protectorate_invasions_enable false
+
+; Client/suzerain status (Rome 2 satrapy analog), separate from protectorate. Default false.
+client_status_enable false
+
+; Roads over land bridges (the green sea crossings of map_features.tga). When true, road building may
+; step over a land bridge: roads between regions and from a capital to its port can then lead to a
+; bridge and continue on the other bank (useful for maps with sailable rivers). On the map the road
+; fades into the water at each bank, like at a river crossing.
+; Only roads built after loading change; check the map's roads before turning it on. (default false)
+land_bridge_roads false
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Bribery
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Toggle whether diplomats can bribe armies (default true)
+bribe_armies true
+
+; Toggle whether diplomats can bribe settlements (default true)
+bribe_settlements true
+
+; Cost multiplier for army bribes (default 1.0)
+bribe_cost_army 1.0
+
+; Cost multiplier for settlement bribes (default 1.0)
+bribe_cost_settlement 1.0
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Siege surrender
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; A garrison (settlement or fort) that sees no chance gives up without a battle: as an army arrives to
+; besiege or storm it, and again every turn of the siege. Odds = attacker strength against the garrison
+; (walls counted) plus the land armies of its faction and its allies within the relief radius. Human-owned
+; and siege_immune settlements never give up. The besieger takes it as if it had starved out. (default false)
+siege_surrender false
+
+; At or below these odds a garrison never gives up (default 4.0)
+siege_surrender_odds 4.0
+
+; Odds at which the chance reaches siege_surrender_max_chance (default 10.0)
+siege_surrender_odds_certain 10.0
+
+; Highest chance per check, 0-1 (default 0.8)
+siege_surrender_max_chance 0.8
+
+; Armies of the defending faction and its allies within this many tiles count as relief (default 10)
+siege_surrender_relief_radius 10
+
+; Garrison strength is multiplied by 1 + this per wall level (default 0.5)
+siege_surrender_wall_bonus 0.5
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Horde
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Initial XP for horde units (0-9, default 0)
+horde_initial_xp 0
+
+; Initial armor upgrade level for horde units (0-3, default 0)
+horde_initial_armor 0
+
+; Initial weapon upgrade level for horde units (0-3, default 0)
+horde_initial_weapon 0
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Battle range indicator
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Disc colour, r g b (0-255)
+range_indicator_colour 60 200 255
+
+; Alpha at the edge (0-1)
+range_indicator_peak_alpha 0.67
+
+; Alpha of the inside (0-1)
+range_indicator_floor_alpha 0.02
+
+; Inward fade width from the edge as a fraction of the radius (0-1)
+range_indicator_falloff 0.18
+
+; Outer-edge softness; small = crisp (0-1)
+range_indicator_fuzz 0.008
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Battle visuals
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Night battles: what fraction of a unit's men carry a lit torch.
+;
+; OG defaults 0.12 / 0.3
+torch_bearer_ratio 0.25
+torch_bearer_ratio_max 0.5
+
+
+; Separate capacities of this size for death pools and surface marks (default 192, max 4096).
+; At capacity new decals replace the oldest. Airborne drops use one quarter of the limit. 0 disables the effect.
+; Purely visual so any value is safe for multiplayer.
+blood_pool_limit 192
+
+; Maximum corpses on the battlefield at once (default 1600).
+; Above the limit, the oldest corpse on the field is removed.
+; This is purely visual in Medieval 2 - corpses don't block anything,
+; so any value is safe for multiplayer.
+corpse_limit 1600
+
+; AI dismounting in campaign field battles (Medieval II). A defending AI army with less than
+; ai_dismount_infantry_share of its fighting units as infantry puts up to ai_dismount_max_share
+; of its heavy melee cavalry on foot before it deploys, heaviest first (rounded down, so a single
+; knight unit stays mounted). Never the general's bodyguard. ai_dismount_min_armour additionally
+; requires that armour on foot. Sieges are not affected. Changes the battle: MP players must match.
+ai_dismount_field true
+ai_dismount_min_armour 0
+ai_dismount_infantry_share 0.4
+ai_dismount_max_share 0.5
+
+; Minimum right click drag distance before formation indicator is rendered.
+; Default lowered from 100 > 25 to be more responsive.
+min_rightclick_drag 25.0
+
+; UI unit flash button duration in seconds, float range(1.0-600.0).
+unit_flash_duration 5.0
+
+; Controls how often the UI unit flash occurs in seconds, range(1.0-600.0).
+; Setting lower than unit_flash_duration will make it flash slower.
+; Cannot be set higher than unit_flash_duration or they will be forced to match.
+unit_flash_frequency 5.0
+
+; Colour alpha of the UI unit flash colour, range(0-127).
+unit_flash_intensity 80
+
+; show_waypoints hotkey(default space) also highlights all units when held.
+; Uses same unit_flash_intensity setting to set alpha
+space_unit_highlight true
+
+; Set the RGB highlight colours for own, allied and enemy units, also affects the colour of unit cards if also shown on highlight.
+; Colour alpha of the UI unit flash colour, range(0-127).
+; Set highlight_faction_colour to use the faction's primary colour instead of RGB values.
+highlight_faction_colour false
+highlight_own_colour 0 255 0
+highlight_allied_colour 0 0 255
+highlight_enemy_colour 255 0 0
+highlight_alpha 80
+
+
+; Always show unit cards above units in battle.
+show_unit_card_always false
+
+; Always show the general's portrait or unit card (if captain) above the unit.
+show_general_card_always false
+
+; Size of the hovered unit card, range(0.1-2.0).
+show_unit_card_size 0.9
+
+; Multiplier for the ground albedo which scales this install's terrain art to real terrain
+; brightness. M2's albedo layer medians 0.1216 linear; real terrain albedo is 0.20-0.30 so we've doubled it.
+; A mod shipping its own terrain textures should set its own value.
+ground_albedo_scale 1.5
+
+; Allow the battle camera to go below the water surface (look underwater).
+; When true the camera is only kept above the terrain/seabed, not the water. (default false)
+allow_underwater_camera false
+; Max depth (world units) the camera may go below the water surface when allow_underwater_camera is true.
+; The seabed always caps it. Omit for no limit.
+; underwater_camera_depth 20.0
+
+; What the bodies of men and mounts that die in the water do (all ride the water_ex swell while afloat,
+; drifting with the water - along the waves, down rivers - and washing up on a shore they near):
+;   spin  - turn round and round on the surface
+;   float - lie on the surface in their last pose, gently rocking
+;   sink  - float, then slowly sink to the bed
+; water_corpse_sink_delay: seconds a body floats before it sinks, range(0-600).
+; water_corpse_sink_speed: metres per second it sinks at, range(0.01-10).
+; water_corpse_drift: share of the water's speed a body drifts at (1 = the waves / river, 0 = none), range(0-4).
+; Purely visual - safe for multiplayer at any value.
+water_corpses sink
+water_corpse_sink_delay 8.0
+water_corpse_sink_speed 0.25
+water_corpse_drift 0.5
+
+; Whether the water_ex swell moves a body while its death animation plays in the water.
+; true  - the dying body rides the waves like the living swimmers
+; false - the death animation plays without the swell, held at the spot on the waves where the swimmer
+;         died (it eases onto the moving swell once the animation is done)
+; Purely visual - safe for multiplayer at any value.
+water_death_anim_swell true
+
+; Extra animation skeletons: a mod's data/descr_skeleton_ex.txt (same format as descr_skeleton.txt) is
+; read after the animation pack, so new skeleton types can be added without repacking every animation.
+; A type may name a `parent` from the pack and replace only some of its anims; an anim not in the pack
+; is read from its loose .cas. No setting: the file being there turns it on.
+
+; ---- Campaign map models (M2EX). All off by default (the base game).
+; Script models placed with game.models.drawAt play the animation stored in their .cas (node
+; rotation and translation keys, like battle model_anim buildings): each geometry moves with the node
+; it is bound to, looping, each copy at its own phase. Models without keys draw as before. When off,
+; every script model is drawn as one still piece, and an animated .cas then draws with all its
+; pieces at the model origin. Models set on a tile with setModel never animate. (default false)
+animated_script_models false
+
+; Trade wagons on the campaign map roads cast a ground shadow, as in the base game. false: no
+; shadow under them (the shadow jumps between 16 fixed facings as a wagon turns). (default true)
+road_wagon_shadows true
+
+; The trade wagon and boat models are set per climate in descr_aerial_map_ex.txt.
+
+; Optional settlement queue limits. When omitted the army size and panel rows determine the limits.
+; settlement_building_queue_limit 6     ; 1..9
+; settlement_recruitment_queue_limit 9  ; 1..11

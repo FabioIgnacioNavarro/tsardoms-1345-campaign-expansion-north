@@ -1,0 +1,18 @@
+# Auto-detect text files, keep Windows CRLF for Medieval II data files only where appropriate
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.lua text eol=lf
+
+# Binary assets
+*.tga binary
+*.dds binary
+*.texture binary
+*.mesh binary
+*.cas binary
+*.spr binary
+*.sd binary
+*.png binary
+*.ico binary
+*.modeldb binary

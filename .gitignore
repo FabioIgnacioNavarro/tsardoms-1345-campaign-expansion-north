@@ -1,0 +1,25 @@
+# Generated game/cache files
+*.rwm
+*.strings.bin
+*.bak*
+*.dmp
+*.log
+*.lnt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Runtime EOP state files
+overlay/eopData/eopScriptsenacted_decisions.lua
+overlay/eopData/eopScriptsexpandedDiplomacyList.lua
+
+# Local-only backups or archives
+_backup_*/
+*.zip
+*.7z
+*.rar
+
+# IDE / OS
+.vscode/
+.idea/

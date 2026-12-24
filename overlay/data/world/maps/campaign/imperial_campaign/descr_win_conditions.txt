@@ -1,0 +1,191 @@
+hungary
+hold_regions Buda_Region Gyulafehervar_Region Kassa_Region Nandorfehervar_Region Zagreb_Region Zadar_Region Knin_Region Bihac_Region Targoviste_Region Suceava_Region Jajce_Region
+take_regions 60
+short_campaign hold_regions Buda_Region Gyulafehervar_Region Kassa_Region Nandorfehervar_Region Zagreb_Region Zadar_Region
+take_regions 25
+outlive wallachia moldova
+
+croatia
+hold_regions Knin_Region Bihac_Region Split_Region Zadar_Region Zagreb_Region Jajce_Region Pozega_Region Blagaj_Region Ragusa_Region Pola_Region
+take_regions 20
+short_campaign hold_regions Knin_Region Bihac_Region Split_Region Zadar_Region Zagreb_Region Jajce_Region
+take_regions 10
+outlive bosnia
+
+bosnia
+hold_regions Bobovac_Region Jajce_Region Blagaj_Region Split_Region Knin_Region Kotor_Region Uzice_Region
+take_regions 35
+short_campaign hold_regions Bobovac_Region Jajce_Region Blagaj_Region Split_Region
+take_regions 15
+outlive croatia
+
+ragusa
+hold_regions Ragusa_Region Ston_Region Kotor_Region Blagaj_Region Split_Region Novo_Brdo_Region Ancona_Region
+take_regions 20
+short_campaign hold_regions Ragusa_Region Ston_Region Kotor_Region
+take_regions 10
+
+serbia
+hold_regions Skopje_Region Prizren_Region Branicevo_Region Nis_Region Skadar_Region Blagaj_Region Serrai_Region Nandorfehervar_Region Plovdiv_Region Constantinople_Region
+take_regions 60
+short_campaign hold_regions Skopje_Region Prizren_Region Branicevo_Region Nis_Region Skadar_Region Blagaj_Region Serrai_Region
+take_regions 25
+
+albania
+hold_regions Kruje_Region Durazzo_Region Valona_Region Skadar_Region Ohrid_Region Prizren_Region Novo_Brdo_Region Ioannina_Region
+take_regions 30
+short_campaign hold_regions Kruje_Region Durazzo_Region Valona_Region Skadar_Region
+take_regions 12
+
+bulgaria
+hold_regions Tarnovo_Region Plovdiv_Region Bdin_Region Sredets_Region Nesebar_Region Nis_Region Tsepina_Region Skopje_Region Nandorfehervar_Region Constantinople_Region
+take_regions 60
+short_campaign hold_regions Tarnovo_Region Plovdiv_Region Bdin_Region Sredets_Region Nesebar_Region Nis_Region Tsepina_Region
+take_regions 25
+
+wallachia
+hold_regions Arges_Region Targoviste_Region Fagaras_Region Craiova_Region Giurgiu_Region Braila_Region Karvuna_Region Chilia_Region Gyulafehervar_Region
+take_regions 35
+short_campaign hold_regions Arges_Region Targoviste_Region Fagaras_Region Craiova_Region Giurgiu_Region Braila_Region
+take_regions 15
+
+moldova
+hold_regions Suceava_Region Cetatea_Alba_Region Targu_Neamt_Region Chilia_Region Iasi_Region Hotin_Region Halicz_Region Kamianets_Region Kronstadt_Region Ozu-Cale_Region
+take_regions 35
+short_campaign hold_regions Suceava_Region Cetatea_Alba_Region Targu_Neamt_Region Chilia_Region Iasi_Region Hotin_Region
+take_regions 15
+
+tatars
+hold_regions Qirim_Region Oleski_Region Ozu-Cale_Region Caffa_Region Cetatea_Alba_Region Suceava_Region Halicz_Region Kamianets_Region Karvuna_Region Targoviste_Region Braila_Region
+take_regions 40
+short_campaign hold_regions Qirim_Region Oleski_Region Ozu-Cale_Region Caffa_Region Cetatea_Alba_Region Suceava_Region
+take_regions 15
+outlive moldova
+
+byzantium
+hold_regions Constantinople_Region Adrianople_Region Salonica_Region Plovdiv_Region Nesebar_Region Athens_Region Iznik_Region Candia_Region Rhodes_Region
+take_regions 50
+short_campaign hold_regions Constantinople_Region Adrianople_Region Salonica_Region Plovdiv_Region Nesebar_Region Athens_Region
+take_regions 15
+outlive kantakouzenos
+
+kantakouzenos
+hold_regions Constantinople_Region Adrianople_Region Salonica_Region Plovdiv_Region Serrai_Region Athens_Region Iznik_Region Candia_Region Rhodes_Region
+take_regions 50
+short_campaign hold_regions Constantinople_Region Adrianople_Region Salonica_Region Plovdiv_Region Serrai_Region Athens_Region
+take_regions 15
+outlive byzantium
+
+achaia
+hold_regions Athens_Region Corinth_Region Neopatria_Region Larissa_Region Mystras_Region Negroponte_Region Salonica_Region Kallipolis_Region Constantinople_Region
+take_regions 30
+short_campaign hold_regions Athens_Region Corinth_Region Neopatria_Region Larissa_Region Mystras_Region Negroponte_Region
+take_regions 12
+
+rhodes
+hold_regions Rhodes_Region Smyrna_Region Nicosie_Region Kos_Region Milas_Region Guzelhisar_Region Manisa_Region
+take_regions 30
+short_campaign hold_regions Rhodes_Region Smyrna_Region Nicosie_Region Kos_Region
+take_regions 12
+outlive aydin
+
+ottoman
+hold_regions Bursa_Region Constantinople_Region Adrianople_Region Angora_Region Iznik_Region Guzelhisar_Region Konya_Region Tarnovo_Region Skopje_Region Bobovac_Region Buda_Region Mystras_Region
+take_regions 100
+short_campaign hold_regions Bursa_Region Constantinople_Region Adrianople_Region Konya_Region Guzelhisar_Region
+take_regions 30
+outlive byzantium
+
+aydin
+hold_regions Guzelhisar_Region Milas_Region Smyrna_Region Beskaza_Region Manisa_Region Mytilene_Region Rhodes_Region Chio_Region Candia_Region Nicosie_Region
+take_regions 30
+short_campaign hold_regions Guzelhisar_Region Milas_Region Smyrna_Region Beskaza_Region Manisa_Region Mytilene_Region
+take_regions 15
+outlive rhodes
+
+karaman
+hold_regions Konya_Region Karaman_Region Aksehir_Region Alaiye_Region Kara_Hissar_Region Adalia_Region Angora_Region Kutahya_Region Philadelphia_Region
+take_regions 50
+short_campaign hold_regions Konya_Region Karaman_Region Aksehir_Region Alaiye_Region Kara_Hissar_Region Adalia_Region
+take_regions 10
+
+venice
+hold_regions Venezia_Region Candia_Region Treviso_Region Pola_Region Zadar_Region Split_Region Kotor_Region Verona_Region Caffa_Region Constantinople_Region
+take_regions 50
+short_campaign hold_regions Venezia_Region Candia_Region Treviso_Region Pola_Region Zadar_Region
+take_regions 15
+outlive genoa
+
+milan
+hold_regions Milan_Region Brescia_Region Como_Region Asti_Region Parma_Region Bologna_Region
+take_regions 40
+short_campaign hold_regions Milan_Region Brescia_Region Como_Region Asti_Region
+take_regions 15
+
+genoa
+hold_regions Genova_Region Galata_Region Caffa_Region Chio_Region Amastri_Region Bonifacio_Region Cetatea_Alba_Region Cagliari_Region Chilia_Region Mytilene_Region Cetatea_Alba_Region Qirim_Region
+take_regions 40
+short_campaign hold_regions Genova_Region Galata_Region Caffa_Region Chio_Region Amastri_Region Bonifacio_Region
+take_regions 15
+outlive venice
+
+florence
+hold_regions Firenze_Region Arezzo_Region Pisa_Region Siena_Region Lucca_Region Athens_Region Corinth_Region Neopatria_Region
+take_regions 30
+short_campaign hold_regions Firenze_Region Arezzo_Region Pisa_Region
+take_regions 12
+
+naples
+hold_regions Napoli_Region Taranto_Region Salerno_Region Lecce_Region Durazzo_Region Corfu_Region Lepanto_Region Palermo_Region Messina_Region Siracusa_Region Andreville_Region Constantinople_Region
+take_regions 50
+short_campaign hold_regions Napoli_Region Taranto_Region Salerno_Region Lecce_Region Durazzo_Region Corfu_Region Lepanto_Region Palermo_Region Messina_Region Siracusa_Region
+take_regions 20
+outlive trinacria
+
+trinacria
+hold_regions Palermo_Region Messina_Region Siracusa_Region Napoli_Region Taranto_Region Salerno_Region Cagliari_Region Bonifacio_Region Athens_Region Corinth_Region Neopatria_Region Constantinople_Region
+take_regions 30
+short_campaign hold_regions Palermo_Region Messina_Region Siracusa_Region Napoli_Region Taranto_Region Salerno_Region Cagliari_Region
+take_regions 12
+outlive naples
+
+bohemia
+hold_regions Ceske_Budejovice_Region Brunn_Region Pozsony_Region Straubing_Region Munchen_Region Trient_Region
+take_regions 35
+short_campaign hold_regions Brunn_Region Pozsony_Region Straubing_Region Munchen_Region Trient_Region
+take_regions 12
+
+austria
+hold_regions Wien_Region Gratz_Region Cilli_Region Laibach_Region Sankt_Veit_Region Linz_Region Freiburg_Region Innsbruck_Region Trient_Region Gorz_Region Salzburg_Region Ceske_Budejovice_Region Brunn_Region Zurich_Region Milan_Region
+take_regions 50
+short_campaign hold_regions Wien_Region Gratz_Region Cilli_Region Laibach_Region Sankt_Veit_Region Linz_Region Freiburg_Region Innsbruck_Region Trient_Region Gorz_Region
+take_regions 15
+outlive switzerland
+
+bavaria
+hold_regions Munchen_Region Straubing_Region Ingolstadt_Region Innsbruck_Region Salzburg_Region Augsburg_Region Stuttgart_Region Strassburg_Region Linz_Region Freiburg_Region Ceske_Budejovice_Region Brunn_Region Wien_Region Milan_Region
+take_regions 40
+short_campaign hold_regions Munchen_Region Straubing_Region Ingolstadt_Region Innsbruck_Region Salzburg_Region Augsburg_Region Stuttgart_Region Strassburg_Region Ceske_Budejovice_Region Linz_Region
+take_regions 12
+outlive austria
+
+switzerland
+hold_regions Luzern_Region Zurich_Region Bern_Region Chur_Region Como_Region Freiburg_Region Konstanz_Region Innsbruck_Region
+take_regions 30
+short_campaign hold_regions Luzern_Region Zurich_Region Bern_Region Chur_Region Como_Region
+take_regions 10
+outlive austria
+
+timurids
+hold_regions Angora_Region Smyrna_Region
+take_regions 40
+short_campaign hold_regions Angora_Region Smyrna_Region
+take_regions 15
+outlive ottoman
+
+poland
+hold_regions Krakow_Region Pilzno_Region
+take_regions 30
+short_campaign hold_regions Krakow_Region Pilzno_Region
+take_regions 12
+outlive hungary
