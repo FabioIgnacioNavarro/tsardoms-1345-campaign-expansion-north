@@ -887,7 +887,7 @@ Halicz_Region
 	moldova
 	Principality_of_Galicia-Volhynia_Rebels
 	219 54 92
-	core_hungary, core_romania, core_tatar, aor_steppe, mines
+	core_hungary, core_romania, core_tatar, aor_steppe, mines, aor_poland
 	5
 	2
 	religions { catholic 40 orthodox 60 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 0 hussite 0 heretic 0 }
@@ -1834,7 +1834,7 @@ Krakow_Region
 	hungary
 	Polish_Rebels
 	47 114 193
-	regional_capital, mines, krakow, core_poland
+	regional_capital, mines, krakow, core_poland, aor_poland
 	5
 	7
 	religions { catholic 77 orthodox 11 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 7 hussite 0 heretic 5 }
@@ -1843,7 +1843,7 @@ Pilzno_Region
 	hungary
 	Polish_Rebels
 	142 44 67
-	none, core_poland
+	none, core_poland, aor_poland
 	5
 	1
 	religions { catholic 61 orthodox 24 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 9 hussite 0 heretic 6 }
@@ -1852,7 +1852,7 @@ Lwow_Region
 	moldova
 	Ruthenian_Rebels
 	154 203 164
-	regional_capital, aor_steppe, mines
+	regional_capital, aor_steppe, mines, aor_poland
 	5
 	5
 	religions { catholic 54 orthodox 29 borthodox 0 sorthodox 0 krstjani 0 islam 0 judaism 9 hussite 0 heretic 8 }

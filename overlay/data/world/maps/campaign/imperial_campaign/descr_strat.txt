@@ -18295,6 +18295,54 @@ unit		Krakow Banner				exp 0 armour 0 weapon_lvl 0
 unit		Polish Knights				exp 0 armour 0 weapon_lvl 0
 unit		Gendarmes				exp 0 armour 0 weapon_lvl 0
 
+; TEST BATTLE MODELS - Poland Missing Roster Stack (18 units)
+character	TestPol RosterB, named character, male, age 30, x 182, y 322
+traits		Ethnic_Polish 1 , ReligionStarter 1 , LoyaltyStarter 1
+army
+unit		Bohemian Bodyguard				exp 0 armour 0 weapon_lvl 0
+unit		Polish Feudal Knights				exp 0 armour 0 weapon_lvl 0
+unit		Russian Vityaz Cavalry				exp 0 armour 0 weapon_lvl 0
+unit		Tatar Lancers				exp 0 armour 0 weapon_lvl 0
+unit		German Knights				exp 0 armour 0 weapon_lvl 0
+unit		Ducal Guard Spearmen				exp 0 armour 0 weapon_lvl 0
+unit		Dismounted Druzhina				exp 0 armour 0 weapon_lvl 0
+unit		German Spearmen				exp 0 armour 0 weapon_lvl 0
+unit		Bohemian Macemen				exp 0 armour 0 weapon_lvl 0
+unit		Bohemian Archers				exp 0 armour 0 weapon_lvl 0
+unit		Luchniki Militia				exp 0 armour 0 weapon_lvl 0
+unit		Tatar Foot Archers				exp 0 armour 0 weapon_lvl 0
+unit		Ruthenian Peasants				exp 0 armour 0 weapon_lvl 0
+unit		Hajduks				exp 0 armour 0 weapon_lvl 0
+unit		German Pikemen				exp 0 armour 0 weapon_lvl 0
+unit		Bohemian Flailmen				exp 0 armour 0 weapon_lvl 0
+unit		Mercenary Crossbowmen				exp 0 armour 0 weapon_lvl 0
+unit		Mercenary Arquebusiers				exp 0 armour 0 weapon_lvl 0
+
+; TEST BATTLE MODELS - Poland Regional Roster Stack (20 units)
+character	TestPol RosterC, named character, male, age 30, x 183, y 322
+traits		Ethnic_Polish 1 , ReligionStarter 1 , LoyaltyStarter 1
+army
+unit		Cossack Marauders				exp 0 armour 0 weapon_lvl 0
+unit		Croatian Light Pikemen				exp 0 armour 0 weapon_lvl 0
+unit		Eastern Musketeer				exp 0 armour 0 weapon_lvl 0
+unit		Hungarian Crossbow Militia				exp 0 armour 0 weapon_lvl 0
+unit		Hungarian Hussars				exp 0 armour 0 weapon_lvl 0
+unit		Hussite Halberdiers				exp 0 armour 0 weapon_lvl 0
+unit		Hussite Pavise Crossbowmen				exp 0 armour 0 weapon_lvl 0
+unit		Hussite Pavise Handgunners				exp 0 armour 0 weapon_lvl 0
+unit		Landsknecht Halberdiers				exp 0 armour 0 weapon_lvl 0
+unit		Landsknecht Pikemen				exp 0 armour 0 weapon_lvl 0
+unit		Lithuanian Boyars				exp 0 armour 0 weapon_lvl 0
+unit		Lithuanian Spearmen				exp 0 armour 0 weapon_lvl 0
+unit		Mounted Crossbowmen				exp 0 armour 0 weapon_lvl 0
+unit		Musketeers				exp 0 armour 0 weapon_lvl 0
+unit		Plaiesi Border Riders				exp 0 armour 0 weapon_lvl 0
+unit		Rus Horse Archers				exp 0 armour 0 weapon_lvl 0
+unit		Rus Javelinmen				exp 0 armour 0 weapon_lvl 0
+unit		Ruthenian Spearmen				exp 0 armour 0 weapon_lvl 0
+unit		Tatar Horse Archers Mercs				exp 0 armour 0 weapon_lvl 0
+unit		carrohus crew1				exp 0 armour 0 weapon_lvl 0
+
 faction	slave, trader smith
 ai_label	skynet_default
 denari	1000000

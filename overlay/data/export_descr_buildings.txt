@@ -16,7 +16,7 @@
 
 
 
-hidden_resources non-existent regional_capital unique_city core_hungary core_croatia core_bosnia core_ragusa core_serbia core_albania core_bulgaria core_romania core_tatar core_byzantine core_achaia core_rhodes core_turkish core_venice core_milan core_genoa core_florence core_papal core_naples core_trinacria core_swiss core_austria core_bavaria core_bohemia aor_albania aor_transylvania aor_steppe aor_italy constantinople teutonic_knights_chapter_house hospitaller_knights_chapter_house mines coastal river_trade crusade jihad no_pirates thesallonika aor_karaman maritime_colony aor_anatolia aor_milan aor_suceava silkroad saxon_quarter buda cilli core_kiev ferrara krakow prague core_poland
+hidden_resources non-existent regional_capital unique_city core_hungary core_croatia core_bosnia core_ragusa core_serbia core_albania core_bulgaria core_romania core_tatar core_byzantine core_achaia core_rhodes core_turkish core_venice core_milan core_genoa core_florence core_papal core_naples core_trinacria core_swiss core_austria core_bavaria core_bohemia aor_albania aor_transylvania aor_steppe aor_italy constantinople teutonic_knights_chapter_house hospitaller_knights_chapter_house mines coastal river_trade crusade jihad no_pirates thesallonika aor_karaman maritime_colony aor_anatolia aor_milan aor_suceava silkroad saxon_quarter buda cilli core_kiev ferrara krakow prague core_poland aor_poland
 
 ;;; removed hidden_resources: sparta rome italy america atlantic arguin no_brigands horde_target explorers_guild swordsmiths_guild woodsmens_guild
 
@@ -11335,11 +11335,8 @@ building barracks
 
             {
                 ; --- Poland core recruitment ---
-                recruit_pool "Peasants"  1   0.15   3  0  requires factions { poland, }
-                recruit_pool "Burg Spearmen"  1   0.1   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Luchniki Militia"  1   0.1   2  0  requires factions { hungary, moldova, tatars, } and hidden_resource aor_steppe
-                recruit_pool "Luchniki Militia"  1   0.1   2  0  requires factions { poland, } and hidden_resource core_tatar
 
 ; HUNGARY (CITY BARRACKS) TIER 1
 
@@ -12139,6 +12136,8 @@ building barracks
 
 
 
+                recruit_pool "Ruthenian Peasants"  1   0.125   2  1  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_tatar or hidden_resource core_poland
+                recruit_pool "Luchniki Militia"  1   0.1   2  1  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -12169,8 +12168,6 @@ building barracks
 
             {
                 ; --- Poland core recruitment ---
-                recruit_pool "Burg Spearmen"  1   0.125   2  0  requires factions { poland, }
-                recruit_pool "Burg Crossbowmen"  1   0.1   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Lithuanian Archers"  1   0.1   2  0  requires factions { all, } and hidden_resource aor_steppe
                 recruit_pool "Luchniki Militia"  1   0.1   2  0  requires factions { hungary, moldova, tatars, } and hidden_resource aor_steppe
@@ -13745,6 +13742,10 @@ building barracks
 
 
 
+                recruit_pool "Burg Spearmen"  1   0.112   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Crossbowmen"  1   0.112   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Ruthenian Peasants"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
+                recruit_pool "Luchniki Militia"  1   0.112   2  1  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -13775,9 +13776,6 @@ building barracks
 
             {
                 ; --- Poland core recruitment ---
-                recruit_pool "Burg Halberdiers"  1   0.1   2  0  requires factions { poland, }
-                recruit_pool "Burg Crossbowmen"  1   0.125   2  0  requires factions { poland, }
-                recruit_pool "Burg Spearmen"  1   0.125   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Lithuanian Archers"  1   0.1   2  0  requires factions { all, } and hidden_resource aor_steppe
                 recruit_pool "Lithuanian Crossbowmen"  1   0.1   2  0  requires factions { all, } and hidden_resource aor_steppe
@@ -15807,6 +15805,15 @@ building barracks
 
 
 
+                recruit_pool "Croatian Light Pikemen"  1   0.112   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter ITALIAN_PIKEMEN 1
+                recruit_pool "Croatian Light Pikemen"  0   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and not hidden_resource core_poland and event_counter ITALIAN_PIKEMEN 1
+                recruit_pool "Cheremis Arquebusiers"  1   0.1   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Cheremis Arquebusiers"  0   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Burg Halberdiers"  1   0.112   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Spearmen"  1   0.125   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Crossbowmen"  1   0.125   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Ruthenian Peasants"  1   0.167   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
+                recruit_pool "Luchniki Militia"  1   0.125   2  1  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -15837,9 +15844,6 @@ building barracks
 
             {
                 ; --- Poland core recruitment ---
-                recruit_pool "Burg Halberdiers"  1   0.125   2  0  requires factions { poland, }
-                recruit_pool "Pavise Crossbowmen"  1   0.1   2  0  requires factions { poland, }
-                recruit_pool "Burg Crossbowmen"  1   0.125   2  0  requires factions { poland, }
                 recruit_pool "Polish Lancers"  1   0.084   1  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Hussite Halberdiers Bohemia"  1   0.1   2  0  requires factions { bohemia, } and hidden_resource core_bohemia and event_counter HUSSITES 1
@@ -18112,6 +18116,19 @@ building barracks
 
                 recruit_pool "Fityan Swordsmen"  1  0.076923  2  0  requires factions { karaman, } and building_present_min_level turkish_settlement_policy turkish_autonomy2 and not hidden_resource core_turkish
 
+                recruit_pool "Pavise Hookgunners"  1   0.112   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Pavise Hookgunners"  0   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Croatian Light Pikemen"  1   0.125   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter ITALIAN_PIKEMEN 1
+                recruit_pool "Croatian Light Pikemen"  0   0.091   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and not hidden_resource core_poland and event_counter ITALIAN_PIKEMEN 1
+                recruit_pool "Cheremis Arquebusiers"  1   0.112   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Cheremis Arquebusiers"  0   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Austrian Heavy Crossbowmen"  1   0.112   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Austrian Heavy Crossbowmen"  0   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Burg Halberdiers"  1   0.125   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Spearmen"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Crossbowmen"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Ruthenian Peasants"  1   0.2   3  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
+                recruit_pool "Luchniki Militia"  1   0.143   2  1  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -18142,8 +18159,6 @@ building barracks
 
             {
                 ; --- Poland core recruitment ---
-                recruit_pool "Burg Halberdiers"  1   0.15   3  0  requires factions { poland, }
-                recruit_pool "Pavise Crossbowmen"  1   0.125   2  0  requires factions { poland, }
                 recruit_pool "Polish Lancers"  1   0.1   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Hussite Halberdiers Bohemia"  1   0.125   2  0  requires factions { bohemia, } and hidden_resource core_bohemia and event_counter HUSSITES 1
@@ -20530,6 +20545,22 @@ building barracks
 
 				recruit_pool "Venetian Marines"  1  0.1  2  0  requires factions { venice, } and hidden_resource coastal and building_present_min_level venice_settlement_policy venice_territory_cession and not hidden_resource aor_italy
 
+                recruit_pool "Musketeers"  1   0.112   2  0  requires factions { poland, } and event_counter MUSKET_INVENTED 1 and hidden_resource core_poland and not hidden_resource aor_steppe and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Musketeers"  0   0.084   1  0  requires factions { poland, } and event_counter MUSKET_INVENTED 1 and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland and not hidden_resource aor_steppe and not hidden_resource aor_transylvania and not hidden_resource core_romania
+                recruit_pool "Eastern Musketeer"  0   0.084   1  0  requires factions { poland, } and event_counter MUSKET_INVENTED 1 and building_present_min_level poland_settlement_policy poland_territory_cession and hidden_resource aor_steppe or hidden_resource aor_transylvania or hidden_resource core_romania and not hidden_resource core_poland
+                recruit_pool "Pavise Hookgunners"  1   0.125   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Pavise Hookgunners"  0   0.091   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Croatian Light Pikemen"  1   0.143   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter ITALIAN_PIKEMEN 1
+                recruit_pool "Croatian Light Pikemen"  0   0.1   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and not hidden_resource core_poland and event_counter ITALIAN_PIKEMEN 1
+                recruit_pool "Cheremis Arquebusiers"  1   0.125   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Cheremis Arquebusiers"  0   0.091   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Austrian Heavy Crossbowmen"  1   0.125   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Austrian Heavy Crossbowmen"  0   0.091   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Burg Halberdiers"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Spearmen"  2   0.143   3  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Crossbowmen"  2   0.143   3  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Ruthenian Peasants"  2   0.2   3  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
+                recruit_pool "Luchniki Militia"  2   0.143   3  1  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -21453,6 +21484,7 @@ building castle_barracks
 
 
 
+                recruit_pool "Ruthenian Peasants"  1   0.125   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -22761,6 +22793,9 @@ building castle_barracks
 
 
 
+                recruit_pool "Burg Halberdiers"  1   0.1   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Spearmen"  1   0.112   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Ruthenian Peasants"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -22791,12 +22826,10 @@ building castle_barracks
 
             {
                 ; --- Poland core recruitment ---
-                recruit_pool "Burg Spearmen"  1   0.125   2  0  requires factions { poland, }
                 recruit_pool "Polish Lancers"  1   0.1   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Lithuanian Spearmen"  1   0.1   2  0  requires factions { all, } and hidden_resource aor_steppe
                 recruit_pool "Rus Horse Archers"  1   0.1   2  0  requires factions { all, } and hidden_resource aor_steppe
-                recruit_pool "Polish Horse Archers"  1   0.091   1  0  requires factions { poland, } and event_counter GOTHIC_ARMOR 1
 
 ; HUNGARY (CASTLE BARRACKS) TIER 3
 
@@ -24431,6 +24464,12 @@ building castle_barracks
 
 
 
+                recruit_pool "Hungarian Hussars"  0   0.1   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter HUNGARIAN_HUSSARS 1
+                recruit_pool "Hungarian Hussars"  0   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not hidden_resource core_poland and event_counter HUNGARIAN_HUSSARS 1
+                recruit_pool "Polish Horse Archers"  1   0.1   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and hidden_resource core_poland or hidden_resource aor_steppe
+                recruit_pool "Burg Halberdiers"  1   0.112   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Spearmen"  1   0.125   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Ruthenian Peasants"  1   0.167   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -24461,13 +24500,11 @@ building castle_barracks
 
             {
                 ; --- Poland core recruitment ---
-                recruit_pool "Burg Halberdiers"  1   0.125   2  0  requires factions { poland, }
                 recruit_pool "Polish Lancers"  1   0.125   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Lithuanian Spearmen"  1   0.125   2  0  requires factions { all, } and hidden_resource aor_steppe
                 recruit_pool "Rus Horse Archers"  1   0.125   2  0  requires factions { all, } and hidden_resource aor_steppe
                 recruit_pool "Croatian Pavise Spearmen"  1   0.1   2  0  requires factions { croatia, hungary, bosnia, austria, venice, } and hidden_resource core_croatia
-                recruit_pool "Polish Horse Archers"  1   0.1   2  0  requires factions { poland, } and event_counter GOTHIC_ARMOR 1
                 ; recruit_pool "Rus Guard Axemen"  1   0.1   2  0  requires factions { kiev, } and hidden_resource core_kiev ; waiting for kiev
                 ; recruit_pool "Dvor Horse Archers"  1   0.084   1  0  requires factions { kiev, } and hidden_resource core_kiev ; waiting for kiev
 
@@ -26450,6 +26487,16 @@ building castle_barracks
 
 				recruit_pool "Bohemian Swordsmen"  1  0.1  2  0  requires factions { bohemia, } and building_present_min_level bohemia_settlement_policy bohemia_autonomy2 and hidden_resource core_bohemia or hidden_resource core_bavaria
 
+                recruit_pool "Croatian Cuirassiers"  1   0.1   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter PEACE_OF_THORN 1
+                recruit_pool "Croatian Cuirassiers"  0   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not hidden_resource core_poland and event_counter PEACE_OF_THORN 1
+                recruit_pool "Pavise Spearmen"  1   0.125   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and not hidden_resource core_croatia
+                recruit_pool "Pavise Spearmen"  0   0.1   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not hidden_resource core_poland and not hidden_resource core_croatia
+                recruit_pool "Hungarian Hussars"  0   0.112   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter HUNGARIAN_HUSSARS 1
+                recruit_pool "Hungarian Hussars"  0   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not hidden_resource core_poland and event_counter HUNGARIAN_HUSSARS 1
+                recruit_pool "Polish Horse Archers"  1   0.112   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and hidden_resource core_poland or hidden_resource aor_steppe
+                recruit_pool "Burg Halberdiers"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Spearmen"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Ruthenian Peasants"  1   0.2   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -28631,6 +28678,20 @@ building castle_barracks
 
 				recruit_pool "Bohemian Swordsmen"  1  0.1  3  0  requires factions { bohemia, } and building_present_min_level bohemia_settlement_policy bohemia_autonomy3 and hidden_resource core_bohemia or hidden_resource core_bavaria
 
+                recruit_pool "Gendarmes"  1   0.1   1  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter MAXIMILIAN_ARMOR 1
+                recruit_pool "Gendarmes"  0   0.067   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland and event_counter MAXIMILIAN_ARMOR 1
+                recruit_pool "Austrian Armoured Halberdiers"  1   0.1   1  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Austrian Armoured Halberdiers"  0   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Croatian Cuirassiers"  1   0.112   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter PEACE_OF_THORN 1
+                recruit_pool "Croatian Cuirassiers"  0   0.091   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not hidden_resource core_poland and event_counter PEACE_OF_THORN 1
+                recruit_pool "Hungarian Hussars"  0   0.143   3  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and event_counter HUNGARIAN_HUSSARS 1
+                recruit_pool "Hungarian Hussars"  0   0.1   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not hidden_resource core_poland and event_counter HUNGARIAN_HUSSARS 1
+                recruit_pool "Polish Horse Archers"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and hidden_resource core_poland or hidden_resource aor_steppe
+                recruit_pool "Pavise Spearmen"  1   0.125   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and not hidden_resource core_croatia
+                recruit_pool "Pavise Spearmen"  0   0.091   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not hidden_resource core_poland and not hidden_resource core_croatia
+                recruit_pool "Burg Halberdiers"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Burg Spearmen"  2   0.143   3  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Ruthenian Peasants"  2   0.2   3  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_tatar or hidden_resource core_poland
             }
 
             material wooden
@@ -29489,6 +29550,7 @@ building missiles
 
 
 
+                recruit_pool "Luchniki Militia"  1   0.1   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_kiev
             }
 
             material wooden
@@ -30721,6 +30783,8 @@ building missiles
 
 				recruit_pool "Albanian Archers"  1   0.1   2  0  requires factions { timurids, } and building_present_min_level timurids_settlement_policy timurids_autonomy1 and hidden_resource core_albania
 
+                recruit_pool "Luchniki Militia"  1   0.125   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_kiev
+                recruit_pool "Burg Crossbowmen"  1   0.112   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
             }
 
             material wooden
@@ -30749,8 +30813,6 @@ building missiles
 
             {
                 ; --- Poland core recruitment ---
-                recruit_pool "Burg Crossbowmen"  1   0.125   2  0  requires factions { poland, }
-                recruit_pool "Pavise Crossbowmen"  1   0.1   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Hussite Pavise Crossbowmen Bohemia"  1   0.1   2  0  requires factions { bohemia, } and hidden_resource core_bohemia and event_counter HUSSITES 1
                 recruit_pool "Croatian Pavise Crossbowmen"  1   0.1   2  0  requires factions { croatia, hungary, bosnia, austria, venice, } and hidden_resource core_croatia
@@ -32119,6 +32181,12 @@ building missiles
 
 
 
+                recruit_pool "Mounted Crossbowmen"  1   0.1   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Mounted Crossbowmen"  0   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and not hidden_resource core_poland
+                recruit_pool "Pavise Crossbowmen"  1   0.112   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and not hidden_resource core_croatia
+                recruit_pool "Pavise Crossbowmen"  0   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and not hidden_resource core_poland and not hidden_resource core_croatia
+                recruit_pool "Burg Crossbowmen"  1   0.125   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Luchniki Militia"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_kiev
             }
 
             material wooden
@@ -33638,6 +33706,14 @@ building missiles
 
 
 
+                recruit_pool "Austrian Heavy Crossbowmen"  1   0.1   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Austrian Heavy Crossbowmen"  0   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Mounted Crossbowmen"  1   0.112   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region
+                recruit_pool "Mounted Crossbowmen"  0   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and not hidden_resource core_poland
+                recruit_pool "Pavise Crossbowmen"  1   0.125   2  0  requires factions { poland, } and hidden_resource core_poland and building_present_min_level poland_settlement_policy poland_core_region and not hidden_resource core_croatia
+                recruit_pool "Pavise Crossbowmen"  0   0.091   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy2 and not hidden_resource core_poland and not hidden_resource core_croatia
+                recruit_pool "Burg Crossbowmen"  1   0.143   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy1 and hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_swiss or hidden_resource core_bohemia or hidden_resource aor_poland
+                recruit_pool "Luchniki Militia"  2   0.143   3  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_basic_administration and hidden_resource core_kiev
 			}
 
             material wooden
@@ -34334,12 +34410,9 @@ building feudal_barracks
 
             {
                 ; --- Poland expanded feudal & merc roster ---
-                recruit_pool "Mounted Sergeants"  1   0.084   1  0  requires factions { poland, } and not event_counter GOTHIC_ARMOR 1
                 recruit_pool "Polish Lancers"  1   0.084   1  0  requires factions { poland, }
-                recruit_pool "Polish Feudal Knights"  1   0.067   1  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Lesser Knights"  1   0.067   1  0  requires factions { hungary, croatia, austria, bavaria, bohemia, switzerland, } and event_counter GOTHIC_ARMOR 1
-                recruit_pool "Lesser Knights"  1   0.067   1  0  requires factions { poland, } and event_counter GOTHIC_ARMOR 1
                 ; recruit_pool "Boyars Sons"  1   0.084   1  0  requires factions { kiev, } and hidden_resource core_kiev ; waiting for kiev
 
 ; HUNGARY (FEUDAL) TIER 1
@@ -35075,6 +35148,18 @@ building feudal_barracks
 
                 recruit_pool "Armenian Archers"  1  0.1  1  0  requires factions { rhodes, } and hidden_resource aor_karaman and building_present_min_level rhodes_settlement_policy rhodes_autonomy2
 
+                recruit_pool "Polish Feudal Knights"  1   0.05   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.034   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.04   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.05   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Lesser Knights"  1   0.067   1  0  requires factions { poland, }  and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.05   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.059   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.067   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.1   2  0  requires factions { poland, }  and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.067   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.1   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
             }
 
             material wooden
@@ -35105,12 +35190,9 @@ building feudal_barracks
 
             {
                 ; --- Poland expanded feudal & merc roster ---
-                recruit_pool "Mounted Sergeants"  1   0.1   2  0  requires factions { poland, } and not event_counter GOTHIC_ARMOR 1
                 recruit_pool "Polish Lancers"  1   0.1   2  0  requires factions { poland, }
-                recruit_pool "Polish Feudal Knights"  1   0.091   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Lesser Knights"  1   0.091   2  0  requires factions { hungary, croatia, austria, bavaria, bohemia, switzerland, } and event_counter GOTHIC_ARMOR 1
-                recruit_pool "Lesser Knights"  1   0.091   2  0  requires factions { poland, } and event_counter GOTHIC_ARMOR 1
                 ; recruit_pool "Boyars Sons"  1   0.1   2  0  requires factions { kiev, } and hidden_resource core_kiev ; waiting for kiev
 
 ; HUNGARY (FEUDAL) TIER 2
@@ -35846,6 +35928,18 @@ building feudal_barracks
 
                 recruit_pool "Armenian Archers"  1  0.111111  1  0  requires factions { rhodes, } and hidden_resource aor_karaman and building_present_min_level rhodes_settlement_policy rhodes_autonomy2
 
+                recruit_pool "Polish Feudal Knights"  1   0.063   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.04   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.05   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.063   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Lesser Knights"  1   0.084   1  0  requires factions { poland, }  and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.059   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.112   2  0  requires factions { poland, }  and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.091   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.112   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
             }
 
             material wooden
@@ -35877,10 +35971,8 @@ building feudal_barracks
             {
                 ; --- Poland expanded feudal & merc roster ---
                 recruit_pool "Polish Lancers"  1   0.125   2  0  requires factions { poland, }
-                recruit_pool "Polish Feudal Knights"  1   0.125   2  0  requires factions { poland, }
                 ; --- FoC 2.0 imported units ---
                 recruit_pool "Lesser Knights"  1   0.125   2  0  requires factions { hungary, croatia, austria, bavaria, bohemia, switzerland, } and event_counter GOTHIC_ARMOR 1
-                recruit_pool "Lesser Knights"  1   0.125   2  0  requires factions { poland, } and event_counter GOTHIC_ARMOR 1
                 ; recruit_pool "Boyars Sons"  1   0.125   2  0  requires factions { kiev, } and hidden_resource core_kiev ; waiting for kiev
 
 ; HUNGARY (FEUDAL) TIER 3
@@ -36616,6 +36708,18 @@ building feudal_barracks
 
                 recruit_pool "Armenian Archers"  1  0.125  2  0  requires factions { rhodes, } and building_present_min_level rhodes_settlement_policy rhodes_autonomy2 and hidden_resource aor_karaman
 
+                recruit_pool "Polish Feudal Knights"  1   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.056   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.067   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Polish Feudal Knights"  1   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland and not hidden_resource core_tatar
+                recruit_pool "Lesser Knights"  1   0.1   1  0  requires factions { poland, }  and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.077   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Lesser Knights"  1   0.1   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.125   2  0  requires factions { poland, }  and building_present_min_level poland_settlement_policy poland_core_region and hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.084   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_autonomy3 and not building_present_min_level poland_settlement_policy poland_forced_assimilation and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.1   1  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_forced_assimilation and not building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
+                recruit_pool "Mounted Sergeants"  1   0.125   2  0  requires factions { poland, } and building_present_min_level poland_settlement_policy poland_territory_cession and not hidden_resource core_poland
             }
 
             material wooden
@@ -37298,6 +37402,8 @@ building mercenary_barracks
 				recruit_pool "Turcopoles"  1  0.1  1  0  requires factions { rhodes, achaia, greek, } and hidden_resource core_turkish
 
 				recruit_pool "French Knights"  1  0.05  2  0  requires factions { achaia, } and hidden_resource constantinople or hidden_resource thesallonika
+                recruit_pool "Landsknecht Pikemen"  1   0.1   1  1  requires factions { hungary, austria, bavaria, poland, croatia, } and event_counter LANDSKNECHTS 1 and hidden_resource core_hungary or hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_bohemia or hidden_resource core_poland
+                recruit_pool "Landsknecht Halberdiers"  1   0.1   1  1  requires factions { hungary, austria, bavaria, poland, croatia, } and event_counter LANDSKNECHTS 1 and hidden_resource core_hungary or hidden_resource core_austria or hidden_resource core_bavaria or hidden_resource core_bohemia or hidden_resource core_poland
             }
 
             material wooden

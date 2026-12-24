@@ -1930,7 +1930,7 @@ stat_food        60, 300
 stat_cost        1, 400, 170, 50, 40, 360, 4, 110 ; 3fl x 120m = 360 ; (2fl x 0.85q + 0.05eq) x 120m = 159
 armour_ug_levels 0
 armour_ug_models hajduks
-ownership        croatia, serbia, bosnia, ragusa, bulgaria, wallachia, moldova, albania, slave
+ownership        croatia, serbia, bosnia, ragusa, bulgaria, wallachia, moldova, albania, slave, poland
 era 2            croatia, serbia, bosnia, ragusa, bulgaria, wallachia, moldova, albania
 recruit_priority_offset    10
 
@@ -17178,7 +17178,7 @@ stat_food        60, 300
 stat_cost        1, 650, 400, 80, 60, 900, 3, 160 
 armour_ug_levels 33
 armour_ug_models german_pikemen
-ownership        austria, bavaria, bosnia, moldova, wallachia, croatia, hungary, serbia, shadow_serbia, bulgaria, bohemia, slave
+ownership        austria, bavaria, bosnia, moldova, wallachia, croatia, hungary, serbia, shadow_serbia, bulgaria, bohemia, slave, poland
 era 1            austria, bavaria, bosnia, moldova, wallachia, croatia, hungary, serbia, bulgaria, bohemia
 era 2            austria, bavaria, bosnia, moldova, wallachia, croatia, hungary, serbia, bulgaria, bohemia
 recruit_priority_offset    5
@@ -20515,8 +20515,8 @@ voice_type       Light
 banner faction   main_infantry
 banner holy      crusade
 soldier          bohemian_macemen, 60, 0, 1, 0.4
-officer 		 german_officer_fall
-officer 		 german_flag_fall
+officer 		 german_officer
+officer 		 german_flag
 attributes       sea_faring, hardy, hide_forest, can_withdraw, mercenary
 move_speed_mod	 1
 formation        1.2, 1.2, 2.2, 2.2, 4, square
@@ -21988,7 +21988,9 @@ voice_type       Heavy
 accent           East_European
 banner faction   main_cavalry
 banner holy      crusade_cavalry
-soldier          polish_knights_ug1, 24, 0, 1
+soldier          polish_feudal_knights_ug1, 24, 0, 1
+officer          german_officer
+officer          german_flag
 mount            heavy horse brawler ; heavy horse brawler lancer
 mount_effect     elephant -4, camel -4 
 attributes       sea_faring, hide_forest, can_withdraw, can_formed_charge, knight, hardy
@@ -22009,7 +22011,7 @@ stat_fire_delay  0
 stat_food        60, 300
 stat_cost        2, 1200, 600, 130, 110, 1200, 4, 230
 armour_ug_levels 25, 27, 38
-armour_ug_models polish_knights_ug1, polish_knights_ug2, polish_knights_ug2
+armour_ug_models polish_feudal_knights_ug1, polish_knights_ug2, polish_knights_ug2
 ownership        poland, slave
 era 0            poland
 era 1            poland

@@ -141,7 +141,11 @@ pool Bohemia
 	unit Hussite Pavise Crossbowmen	exp 0 cost 650 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419 religions { catholic orthodox heretic }
 	unit Hussite Pavise Handgunners	exp 0 cost 600 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419 religions { catholic orthodox heretic }
 	unit German Polearm Militia	exp 0 cost 375 replenish 0.10 - 0.12 max 2 initial 1
-	unit Bohemian Macemen	exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 1 start_year 1440
+	unit German Spearmen		exp 0 cost 600 replenish 0.08 - 0.10 max 1 initial 1 religions { catholic orthodox heretic }
+	unit Bohemian Macemen		exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 1
+	unit Bohemian Flailmen		exp 0 cost 300 replenish 0.08 - 0.10 max 2 initial 0 start_year 1419
+	unit Mercenary Crossbowmen	exp 0 cost 540 replenish 0.08 - 0.10 max 1 initial 0
+	unit carrohus crew1		exp 0 cost 800 replenish 0.05 - 0.08 max 1 initial 0 start_year 1419
 
 pool Bosnia_1
 	regions Jajce_Region Doboj_Region Bobovac_Region
@@ -226,12 +230,31 @@ pool Germany
 	unit Hussite Pavise Crossbowmen	exp 0 cost 650 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419 religions { catholic orthodox heretic }
 	unit Hussite Pavise Handgunners	exp 0 cost 600 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419 religions { catholic orthodox heretic }
 	unit German Polearm Militia	exp 0 cost 375 replenish 0.10 - 0.12 max 2 initial 1
-	unit Bohemian Macemen	exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 1 start_year 1440
+	unit German Spearmen		exp 0 cost 600 replenish 0.08 - 0.10 max 2 initial 1 religions { catholic orthodox heretic }
+	unit Bohemian Macemen		exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 1
+	unit Bohemian Flailmen		exp 0 cost 300 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419
+	unit Mercenary Crossbowmen	exp 0 cost 540 replenish 0.08 - 0.10 max 1 initial 0
+	unit carrohus crew1		exp 0 cost 800 replenish 0.05 - 0.08 max 1 initial 0 start_year 1419
 
 pool Germany_1
-	regions Konstanz_Region Stuttgart_Region Strassburg_Region Ingolstadt_Region Urach_Region Heidelberg_Region Frankfurt_Region
+	regions Konstanz_Region Stuttgart_Region Ingolstadt_Region Urach_Region
 	unit German Polearm Militia	exp 0 cost 375 replenish 0.10 - 0.12 max 2 initial 1
-	unit Bohemian Macemen	exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 1 start_year 1440
+	unit German Spearmen		exp 0 cost 600 replenish 0.08 - 0.10 max 2 initial 1 religions { catholic orthodox heretic }
+	unit Bohemian Macemen		exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 0
+	unit Bohemian Flailmen		exp 0 cost 300 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419
+	unit Mercenary Crossbowmen	exp 0 cost 540 replenish 0.08 - 0.10 max 1 initial 1
+
+
+pool Rhineland
+	regions Heidelberg_Region Frankfurt_Region Strassburg_Region
+	unit German Polearm Militia	exp 0 cost 375 replenish 0.10 - 0.12 max 2 initial 1
+	unit German Spearmen		exp 0 cost 600 replenish 0.08 - 0.10 max 2 initial 1 religions { catholic orthodox heretic }
+	unit French Spearmen		exp 0 cost 700 replenish 0.08 - 0.10 max 1 initial 1
+	unit Burgundian Archers		exp 0 cost 650 replenish 0.08 - 0.10 max 1 initial 1
+	unit Flemish Pikemen		exp 0 cost 680 replenish 0.08 - 0.10 max 1 initial 0
+	unit German Pikemen		exp 0 cost 800 replenish 0.08 - 0.10 max 1 initial 0 start_year 1460 religions { catholic hussite orthodox }
+	unit Landsknecht Halberdiers	exp 0 cost 820 replenish 0.08 - 0.10 max 1 initial 0 start_year 1480
+	unit Landsknecht Pikemen		exp 0 cost 860 replenish 0.08 - 0.10 max 1 initial 0 start_year 1480
 
 pool Hungary_1
 	regions Kassa_Region Cremnicia_Region
@@ -241,7 +264,11 @@ pool Hungary_1
 	unit Hussite Pavise Handgunners	exp 0 cost 600 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419 religions { catholic orthodox heretic }
 	unit Balkan Peasant Spearmen	exp 0 cost 150 replenish 0.10 - 0.12 max 3 initial 1
 	unit Bosnian Axemen			exp 0 cost 225 replenish 0.10 - 0.12 max 2 initial 1
-	unit Bohemian Macemen	exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 1 start_year 1440
+	unit Bohemian Macemen		exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 0
+	unit German Spearmen		exp 0 cost 600 replenish 0.08 - 0.10 max 1 initial 0 religions { catholic orthodox heretic }
+	unit German Polearm Militia	exp 0 cost 375 replenish 0.10 - 0.12 max 1 initial 1
+	unit Bohemian Flailmen		exp 0 cost 300 replenish 0.08 - 0.10 max 2 initial 0 start_year 1419
+	unit carrohus crew1		exp 0 cost 800 replenish 0.05 - 0.08 max 1 initial 0 start_year 1419
 
 pool Hungary_2
 	regions Veszprem_Region
@@ -298,15 +325,17 @@ pool Northern_Italy_4
 
 pool Ruthenia
 	regions Halicz_Region Bratzlav_Region Kamianets_Region Lwow_Region Krzemieniec_Region
-	unit Rus Javelinmen			exp 0 cost 480 replenish 0.08 - 0.12 max 2 initial 0 religions { catholic orthodox heretic }
+	unit Rus Javelinmen			exp 0 cost 480 replenish 0.08 - 0.12 max 2 initial 1 religions { catholic orthodox heretic }
 	unit Russian Vityaz Cavalry	exp 0 cost 950 replenish 0.08 - 0.10 max 1 initial 0
 	unit Dismounted Druzhina	exp 0 cost 600 replenish 0.10 - 0.12 max 1 initial 0
 	unit Ruthenian Spearmen		exp 0 cost 600 replenish 0.10 - 0.12 max 2 initial 1
 	unit Lithuanian Boyars		exp 0 cost 905 replenish 0.08 - 0.10 max 1 initial 0
 	unit Lithuanian Heavy Spearmen	exp 0 cost 280 replenish 0.10 - 0.12 max 2 initial 0
 	unit Hajduks				exp 0 cost 360 replenish 0.10 - 0.12 max 2 initial 1 start_year 1465 religions { catholic hussite orthodox borthodox sorthodox krstjani }
-	unit Tatar Foot Archers		exp 0 cost 180 replenish 0.10 - 0.12 max 2 initial 0
+	unit Tatar Foot Archers		exp 0 cost 180 replenish 0.10 - 0.12 max 2 initial 1
 	unit Cossack Marauders		exp 0 cost 200 replenish 0.10 - 0.12 max 2 initial 1
+	unit Tatar Horse Archers Mercs	exp 0 cost 500 replenish 0.08 - 0.10 max 2 initial 0
+	unit Tatar Lancers			exp 0 cost 780 replenish 0.08 - 0.10 max 2 initial 0
 
 pool Lithuania
 	regions Hotin_Region
@@ -327,8 +356,17 @@ pool Crimea
 
 pool Steppe_1
 	regions Oleski_Region Kyiv_Region Cherkasy_Region
-	unit Rus Javelinmen			exp 0 cost 480 replenish 0.08 - 0.12 max 2 initial 0 religions { catholic orthodox heretic }
+	unit Rus Javelinmen			exp 0 cost 480 replenish 0.08 - 0.12 max 2 initial 1 religions { catholic orthodox heretic }
+	unit Ruthenian Spearmen		exp 0 cost 600 replenish 0.10 - 0.12 max 2 initial 1
+	unit Russian Vityaz Cavalry	exp 0 cost 950 replenish 0.08 - 0.10 max 1 initial 0
+	unit Dismounted Druzhina	exp 0 cost 600 replenish 0.10 - 0.12 max 1 initial 0
+	unit Lithuanian Boyars		exp 0 cost 905 replenish 0.08 - 0.10 max 1 initial 0
+	unit Lithuanian Heavy Spearmen	exp 0 cost 280 replenish 0.10 - 0.12 max 2 initial 0
+	unit Tatar Foot Archers		exp 0 cost 180 replenish 0.10 - 0.12 max 2 initial 1
 	unit Cossack Marauders		exp 0 cost 200 replenish 0.10 - 0.12 max 2 initial 1
+	unit Tatar Horse Archers Mercs	exp 0 cost 500 replenish 0.08 - 0.10 max 2 initial 0
+	unit Tatar Lancers			exp 0 cost 780 replenish 0.08 - 0.10 max 2 initial 0
+	unit Hajduks				exp 0 cost 360 replenish 0.10 - 0.12 max 2 initial 1 start_year 1465 religions { catholic hussite orthodox borthodox sorthodox krstjani }
 	unit merc galley			exp 0 cost 565 replenish 0.08 - 0.10 max 1 initial 1
 	unit merc galley			exp 0 cost 200 replenish 0.36 - 1.0 max 1 initial 1 religions { catholic } crusading
 
@@ -616,6 +654,15 @@ pool Cyprus
 
 pool Poland
 	regions Krakow_Region Pilzno_Region
+	unit Bohemian Macemen		exp 0 cost 500 replenish 0.08 - 0.10 max 1 initial 1
+	unit German Spearmen		exp 0 cost 600 replenish 0.08 - 0.10 max 1 initial 1 religions { catholic orthodox heretic }
+	unit German Polearm Militia	exp 0 cost 540 replenish 0.08 - 0.10 max 1 initial 1 religions { catholic hussite orthodox }
+	unit German Pikemen		exp 0 cost 800 replenish 0.08 - 0.10 max 1 initial 1 start_year 1460 religions { catholic hussite orthodox }
+	unit Bohemian Flailmen		exp 0 cost 300 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419
 	unit Hussite Halberdiers		exp 0 cost 750 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419 religions { catholic orthodox heretic }
 	unit Hussite Pavise Crossbowmen	exp 0 cost 650 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419 religions { catholic orthodox heretic }
 	unit Hussite Pavise Handgunners	exp 0 cost 600 replenish 0.08 - 0.10 max 1 initial 0 start_year 1419 religions { catholic orthodox heretic }
+	unit Mercenary Crossbowmen	exp 0 cost 540 replenish 0.08 - 0.10 max 1 initial 1
+	unit Mercenary Arquebusiers	exp 0 cost 520 replenish 0.08 - 0.10 max 1 initial 0 start_year 1471 religions { catholic hussite orthodox }
+	unit Lithuanian Boyars		exp 0 cost 900 replenish 0.08 - 0.10 max 1 initial 0 religions { catholic hussite orthodox heretic }
+	unit carrohus crew1		exp 0 cost 800 replenish 0.05 - 0.08 max 1 initial 0 start_year 1419

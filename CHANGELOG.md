@@ -2,6 +2,17 @@
 
 Registro cronológico de cambios del submod para **Medieval II: Total War (`Tsardoms-3.0` / `M2EX`)**.
 
+## [2026-12-24] — Banderín a cuadrículas, oficial lituano restaurado y cobertura `6 poland` completa
+- **Caballeros feudales polacos (`polish_feudal_knights_ug1.texture`):**
+  - Reemplazado el banderín rojo de la flecha de Lis por el banderín rojiblanco a cuadrículas (cabeza de toro coronada) de los caballeros polacos mercenarios para mayor variedad heráldica.
+  - Verificado que `polish_knights_ug2` ya tiene entrada `6 poland` en `battle_models.modeldb` (`985/985` modelos válidos).
+- **Oficial lituano (`lithuanian_officer`):**
+  - Corregido el conflicto de UV (la malla `lithuanian_officer_lod0.mesh` coincidía con FoC 2.0, pero `Tsardoms-3.0` tenía una textura `lithuanian_heavy_spearmen.texture` con otro UV y caras superpuestas sobre cascos/escudos).
+  - Añadidas texturas limpias de FoC 2.0 en `data/unit_models/_units/poland/` (`lithuanian_officer_body.texture`, `_normal.texture`, `lithuanian_officer_att.texture`) sin pisar `mercs/`, y reasignado `18 lithuanian_officer` en `battle_models.modeldb`.
+- **Cobertura `6 poland` en `battle_models.modeldb`:**
+  - Añadida la entrada `6 poland` (texturas y attachments) a los 23 modelos de mejora de armadura faltantes del roster polaco (usando bases verificadas de Bohemia/Austria/Hungary/Merc como placeholders seguros hasta crear las texturas propias de Polonia).
+- **Scripts de pulido heráldico:** añadidos los scripts en `tools/` (`apply_foc_poland_heraldry.py`, `fix_poland_models_and_textures.py`, `refine_poland_textures_v2.py`, `rebuild_poland_heraldry_v3.py`–`v5.py`, `final_poland_polish_v6.py`, `fix_pavise_spearmen_and_heavy_xbow.py`).
+
 ## [2026-12-24] — Repositorio, Skill de texturas y documentación
 - Inicializado repositorio independiente en modo **overlay + scripts** en `D:\Games\tsardoms-1345-campaign-expansion-north` y publicado en GitHub (`main`).
 - Añadido `tools/sync_overlay.py` (`status`, `export`, `export --add`, `deploy --clean-cache`) con 141 archivos en `overlay/` (`58,94 MB`).
