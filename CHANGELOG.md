@@ -2,6 +2,30 @@
 
 Registro cronológico de cambios del submod para **Medieval II: Total War (`Tsardoms-3.0` / `M2EX`)**.
 
+## [2026-12-25] — Pulido completo de infantería/proyectiles polacos, progresión visual de 3 estadios y roster de batallas personalizadas
+- **Alabarderos burg (`Burg Halberdiers`, 3 estadios diferenciados):**
+  - Creada `poland/textures/burg_halberdiers_ug0.texture` (BGRA8 + mipmaps) retirando las zonas de cota de malla por gambesón acolchado con cordones y mangas de tela, conservando los tabardos con Águila Piast y Cruz Jagellónica (enlazada a `6 poland` en `16 burg_halberdiers`).
+  - Nivel 1 (`20 burg_halberdiers_ug1`): cota de malla + sobrevestes Piast/Jagellón (`poland/textures/burg_halberdiers_ug1.texture`).
+  - Nivel 2 (`20 burg_halberdiers_ug2`): actualizado al alabardero tardío con celadas y placas de FoC 2.0 (`burg_halberdiers_ug2_foc_lod0.mesh` + texturas `burg_halberdiers_ug2.texture` + `dienstleute_infantry_ug2_foc_att.texture` para las 32 facciones).
+- **Lanceros burg (`Burg Spearmen`, 3 estadios diferenciados):**
+  - Nivel 0 (`13 burg_spearmen`): `6 poland` actualizado a túnicas oscuras (`bohemia/textures/burg_militia_ug0.texture`) + escudos redondos.
+  - Nivel 1 (`17 burg_spearmen_ug1`): actualizada la malla a `burg_spearmen_ug1_foc_lod0.mesh` (gambesones acolchados + paveses rectangulares) con la tabla completa de 32 facciones de paveses (los 4 paveses decorados de Cracovia en `poland/attachments/burg_militia_ug1_att.texture` para Polonia).
+  - Nivel 2 (`17 burg_spearmen_ug2`): enlazado `6 poland` a `poland/textures/burg_halberdiers_ug1.texture` + `burg_halberdiers_ug1_normal.texture` (cota de malla + sobrevestes Piast/Jagellón + paveses de Cracovia).
+- **Ballesteros burg (`Burg Crossbowmen`):**
+  - `16 burg_crossbowmen` (nivel 0): `6 poland` actualizado a `bohemia/textures/burg_militia_ug0.texture` (túnicas oscuras idénticas a FoC 2.0), manteniendo gambesones acolchados en `ug1`.
+- **Arbalesteros pesados (`Austrian Heavy Crossbowmen`, 3 estadios diferenciados):**
+  - Nivel 0 (`polish_heavy_crossbowmen_ts.texture`): corregidas las mangas *mi-parti* heredadas de Bohemia a carmesí simétrico con vivo marfil y casco pintado en hierro/blanco.
+  - Nivel 1 (`30 austrian_heavy_crossbowmen_ug1`): corregido bug de UV de caras metálicas en `6 poland` usando `austria/textures/dienstleute_infantry_ug1.texture` (brigandina roja + gambesón blanco + peto de acero).
+  - Nivel 2 (nuevo bloque `30 austrian_heavy_crossbowmen_ug2`, `989/989` modelos): portado el modelo exacto de FoC 2.0 (`austrian_heavy_crossbowmen_ug2_foc_lod0.mesh`, `dienstleute_infantry_ug2_foc_normal/att` y `heavy_crossbowmen_ug1.texture` para Polonia, Austria, Baviera, Bohemia y Slave), conectado en `export_descr_unit.txt`.
+- **Alabarderos acorazados (`Austrian Armoured Halberdiers`), Ballesteros montados y Abanderado polaco:**
+  - `20 armoured_halberdiers`: `6 poland` usa `polish_armoured_halberdiers.texture` de FoC 2.0 tanto en cuerpo como en `att` (1 estadio `39`).
+  - `23 mounted_crossbowmen_ug1`: corregido bug de UV en `6 poland` (body y att actualizados a `hungarian_mounted_crossbowmen_ug1` + `_ug1_att`).
+  - `poland/attachments/polish_flag_att.texture`: reparada la franja superior UV (`y=0..256`) trasplantando hoja de espada de acero, guarda, vaina y 6 cabezas alineadas al UV de Tsardoms-3.0 manteniendo intactas las 4 banderas polacas.
+- **Roster de batallas personalizadas y eras de Polonia (`export_descr_unit.txt`, `export_descr_buildings.txt`):**
+  - Quitadas de `era` para Polonia: `Cillian Knights` (también sin entrada `6 poland` en `modeldb`), `Royal Hussars`, `German Polearm Militia` (*Soldener*) y `German Spearmen`.
+  - Pasadas a tardías (`era 2` solamente): `Lesser Knights` (también con `and event_counter GOTHIC_ARMOR 1` en las 12 líneas de Polonia en `export_descr_buildings.txt`), `Krakow Banner` y `Polish Horse Archers` (*Obrona Potoczysta*).
+  - Añadidas a las `era` de Polonia: `Pavise Spearmen` (`0, 1, 2`), `Austrian Heavy Crossbowmen` (`0, 1, 2`), `Mounted Crossbowmen` (`0, 1, 2`), `Austrian Armoured Halberdiers` (`1, 2`), `Hungarian Hussars` (`2`) y `Ruthenian Peasants` (`ownership` + `0, 1, 2`).
+
 ## [2026-12-25] — Escolta real tardía compartida (Polonia/Bohemia), texturas UG0/UG1/General polacos, Gryfit y auditoría global de `general_unit`
 - **Escolta real polaca UG0 y UG1 (`tools/craft_poland_bodyguard_ug0.py`, `tools/craft_poland_bodyguard_ug1.py`):**
   - `polish_bodyguard_ug0.texture` (`2048×1024`, conectada a `6 poland` en `austrian_bodyguard_ug0`): tabardos carmesí (Águila Piast) y azul (Vytis dorado), 5 escudos heráldicos (Piast, Gryf, Jastrzębiec, Łodzia y Vytis), banderines de lanza Piast y Vytis y bandera bicolor marfil/carmesí.

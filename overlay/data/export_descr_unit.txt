@@ -1568,9 +1568,9 @@ stat_cost        1, 700, 185, 65, 65, 700, 3, 140 ; 9fl x 60m = 540 ; (2fl x 0.7
 armour_ug_levels 10, 33
 armour_ug_models mounted_crossbowmen, mounted_crossbowmen_ug1
 ownership        hungary, austria, bavaria, switzerland, croatia, bohemia, slave, poland
-era 0            hungary, austria, bavaria, switzerland, croatia, bohemia
-era 1            hungary, austria, bavaria, switzerland, croatia, bohemia
-era 2            hungary, austria, bavaria, switzerland, croatia, bohemia
+era 0            hungary, austria, bavaria, switzerland, croatia, bohemia, poland
+era 1            hungary, austria, bavaria, switzerland, croatia, bohemia, poland
+era 2            hungary, austria, bavaria, switzerland, croatia, bohemia, poland
 info_pic_dir     hungary
 recruit_priority_offset    10
 
@@ -1645,7 +1645,7 @@ stat_cost        1, 800, 250, 70, 80, 800, 3, 180 ; 12fl x 60m = 720 ; (2fl x 1q
 armour_ug_levels 2
 armour_ug_models hungarian_hussars
 ownership        hungary, croatia, slave, poland
-era 2            hungary, croatia
+era 2            hungary, croatia, poland
 info_pic_dir     hungary
 card_pic_dir     hungary
 recruit_priority_offset    40
@@ -10694,10 +10694,10 @@ stat_food        60, 300
 stat_cost        1, 130, 80, 30, 40, 200, 4, 70 ; 1.1fl x 150m = 225 ; (2fl x 0.5q + 0.05eq) x 150m = 83
 armour_ug_levels 0
 armour_ug_models ruthenian_peasants
-ownership        all, hungary, croatia, bosnia, ragusa, serbia, shadow_serbia, albania, bulgaria, wallachia, moldova, tatars, byzantium, kantakouzenos, achaia, rhodes, ottoman, aydin, karaman, venice, milan, genoa, florence, papal_states, naples, trinacria, bohemia, austria, bavaria, switzerland, timurids
-era 0            tatars
-era 1            tatars
-era 2            tatars
+ownership        all, hungary, croatia, bosnia, ragusa, serbia, shadow_serbia, albania, bulgaria, wallachia, moldova, tatars, byzantium, kantakouzenos, achaia, rhodes, ottoman, aydin, karaman, venice, milan, genoa, florence, papal_states, naples, trinacria, bohemia, austria, bavaria, switzerland, timurids, poland
+era 0            tatars, poland
+era 1            tatars, poland
+era 2            tatars, poland
 recruit_priority_offset    -25
 
 
@@ -15383,9 +15383,9 @@ stat_cost        1, 400, 160, 50, 50, 360, 4, 100 ; 2.5fl x 150m = 375 ; (2fl x 
 armour_ug_levels 2, 29
 armour_ug_models german_polearm_militia, german_polearm_militia_ug1
 ownership        austria, bavaria, switzerland, bohemia, slave, poland
-era 0            austria, bavaria, switzerland, bohemia, poland
-era 1            austria, bavaria, switzerland, bohemia, poland
-era 2            austria, bavaria, switzerland, bohemia, poland
+era 0            austria, bavaria, switzerland, bohemia
+era 1            austria, bavaria, switzerland, bohemia
+era 2            austria, bavaria, switzerland, bohemia
 recruit_priority_offset    10
 
 
@@ -15421,9 +15421,9 @@ stat_cost        1, 500, 300, 60, 60, 500, 3, 149 ; 4fl x 150m = 675 ; (3fl x 0.
 armour_ug_levels 6, 29
 armour_ug_models german_spearmen, german_spearmen_ug1
 ownership        northern_european, slavic, milan, genoa, greek, slave, serbia, shadow_serbia, bulgaria, hungary, byzantium, kantakouzenos, bosnia, croatia, austria, bavaria, switzerland, bohemia, poland
-era 0            serbia, bulgaria, hungary, milan, genoa, byzantium, kantakouzenos, bosnia, croatia, austria, bavaria, switzerland, bohemia, poland
-era 1            serbia, bulgaria, hungary, milan, genoa, byzantium, kantakouzenos, bosnia, croatia, austria, bavaria, switzerland, bohemia, poland
-era 2            serbia, bulgaria, hungary, milan, genoa, byzantium, kantakouzenos, bosnia, croatia, austria, bavaria, switzerland, bohemia, poland
+era 0            serbia, bulgaria, hungary, milan, genoa, byzantium, kantakouzenos, bosnia, croatia, austria, bavaria, switzerland, bohemia
+era 1            serbia, bulgaria, hungary, milan, genoa, byzantium, kantakouzenos, bosnia, croatia, austria, bavaria, switzerland, bohemia
+era 2            serbia, bulgaria, hungary, milan, genoa, byzantium, kantakouzenos, bosnia, croatia, austria, bavaria, switzerland, bohemia
 recruit_priority_offset    -10
 
 
@@ -15800,9 +15800,9 @@ stat_cost        2, 900, 320, 70, 75, 900, 3, 200 ; 5fl x 200m = 1000 ; (2fl x 0
 armour_ug_levels 17, 33
 armour_ug_models pavise_spearmen, pavise_spearmen_ug1
 ownership        austria, bavaria, croatia, bosnia, bohemia, slave, poland
-era 0            austria, bavaria, croatia, bosnia, bohemia
-era 1            austria, bavaria, croatia, bosnia, bohemia
-era 2            austria, bavaria, croatia, bosnia, bohemia
+era 0            austria, bavaria, croatia, bosnia, bohemia, poland
+era 1            austria, bavaria, croatia, bosnia, bohemia, poland
+era 2            austria, bavaria, croatia, bosnia, bohemia, poland
 recruit_priority_offset    20
 
 
@@ -15996,8 +15996,8 @@ stat_cost        3, 1000, 400, 100, 80, 1100, 2, 250 ; 7fl x 150m = 1050 ; (3fl 
 armour_ug_levels 39
 armour_ug_models armoured_halberdiers
 ownership        austria, bavaria, bohemia, slave, poland
-era 1            austria, bavaria, bohemia
-era 2            austria, bavaria, bohemia
+era 1            austria, bavaria, bohemia, poland
+era 2            austria, bavaria, bohemia, poland
 recruit_priority_offset    30
 
 
@@ -16144,11 +16144,11 @@ stat_fire_delay  0
 stat_food        60, 300
 stat_cost        2, 900, 290, 65, 65, 900, 3, 200 ; 4fl x 150m = 650 ; (3fl x 0.75q + 0.25arrows + 0.1eq) x 150m = 311
 armour_ug_levels 17, 27, 33
-armour_ug_models austrian_heavy_crossbowmen, austrian_heavy_crossbowmen_ug1, austrian_heavy_crossbowmen_ug1
+armour_ug_models austrian_heavy_crossbowmen, austrian_heavy_crossbowmen_ug1, austrian_heavy_crossbowmen_ug2
 ownership        austria, bavaria, bohemia, slave, poland
-era 0            austria, bavaria, bohemia
-era 1            austria, bavaria, bohemia
-era 2            austria, bavaria, bohemia
+era 0            austria, bavaria, bohemia, poland
+era 1            austria, bavaria, bohemia, poland
+era 2            austria, bavaria, bohemia, poland
 info_pic_dir     austria
 card_pic_dir     austria
 recruit_priority_offset    15
@@ -20751,7 +20751,7 @@ stat_cost        2, 1000, 320, 90, 75, 1000, 3, 180 ; 12fl x 60m = 720 ; (2fl x 
 armour_ug_levels 7
 armour_ug_models royal_hussars
 ownership        hungary, bohemia, austria, croatia, slave, poland
-era 2            hungary, poland
+era 2            hungary
 info_pic_dir     hungary
 card_pic_dir     hungary
 recruit_priority_offset    40
@@ -20931,8 +20931,6 @@ stat_cost        1, 600, 150, 60, 60, 720, 4, 110 ; 12fl x 60m = 720 ; (2fl x 0.
 armour_ug_levels 6
 armour_ug_models polish_horse_archers
 ownership        hungary, moldova, slave, poland
-era 0            hungary, poland
-era 1            hungary, poland
 era 2            hungary, poland
 info_pic_dir     hungary
 card_pic_dir     hungary
@@ -20971,8 +20969,6 @@ stat_cost        1, 850, 370, 80, 85, 900, 3, 180 ; (3fl x 1q + 2.5 h horse + 0.
 armour_ug_levels 33
 armour_ug_models lesser_knights
 ownership        hungary, austria, croatia, bohemia, bavaria, moldova, slave, poland
-era 0            hungary, austria, croatia, bohemia, bavaria, poland
-era 1            hungary, austria, croatia, bohemia, bavaria, poland
 era 2            hungary, austria, croatia, bohemia, bavaria, poland
 info_pic_dir     austria
 card_pic_dir     austria
@@ -21010,8 +21006,6 @@ stat_cost        2, 1900, 600, 90, 90, 1800, 2, 330
 armour_ug_levels 39, 40
 armour_ug_models krakow_banner, maximilian_lancers
 ownership        hungary, poland
-era 0            hungary, poland
-era 1            hungary, poland
 era 2            hungary, poland
 info_pic_dir     hungary
 card_pic_dir     hungary
@@ -21146,9 +21140,9 @@ stat_cost        2, 1900, 600, 65, 100, 1800, 2, 330
 armour_ug_levels 39, 40
 armour_ug_models cillian_knights, french_knights_ug2
 ownership        croatia, hungary, austria, bavaria, slave, bohemia
-era 0            croatia, poland
-era 1            croatia, poland
-era 2            croatia, poland
+era 0            croatia
+era 1            croatia
+era 2            croatia
 info_pic_dir     croatia
 card_pic_dir     croatia
 recruit_priority_offset    60

@@ -1,4 +1,4 @@
-22 serialization::archive 3 0 0 0 0 988 0 0
+22 serialization::archive 3 0 0 0 0 989 0 0
 5 blank 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 24 mount_royal_barded_horse 
 1 1 
@@ -24734,7 +24734,7 @@
 84 unit_models/_units/hungary/textures/hungarian_mounted_crossbowmen_ug1_normal.texture 
 55 unit_sprites/hungary_mounted_crossbowmen_ug1_sprite.spr 
 6 poland 
-69 unit_models/_Units/poland/textures/polish_mounted_crossbowmen.texture 
+77 unit_models/_units/hungary/textures/hungarian_mounted_crossbowmen_ug1.texture 
 84 unit_models/_units/hungary/textures/hungarian_mounted_crossbowmen_ug1_normal.texture 
 55 unit_sprites/hungary_mounted_crossbowmen_ug1_sprite.spr 
 8
@@ -24760,8 +24760,8 @@
 84 unit_models/_units/hungary/attachments/hungarian_mounted_crossbowmen_ug1_att.texture 
 91 unit_models/_units/hungary/attachments/hungarian_mounted_crossbowmen_ug1_att_normal.texture 0 
 6 poland 
-80 unit_models/_units/hungary/attachments/hungarian_mounted_crossbowmen_att.texture 
-87 unit_models/_units/hungary/attachments/hungarian_mounted_crossbowmen_att_normal.texture 0 
+84 unit_models/_units/hungary/attachments/hungarian_mounted_crossbowmen_ug1_att.texture 
+91 unit_models/_units/hungary/attachments/hungarian_mounted_crossbowmen_ug1_att_normal.texture 0 
 1 
 5 horse 
 16 MTW2_HR_Crossbow 24 MTW2_HR_Non_Shield_Sword 
@@ -33764,7 +33764,7 @@
 67 unit_models/_Units/austria/textures/burg_militia_ug0_normal.texture 
 42 unit_sprites/merc_burg_spearmen_sprite.spr 
 6 poland
-60 unit_models/_Units/austria/textures/burg_militia_ug0.texture 
+60 unit_models/_Units/bohemia/textures/burg_militia_ug0.texture 
 67 unit_models/_Units/austria/textures/burg_militia_ug0_normal.texture 
 42 unit_sprites/merc_burg_spearmen_sprite.spr 
 32
@@ -33873,7 +33873,7 @@
 16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002 
 17 burg_spearmen_ug1 
 1 1 
-54 unit_models/_Units/austria/burg_spearmen_ug1_lod0.mesh 6400 
+58 unit_models/_Units/austria/burg_spearmen_ug1_foc_lod0.mesh 6400 
 32 
 5 milan 
 60 unit_models/_Units/austria/textures/burg_militia_ug1.texture 
@@ -34005,101 +34005,101 @@
 46 unit_sprites/merc_burg_spearmen_ug1_sprite.spr  
 32 
 5 milan 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 8 florence 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 5 genoa 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 venice 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0 
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0 
 12 papal_states 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0 
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 naples 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 5 slave 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0 
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 9 trinacria 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 7 ottoman 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 9 wallachia 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 8 bulgaria 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 7 bavaria 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0 
+67 unit_models/_Units/bavaria/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0 
 6 ragusa 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 rhodes 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 9 byzantium 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 13 kantakouzenos 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 bosnia 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 7 moldova 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0 
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0 
 7 hungary 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 7 bohemia
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0 
+67 unit_models/_Units/bohemia/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 serbia 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 13 shadow_serbia 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 7 austria 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+67 unit_models/_Units/austria/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 achaia 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 8 timurids 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 7 karaman 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 5 aydin 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 tatars 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 11 switzerland 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/swiss/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 7 croatia 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 7 albania 
-63 unit_models/_Units/austria/attachments/burg_militia_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0
+65 unit_models/_Units/slave/attachments/burg_militia_ug1_att.texture 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0
 6 poland 
 66 unit_models/_Units/poland/attachments/burg_militia_ug1_att.texture 
-70 unit_models/_Units/austria/attachments/burg_militia_att_normal.texture 0 
+74 unit_models/_Units/austria/attachments/burg_militia_ug1_att_normal.texture 0 
 1 
 4 None 
 15 MTW2_Fast_Spear 0 
@@ -34236,8 +34236,8 @@
 67 unit_models/_Units/austria/textures/burg_militia_ug1_normal.texture 
 46 unit_sprites/merc_burg_spearmen_ug1_sprite.spr
 6 poland 
-60 unit_models/_Units/austria/textures/burg_militia_ug1.texture 
-67 unit_models/_Units/austria/textures/burg_militia_ug1_normal.texture 
+63 unit_models/_Units/poland/textures/burg_halberdiers_ug1.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
 46 unit_sprites/merc_burg_spearmen_ug1_sprite.spr  
 32 
 5 milan 
@@ -34667,7 +34667,7 @@
 67 unit_models/_Units/austria/textures/burg_militia_ug0_normal.texture 
 48 unit_sprites/austria_burg_crossbowmen_sprite.spr 
 6 poland
-60 unit_models/_Units/austria/textures/burg_militia_ug0.texture 
+60 unit_models/_Units/bohemia/textures/burg_militia_ug0.texture 
 67 unit_models/_Units/austria/textures/burg_militia_ug0_normal.texture 
 48 unit_sprites/austria_burg_crossbowmen_sprite.spr 
 32
@@ -35081,7 +35081,7 @@
 75 unit_models/_Units/austria/textures/dienstleute_infantry_ug1_normal.texture 
 62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr
 6 poland 
-64 unit_models/_Units/poland/textures/heavy_crossbowmen_ug1.texture 
+68 unit_models/_Units/austria/textures/dienstleute_infantry_ug1.texture 
 75 unit_models/_Units/austria/textures/dienstleute_infantry_ug1_normal.texture 
 62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr  
 5
@@ -35361,7 +35361,7 @@
 67 unit_models/_Units/austria/textures/burg_militia_ug1_normal.texture 
 48 unit_sprites/austria_burg_halberdiers_sprite.spr
 6 poland
-63 unit_models/_Units/poland/textures/burg_halberdiers_ug1.texture
+63 unit_models/_Units/poland/textures/burg_halberdiers_ug0.texture
 67 unit_models/_Units/austria/textures/burg_militia_ug1_normal.texture 
 48 unit_sprites/austria_burg_halberdiers_sprite.spr 
 32
@@ -35708,233 +35708,233 @@
 16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002 
 20 burg_halberdiers_ug2 
 1 1 
-57 unit_models/_Units/austria/burg_halberdiers_ug2_lod0.mesh 6400 
+61 unit_models/_Units/austria/burg_halberdiers_ug2_foc_lod0.mesh 6400 
 32
 5 milan 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 8 florence 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 5 genoa 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 6 venice 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 12 papal_states 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 6 naples 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 5 slave 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 9 trinacria 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 ottoman 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 9 wallachia 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 8 bulgaria 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 bavaria 
-64 unit_models/_Units/bavaria/textures/burg_halberdiers_ug1.texture 
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+64 unit_models/_Units/bavaria/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 6 ragusa 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 6 rhodes 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 9 byzantium 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 13 kantakouzenos 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 6 bosnia 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture 
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 moldova 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 hungary 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 bohemia
-64 unit_models/_Units/bohemia/textures/burg_halberdiers_ug1.texture 
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+64 unit_models/_Units/bohemia/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 6 serbia 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture 
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 13 shadow_serbia 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 austria 
-64 unit_models/_Units/austria/textures/burg_halberdiers_ug1.texture 
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+64 unit_models/_Units/austria/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 6 achaia 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 8 timurids 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 karaman 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 5 aydin 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 6 tatars 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture 
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 11 switzerland 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 croatia 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture 
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+64 unit_models/_Units/croatia/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr 
 7 albania 
-62 unit_models/_Units/slave/textures/burg_halberdiers_ug1.texture
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+62 unit_models/_Units/slave/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr
 6 poland 
-64 unit_models/_Units/bohemia/textures/burg_halberdiers_ug1.texture 
-71 unit_models/_Units/austria/textures/burg_halberdiers_ug1_normal.texture 
+64 unit_models/_Units/croatia/textures/burg_halberdiers_ug2.texture 
+71 unit_models/_Units/austria/textures/burg_halberdiers_ug2_normal.texture 
 52 unit_sprites/austria_burg_halberdiers_ug2_sprite.spr  
 32
 5 milan 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 8 florence 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 5 genoa 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 venice 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 12 papal_states 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0  
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 naples 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 5 slave 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0  
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 9 trinacria 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 ottoman 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 9 wallachia 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 8 bulgaria 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 bavaria 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 ragusa 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 rhodes 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 9 byzantium 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 13 kantakouzenos 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 bosnia 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 moldova 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 hungary 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 bohemia
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0  
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 serbia 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 13 shadow_serbia 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 austria 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 achaia 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 8 timurids 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 karaman 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 5 aydin 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 tatars 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 11 switzerland 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 croatia 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0  
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 7 albania 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 6 poland 
-67 unit_models/_Units/austria/attachments/burg_halberdiers_att.texture 
-74 unit_models/_Units/austria/attachments/burg_halberdiers_att_normal.texture 0   
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
 1 
 4 None 
 11 MTW2_2H_Axe 11 MTW2_2H_Axe 
@@ -38266,7 +38266,7 @@
 73 unit_models/_Units/bavaria/textures/bavarian_armoured_halberdiers.texture
 80 unit_models/_Units/austria/textures/austrian_armoured_halberdiers_normal.texture 0
 6 poland
-73 unit_models/_Units/bohemia/textures/bohemian_armoured_halberdiers.texture 
+70 unit_models/_Units/poland/textures/polish_armoured_halberdiers.texture 
 80 unit_models/_Units/austria/textures/austrian_armoured_halberdiers_normal.texture 0 
 1 
 4 None 
@@ -64418,3 +64418,51 @@
 0
 0
 -1 0 0 0 0 0 0 
+30 austrian_heavy_crossbowmen_ug2 
+1 1 
+71 unit_models/_Units/austria/austrian_heavy_crossbowmen_ug2_foc_lod0.mesh 6400 
+5
+7 bohemia 
+65 unit_models/_Units/bohemia/textures/heavy_crossbowmen_ug1.texture 
+79 unit_models/_Units/austria/textures/dienstleute_infantry_ug2_foc_normal.texture 
+62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr 
+7 austria 
+65 unit_models/_Units/austria/textures/heavy_crossbowmen_ug1.texture 
+79 unit_models/_Units/austria/textures/dienstleute_infantry_ug2_foc_normal.texture 
+62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr 
+7 bavaria 
+65 unit_models/_Units/bavaria/textures/heavy_crossbowmen_ug1.texture 
+79 unit_models/_Units/austria/textures/dienstleute_infantry_ug2_foc_normal.texture 
+62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr 
+5 slave 
+66 unit_models/_Units/slave/textures/dienstleute_infantry_ug1.texture 
+79 unit_models/_Units/austria/textures/dienstleute_infantry_ug2_foc_normal.texture 
+62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr 
+6 poland 
+64 unit_models/_Units/poland/textures/heavy_crossbowmen_ug1.texture 
+79 unit_models/_Units/austria/textures/dienstleute_infantry_ug2_foc_normal.texture 
+62 unit_sprites/austria_austrian_heavy_crossbowmen_ug1_sprite.spr 
+5
+7 bohemia 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
+7 austria 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
+7 bavaria 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
+5 slave 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
+6 poland 
+79 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att.texture 
+86 unit_models/_Units/austria/attachments/dienstleute_infantry_ug2_foc_att_normal.texture 0 
+1 
+4 None 
+20 MTW2_Crossbow_String 19 MTW2_Slow_Swordsman 
+2 
+21 MTW2_Crossbow_Primary 14 fs_test_shield 
+2 
+18 MTW2_Sword_Primary 14 fs_test_shield 
+16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002 
