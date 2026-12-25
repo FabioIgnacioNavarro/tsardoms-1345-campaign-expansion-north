@@ -57227,7 +57227,7 @@
 16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002 
 11 pol_general 
 1 1 
-53 unit_models/_Units/mercs/polish_knights_ug1_lod0.mesh 6400 
+47 unit_models/_Units/poland/pol_general_lod0.mesh 6400 
 2
 6 poland 
 61 unit_models/_Units/poland/textures/pol_general_knight.texture 
@@ -57244,13 +57244,17 @@
 5 slave 
 61 unit_models/_Units/poland/textures/pol_general_knight.texture 
 67 unit_models/_Units/mercs/textures/polish_knights_ug1_normal.texture 0 
-1 
-5 horse 
-13 MTWM_HR_Lance 13 MTW2_HR_Sword 
 2 
-21 MTW2_HR_Lance_Primary 14 fs_test_shield 
+4 None 
+14 MTW2_Swordsman 0 
 2 
 18 MTW2_Sword_Primary 14 fs_test_shield 
+0 
+5 horse 
+13 MTW2_HR_Sword 0 
+2 
+18 MTW2_Sword_Primary 14 fs_test_shield 
+0 
 16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002 
 18 polish_knights_ug2 
 1 1 
