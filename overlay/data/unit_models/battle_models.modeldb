@@ -1,4 +1,4 @@
-22 serialization::archive 3 0 0 0 0 986 0 0
+22 serialization::archive 3 0 0 0 0 988 0 0
 5 blank 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 24 mount_royal_barded_horse 
 1 1 
@@ -5899,7 +5899,7 @@
 74 unit_models/_units/hungary/textures/hungarian_bodyguard_ug1_normal.texture 
 41 unit_sprites/slave_hun_captain_sprite.spr 
 6 poland
-66 unit_models/_units/bohemia/textures/bohemian_bodyguard_ug1.texture 
+63 unit_models/_Units/poland/textures/polish_bodyguard_ug1.texture 
 74 unit_models/_units/hungary/textures/hungarian_bodyguard_ug1_normal.texture 
 50 unit_sprites/shadow_hungary_hun_captain_sprite.spr 
 6
@@ -5919,7 +5919,7 @@
 74 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att.texture 
 81 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att_normal.texture 0
 6 poland
-73 unit_models/_units/bohemia/attachments/bohemian_bodyguard_ug1_att.texture 
+70 unit_models/_Units/poland/attachments/polish_bodyguard_ug1_att.texture 
 81 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att_normal.texture 0 
 4 
 4 None 
@@ -39067,7 +39067,7 @@
 66 unit_models/_Units/serbia/textures/german_guard_ug0_normal.texture 
 48 unit_sprites/slave_german_knights_ug0_sprite.spr 
 6 poland
-66 unit_models/_Units/bohemia/textures/bohemian_bodyguard_ug0.texture 
+63 unit_models/_Units/poland/textures/polish_bodyguard_ug0.texture 
 66 unit_models/_Units/serbia/textures/german_guard_ug0_normal.texture 
 54 unit_sprites/austria_austrian_bodyguard_ug0_sprite.spr 
 5
@@ -39084,7 +39084,7 @@
 61 unit_models/_Units/slave/textures/rebel_bodyguard_ug0.texture 
 66 unit_models/_Units/serbia/textures/german_guard_ug0_normal.texture 0
 6 poland
-66 unit_models/_Units/bohemia/textures/bohemian_bodyguard_ug0.texture 
+63 unit_models/_Units/poland/textures/polish_bodyguard_ug0.texture 
 66 unit_models/_Units/serbia/textures/german_guard_ug0_normal.texture 0 
 1 
 5 horse 
@@ -39115,7 +39115,7 @@
 61 unit_models/_Units/austria/textures/ritter_ug1_normal.texture 
 48 unit_sprites/slave_german_knights_ug1_sprite.spr
 6 poland 
-66 unit_models/_Units/bohemia/textures/bohemian_bodyguard_ug1.texture 
+63 unit_models/_Units/poland/textures/polish_bodyguard_ug1.texture 
 74 unit_models/_units/hungary/textures/hungarian_bodyguard_ug1_normal.texture 
 52 unit_sprites/slave_austrian_bodyguard_ug1_sprite.spr  
 5 
@@ -39132,7 +39132,7 @@
 68 unit_models/_Units/slave/attachments/rebel_bodyguard_ug1_att.texture 
 68 unit_models/_Units/austria/attachments/ritter_ug1_att_normal.texture 0
 6 poland 
-73 unit_models/_Units/bohemia/attachments/bohemian_bodyguard_ug1_att.texture 
+70 unit_models/_Units/poland/attachments/polish_bodyguard_ug1_att.texture 
 81 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att_normal.texture 0  
 1 
 5 horse 
@@ -48397,7 +48397,7 @@
 18 french_knights_ug2
 1 1 
 54 unit_models/_Units/france/french_knights_ug2_lod0.mesh 6400 
-10 
+11 
 4 merc 
 61 unit_models/_Units/france/textures/french_knights_ug2.texture 
 68 unit_models/_Units/france/textures/french_knights_ug2_normal.texture 
@@ -48438,7 +48438,11 @@
 61 unit_models/_Units/france/textures/french_knights_ug2.texture 
 68 unit_models/_Units/france/textures/french_knights_ug2_normal.texture 
 47 unit_sprites/serbia_german_guard_ug1_sprite.spr  
-10 
+6 poland 
+61 unit_models/_Units/france/textures/french_knights_ug2.texture 
+68 unit_models/_Units/france/textures/french_knights_ug2_normal.texture 
+47 unit_sprites/serbia_german_guard_ug1_sprite.spr
+11 
 4 merc 
 61 unit_models/_Units/france/textures/french_knights_ug2.texture 
 68 unit_models/_Units/france/textures/french_knights_ug2_normal.texture 0
@@ -48467,6 +48471,9 @@
 61 unit_models/_Units/france/textures/french_knights_ug2.texture 
 68 unit_models/_Units/france/textures/french_knights_ug2_normal.texture 0
 6 achaia 
+61 unit_models/_Units/france/textures/french_knights_ug2.texture 
+68 unit_models/_Units/france/textures/french_knights_ug2_normal.texture 0
+6 poland 
 61 unit_models/_Units/france/textures/french_knights_ug2.texture 
 68 unit_models/_Units/france/textures/french_knights_ug2_normal.texture 0  
 1 
@@ -57225,7 +57232,7 @@
 2 
 18 MTW2_Sword_Primary 14 fs_test_shield 
 16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002 
-11 pol_general 
+11 pol_captain 
 1 1 
 47 unit_models/_Units/poland/pol_general_lod0.mesh 6400 
 2
@@ -64352,3 +64359,62 @@
 2
 17 MTW2_Mace_Primary 14 fs_test_shield
 16 -0.090000004 0 0 -0.34999999 0.80000001 0.60000002
+
+11 pol_general 
+1 1 
+54 unit_models/_units/hungary/hungarian_captain_lod0.mesh 6400 
+1
+6 poland 
+59 unit_models/_Units/poland/textures/pol_general_body.texture 
+74 unit_models/_units/hungary/textures/hungarian_bodyguard_ug1_normal.texture 
+50 unit_sprites/shadow_hungary_hun_captain_sprite.spr 
+1
+6 poland 
+61 unit_models/_Units/poland/attachments/pol_general_att.texture 
+81 unit_models/_units/hungary/attachments/hungarian_bodyguard_ug1_att_normal.texture 0 
+4 
+4 None 
+9 MTW2_Mace 0 
+2 
+17 MTW2_Mace_Primary 14 fs_test_shield 
+0 
+5 horse 
+12 MTW2_HR_Mace 0 
+2 
+17 MTW2_Mace_Primary 14 fs_test_shield 
+0 
+8 elephant 
+18 MTW2_Elephant_Crew 0 
+1 
+18 MTW2_Sword_Primary 
+0 
+5 camel 
+12 MTW2_HR_Mace 0 
+2 
+17 MTW2_Mace_Primary 14 fs_test_shield 
+0 
+-1 0 0 0 0 0 0 
+
+25 mount_poland_gothic_horse 
+1 1 
+65 unit_models/Mounts/Armoured Horse/gothic_armoured_horse_lod0.mesh 10000 
+3
+6 poland 
+72 unit_models/Mounts/Armoured Horse/textures/poland_armoured_horse.texture 
+79 unit_models/Mounts/Armoured Horse/textures/gothic_armoured_horse_normal.texture 
+68 unit_sprites/austria_mount_european_armoured_horse_lancer_sprite.spr 
+7 bohemia 
+73 unit_models/Mounts/Armoured Horse/textures/bohemia_armoured_horse.texture 
+79 unit_models/Mounts/Armoured Horse/textures/gothic_armoured_horse_normal.texture 
+68 unit_sprites/austria_mount_european_armoured_horse_lancer_sprite.spr 
+5 slave 
+72 unit_models/Mounts/Armoured Horse/textures/poland_armoured_horse.texture 
+79 unit_models/Mounts/Armoured Horse/textures/gothic_armoured_horse_normal.texture 
+68 unit_sprites/austria_mount_european_armoured_horse_lancer_sprite.spr 
+0
+1
+5 horse 
+28 fs_heavy_horse_marka_charger 0 
+0
+0
+-1 0 0 0 0 0 0 

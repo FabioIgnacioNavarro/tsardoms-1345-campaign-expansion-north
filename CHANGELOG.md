@@ -2,6 +2,18 @@
 
 Registro cronológico de cambios del submod para **Medieval II: Total War (`Tsardoms-3.0` / `M2EX`)**.
 
+## [2026-12-25] — Escolta real tardía compartida (Polonia/Bohemia), texturas UG0/UG1/General polacos y auditoría global de `general_unit`
+- **Escolta real tardía compartida (`Bohemian Late Bodyguard` / `Bohemian_Late_Bodyguard`):**
+  - Creada la unidad tardía `Bohemian Late Bodyguard` (`era 1` y `era 2`) compartida entre `poland` y `bohemia` (`Bohemian Bodyguard` queda en `era 0` para ambas), usando `austrian_bodyguard_ug2` → `french_knights_ug2`, montura dedicada `poland gothic armoured horse` (`mount_poland_gothic_horse` con `gothic_armoured_horse_lod0.mesh`, `poland_armoured_horse.texture` para `6 poland` y `bohemia_armoured_horse.texture` para `7 bohemia`), textos `Escolta real` en `export_units.txt` y tarjetas propias de FoC 2.0 en `data/ui/units/` y `data/ui/unit_info/` para ambas facciones.
+  - Quitada `poland` de `era 0/1/2` de `Balestreri Estensi` en `export_descr_unit.txt`.
+- **Texturas de escolta y comandante polaco (`tools/craft_poland_bodyguard_ug0.py`, `craft_poland_bodyguard_ug1.py`, `craft_pol_general_and_captain_swap.py`):**
+  - Creadas texturas propias `polish_bodyguard_ug0.texture`, `polish_bodyguard_ug1.texture`, `polish_bodyguard_ug1_att.texture`, `pol_general_body.texture` y `pol_general_att.texture`, conectado el intercambio `pol_general`/`pol_captain` en `battle_models.modeldb` (`988` modelos) y `descr_character.txt`.
+- **Auditoría global de generales y sistema de 2 niveles (`export_descr_unit.txt`, `descr_strat.txt`, `campaign_script.txt`):**
+  - Creadas 3 escoltas nobles/especiales con `free_upkeep_unit, no_custom, general_unit, command`: `Polish Feudal Knights Bodyguards` (para los nobles polacos `Msciwuj Tarnowski` y `Stanislaw Sandomierski`), `Tatar Heavy Horse Archers Bodyguards` (para los 4 nobles tártaros en `descr_strat.txt`) y `Hussite Halberdiers Bodyguards` (asignada a los 6 spawns de `Jan Zizka` y `Prokop` en `campaign_script.txt`).
+  - Adaptada Bosnia al sistema de 2 niveles (`Vuk Kosaca`, `Vukac Hrvatinic`, `Sanko Sankovic` → `Bosnian Vlastella Bodyguards`).
+  - Corregido `Fussstreithammer Infantry Bodyguards` en `export_descr_unit.txt` (añadidos `free_upkeep_unit, no_custom, general_unit` y retiradas líneas `era 0/1/2`).
+  - Corregidos spawns en `campaign_script.txt`: reaparición bohemia en Brünn (`Austrian Bodyguard` → `Bohemian Bodyguard` x2), incursiones IA de Rodas (`Hospitaller Sergeants` → `Hospitaller Knights Bodyguards` x4) y Otomanos (`Sipahi Lancers` → `Sipahi Lancers Bodyguards` x12), y 29 spawns de condottieri italianos (`Condottieri Heavy Cavalry` → `Condottieri Heavy Cavalry Bodyguards`).
+
 ## [2026-12-25] — Caparazón real de caballos polacos + biblioteca heráldica RGBA (21 símbolos)
 - **Caparazón real polaco (`poland_royal_barded_horse.texture`, `tools/craft_poland_royal_barded_horse.py`):**
   - Creada textura propia `1024×1024` (DDS BGRA8 + mipmaps) en `data/unit_models/Mounts/Barded_Horse/textures/poland_royal_barded_horse.texture` y conectada a `6 poland` en `mount_royal_barded_horse` (`battle_models.modeldb`, `986/986` modelos válidos).

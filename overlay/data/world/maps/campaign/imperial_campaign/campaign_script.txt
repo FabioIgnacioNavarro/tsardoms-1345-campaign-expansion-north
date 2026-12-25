@@ -5559,8 +5559,8 @@ monitor_event CityRiots SettlementName Brunn
 	faction bohemia
 	character random_name, named character, age 30, x 128, y 280, family
 	traits ReligionStarter 1, LoyaltyStarter 1, NaturalMilitarySkill 2, GoodCommander 2, BattleChivalry 2, Loyal 2, Just 2, Brave 2, Anger 1
-		unit Austrian Bodyguard				exp 6 armour 2 weapon_lvl 1
-		unit Austrian Bodyguard				exp 6 armour 1 weapon_lvl 1
+		unit Bohemian Bodyguard				exp 6 armour 2 weapon_lvl 1
+		unit Bohemian Bodyguard				exp 6 armour 1 weapon_lvl 1
 		unit Ritters						exp 6 armour 1 weapon_lvl 0
 		unit Ritters						exp 6 armour 1 weapon_lvl 0
 		unit Ritters						exp 6 armour 1 weapon_lvl 0
@@ -31110,7 +31110,7 @@ monitor_event FactionTurnStart FactionType milan
 					faction milan
 					character	random_name, named character, age 32, x 24, y 230
 					traits  Mercenary_Leader 1, Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 3 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 2 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 3 armour 3 weapon_lvl 0
@@ -31129,7 +31129,7 @@ monitor_event FactionTurnStart FactionType milan
 					faction slave, sub_faction milan
 					character	random_name, named character, age 32, x 24, y 230
 					traits  Mercenary_Leader 1, Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 3 armour 3 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 2 armour 3 weapon_lvl 0
@@ -31180,7 +31180,7 @@ monitor_event FactionTurnStart FactionType milan
 					faction milan
 					character	random_name, named character, age 32, x 24, y 230
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 0 armour 3 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 1 armour 3 weapon_lvl 0
@@ -31201,7 +31201,7 @@ monitor_event FactionTurnStart FactionType milan
 					faction slave, sub_faction milan
 					character	random_name, named character, age 32, x 24, y 230
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 2 armour 0 weapon_lvl 0
@@ -31256,7 +31256,7 @@ monitor_event FactionTurnStart FactionType genoa
 					faction genoa
 					character	random_name, named character, age 32, x 18, y 212
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 2 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 3 armour 3 weapon_lvl 0
@@ -31275,7 +31275,7 @@ monitor_event FactionTurnStart FactionType genoa
 					faction slave, sub_faction genoa
 					character	random_name, named character, age 32, x 18, y 212
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 2 armour 2 weapon_lvl 0
@@ -31326,7 +31326,7 @@ monitor_event FactionTurnStart FactionType genoa
 					faction genoa
 					character	random_name, named character, age 32, x 18, y 212
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 2 armour 2 weapon_lvl 0
@@ -31347,7 +31347,7 @@ monitor_event FactionTurnStart FactionType genoa
 					faction slave, sub_faction genoa
 					character	random_name, named character, age 32, x 18, y 212
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 2 armour 0 weapon_lvl 0
@@ -31402,7 +31402,7 @@ monitor_event FactionTurnStart FactionType venice
 					faction venice
 					character	random_name, named character, age 32, x 66, y 234
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 3 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 2 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 3 armour 3 weapon_lvl 0
@@ -31421,7 +31421,7 @@ monitor_event FactionTurnStart FactionType venice
 					faction slave, sub_faction venice
 					character	random_name, named character, age 32, x 66, y 234
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 3 armour 3 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 2 armour 3 weapon_lvl 0
@@ -31472,7 +31472,7 @@ monitor_event FactionTurnStart FactionType venice
 					faction venice
 					character	random_name, named character, age 32, x 66, y 234
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 0 armour 3 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 1 armour 3 weapon_lvl 0
@@ -31493,7 +31493,7 @@ monitor_event FactionTurnStart FactionType venice
 					faction slave, sub_faction venice
 					character	random_name, named character, age 32, x 66, y 234
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 2 armour 0 weapon_lvl 0
@@ -31548,7 +31548,7 @@ monitor_event FactionTurnStart FactionType florence
 					faction florence
 					character	random_name, named character, age 32, x 43, y 196
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 2 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 3 armour 3 weapon_lvl 0
@@ -31567,7 +31567,7 @@ monitor_event FactionTurnStart FactionType florence
 					faction slave, sub_faction florence
 					character	random_name, named character, age 32, x 43, y 196
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 2 armour 2 weapon_lvl 0
@@ -31618,7 +31618,7 @@ monitor_event FactionTurnStart FactionType florence
 					faction florence
 					character	random_name, named character, age 32, x 43, y 196
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 2 armour 2 weapon_lvl 0
@@ -31639,7 +31639,7 @@ monitor_event FactionTurnStart FactionType florence
 					faction slave, sub_faction florence
 					character	random_name, named character, age 32, x 43, y 196
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 2 armour 0 weapon_lvl 0
@@ -31694,7 +31694,7 @@ monitor_event FactionTurnStart FactionType papal_states
 					faction papal_states
 					character	random_name, named character, age 32, x 62, y 160
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 3 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 2 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 3 armour 3 weapon_lvl 0
@@ -31713,7 +31713,7 @@ monitor_event FactionTurnStart FactionType papal_states
 					faction slave, sub_faction papal_states
 					character	random_name, named character, age 32, x 62, y 160
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 3 armour 3 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 2 armour 3 weapon_lvl 0
@@ -31764,7 +31764,7 @@ monitor_event FactionTurnStart FactionType papal_states
 					faction papal_states
 					character	random_name, named character, age 32, x 62, y 160
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 0 armour 3 weapon_lvl 0
 					unit	Lanze Spezzate Cavalry		exp 1 armour 3 weapon_lvl 0
@@ -31785,7 +31785,7 @@ monitor_event FactionTurnStart FactionType papal_states
 					faction slave, sub_faction papal_states
 					character	random_name, named character, age 32, x 62, y 160
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 2 armour 0 weapon_lvl 0
@@ -31840,7 +31840,7 @@ monitor_event FactionTurnStart FactionType naples
 					faction naples
 					character	random_name, named character, age 32, x 87, y 139
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 2 armour 3 weapon_lvl 0
 					unit	Dismounted Armigeri			exp 3 armour 3 weapon_lvl 0
@@ -31859,7 +31859,7 @@ monitor_event FactionTurnStart FactionType naples
 					faction slave, sub_faction naples
 					character	random_name, named character, age 32, x 87, y 139
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 2 armour 2 weapon_lvl 0
@@ -31910,7 +31910,7 @@ monitor_event FactionTurnStart FactionType naples
 					faction naples
 					character	random_name, named character, age 32, x 87, y 139
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 3 armour 2 weapon_lvl 0
 					unit	Italian Lesser Knights		exp 2 armour 2 weapon_lvl 0
@@ -31931,7 +31931,7 @@ monitor_event FactionTurnStart FactionType naples
 					faction slave, sub_faction naples
 					character	random_name, named character, age 32, x 87, y 139
 					traits  Mercenary_Leader 1 , Condottiere_Leader 1, HaleAndHearty 5
-					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
+					unit	Condottieri Heavy Cavalry Bodyguards	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 4 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 3 armour 0 weapon_lvl 0
 					unit	Condottieri Heavy Cavalry	exp 2 armour 0 weapon_lvl 0
@@ -32107,7 +32107,7 @@ monitor_event FactionTurnStart FactionType naples
                         faction naples
                         character    Alberico Barbiano, named character, age 36, x 90, y 143, label Alberico_Barbiano1, portrait Alberico_Barbiano ; need to choose where to spawn the army
                         traits  Biography_Alberico_Barbiano 1, Ethnic_Romagnol 1, Mercenary_Leader 1, Condottiere_Leader 1, Intelligent 1, EthnoDetermined 1, HaleAndHearty 5
-                        unit    Condottieri Heavy Cavalry		exp 4 armour 0 weapon_lvl 0
+                        unit    Condottieri Heavy Cavalry Bodyguards		exp 4 armour 0 weapon_lvl 0
                     end
 					create_unit Alberico_Barbiano1, Italian Lesser Knights, num 1, exp 3, arm 0, wep 0
 					create_unit Alberico_Barbiano1, Dismounted Armigeri, num 2, exp 3, arm 1, wep 0
@@ -32122,7 +32122,7 @@ monitor_event FactionTurnStart FactionType naples
                         faction slave, sub_faction milan
                         character    Alberico Barbiano, named character, age 36, x 90, y 143, label Alberico_Barbiano1, portrait Alberico_Barbiano;
                         traits  Biography_Alberico_Barbiano 1, Ethnic_Romagnol 1, Mercenary_Leader 1, Condottiere_Leader 1, Intelligent 1, EthnoDetermined 1, HaleAndHearty 5
-           		unit    Condottieri Heavy Cavalry					exp 4 armour 0 weapon_lvl 0
+           		unit    Condottieri Heavy Cavalry Bodyguards					exp 4 armour 0 weapon_lvl 0
             		unit    Condottieri Heavy Cavalry				exp 1 armour 0 weapon_lvl 0
             		unit    Condottieri Heavy Cavalry				exp 3 armour 0 weapon_lvl 0
             		unit    Italian Lesser Knights					exp 3 armour 0 weapon_lvl 0
@@ -32168,7 +32168,7 @@ monitor_event FactionTurnStart FactionType milan
                         faction milan
                         character    Alberico Barbiano, named character, age 34, x 24, y 230, label Alberico_Barbiano2, portrait Alberico_Barbiano ; need to choose where to spawn the army
                         traits  Biography_Alberico_Barbiano 1, Ethnic_Romagnol 1, Mercenary_Leader 1, Condottiere_Leader 1, Intelligent 1, EthnoDetermined 1, HaleAndHearty 5
-						unit    Condottieri Heavy Cavalry		exp 4 armour 0 weapon_lvl 0
+						unit    Condottieri Heavy Cavalry Bodyguards		exp 4 armour 0 weapon_lvl 0
                     end
 					create_unit Alberico_Barbiano2, Italian Lesser Knights, num 1, exp 3, arm 0, wep 0
 					create_unit Alberico_Barbiano2, Dismounted Armigeri, num 2, exp 3, arm 1, wep 0
@@ -32183,7 +32183,7 @@ monitor_event FactionTurnStart FactionType milan
                         faction slave, sub_faction milan
                         character    Alberico Barbiano, named character, age 34, x 24, y 230, label Alberico_Barbiano2, portrait Alberico_Barbiano;
                         traits  Biography_Alberico_Barbiano 1, Ethnic_Romagnol 1, Mercenary_Leader 1, Condottiere_Leader 1, Intelligent 1, EthnoDetermined 1, HaleAndHearty 5
-            		unit    Condottieri Heavy Cavalry				exp 4 armour 0 weapon_lvl 0
+            		unit    Condottieri Heavy Cavalry Bodyguards				exp 4 armour 0 weapon_lvl 0
             		unit    Condottieri Heavy Cavalry				exp 1 armour 0 weapon_lvl 0
             		unit    Condottieri Heavy Cavalry				exp 3 armour 0 weapon_lvl 0
             		unit    Italian Lesser Knights					exp 3 armour 0 weapon_lvl 0
@@ -32211,7 +32211,7 @@ monitor_event FactionTurnStart FactionType milan
                         faction milan
                         character    Alberico Barbiano, named character, age 34, x 24, y 230, label Alberico_Barbiano2, portrait Alberico_Barbiano ; need to choose where to spawn the army
                         traits  Biography_Alberico_Barbiano 1, Ethnic_Romagnol 1, Mercenary_Leader 1, Condottiere_Leader 1, Intelligent 1, EthnoDetermined 1, HaleAndHearty 5
-						unit    Condottieri Heavy Cavalry		exp 4 armour 0 weapon_lvl 0
+						unit    Condottieri Heavy Cavalry Bodyguards		exp 4 armour 0 weapon_lvl 0
                     end
 					create_unit Alberico_Barbiano2, Italian Lesser Knights, num 1, exp 3, arm 0, wep 0
 					create_unit Alberico_Barbiano2, Dismounted Armigeri, num 2, exp 3, arm 1, wep 0
@@ -33496,7 +33496,7 @@ monitor_event PreFactionTurnStart FactionType slave
 		faction slave
 		character	JanZizka, named character, age 45, x 140, y 282, label Jan_Zizka1, portrait Jan_Zizka, battle_model jan_zizka
 		traits 		Biography_Jan_Zizka 1, Ethnic_Bohemian 1, LoyaltyStarter 1, ReligionStarter 1, Rabblerouser 4, NaturalMilitarySkill 2, GoodCommander 4, StrategicSkill 2, Loyal 2, GoodDefender 4, Hatescatholic 2, BattleDread 2, CaptorDread 2, HarshRuler 1, Brave 2, HaleAndHearty 7, Loyalty_Bonus 2, EthnoDetermined 1
-		unit 		German Knights				exp 6 armour 2 weapon_lvl 0
+		unit 		Hussite Halberdiers Bodyguards				exp 6 armour 2 weapon_lvl 0
 		unit 		Hussite Halberdiers			exp 2 armour 0 weapon_lvl 0
 		unit 		Hussite Halberdiers			exp 2 armour 0 weapon_lvl 0
 		unit 		Hussite Halberdiers			exp 2 armour 0 weapon_lvl 0
@@ -33555,7 +33555,7 @@ monitor_event PreFactionTurnStart FactionType slave
 		faction slave
 		character	Prokop, named character, age 47, x 124, y 287, label Prokop1, portrait Prokop
 		traits 		Biography_Prokop_AI 1, Ethnic_Bohemian 1, Hussite 1, LoyaltyStarter 1, ReligionStarter 1, BattleDread 2, NaturalMilitarySkill 3, GoodCommander 3, StrategicSkill 2, Loyal 2, Brave 2, HaleAndHearty 4, EthnoDetermined 1
-		unit 		German Knights				exp 2 armour 2 weapon_lvl 0
+		unit 		Hussite Halberdiers Bodyguards				exp 2 armour 2 weapon_lvl 0
 		unit 		Hussite Halberdiers			exp 2 armour 0 weapon_lvl 0
 		unit 		Hussite Halberdiers			exp 2 armour 0 weapon_lvl 0
 		unit 		Hussite Halberdiers			exp 2 armour 0 weapon_lvl 0
@@ -34835,7 +34835,7 @@ end_monitor
                     faction rhodes
                     character random_name, named character, age 50, x 286, y 89,
                     traits ReligionStarter 1, Ethnic_French 1, Raider 1, EthnoDetermined 1
-                    unit		Hospitaller Sergeants								exp 3 armour 0 weapon_lvl 0
+                    unit		Hospitaller Knights Bodyguards								exp 3 armour 0 weapon_lvl 0
                     unit		Rhodian Crossbowmen									exp 0 armour 0 weapon_lvl 0
                     unit		Rhodian Crossbowmen									exp 0 armour 0 weapon_lvl 0
                     unit		Viglai Pezoi										exp 0 armour 0 weapon_lvl 0
@@ -34860,7 +34860,7 @@ end_monitor
                     faction rhodes
                     character random_name, named character, age 50, x 289, y 67,
                     traits LoyaltyStarter 1, Ethnic_French 1, Raider 1, EthnoDetermined 1
-                    unit		Hospitaller Sergeants								exp 3 armour 0 weapon_lvl 0
+                    unit		Hospitaller Knights Bodyguards								exp 3 armour 0 weapon_lvl 0
                     unit		Rhodian Crossbowmen									exp 0 armour 0 weapon_lvl 0
                     unit		Rhodian Crossbowmen									exp 0 armour 0 weapon_lvl 0
                     unit		Viglai Pezoi										exp 0 armour 0 weapon_lvl 0
@@ -34886,7 +34886,7 @@ end_monitor
                     faction rhodes
                     character random_name, named character, age 50, x 318, y 52,
                     traits LoyaltyStarter 1, ReligionStarter 1, Ethnic_French 1, Raider 1, EthnoDetermined 1
-                    unit		Hospitaller Sergeants								exp 3 armour 0 weapon_lvl 0
+                    unit		Hospitaller Knights Bodyguards								exp 3 armour 0 weapon_lvl 0
                     unit		Rhodian Crossbowmen									exp 0 armour 0 weapon_lvl 0
                     unit		Rhodian Crossbowmen									exp 0 armour 0 weapon_lvl 0
                     unit		Viglai Pezoi										exp 0 armour 0 weapon_lvl 0
@@ -34913,7 +34913,7 @@ end_monitor
                     faction rhodes
                     character random_name, named character, age 50, x 278, y 107,
                     traits LoyaltyStarter 1, ReligionStarter 1, Ethnic_French 1, Raider 1, EthnoDetermined 1
-                    unit		Hospitaller Sergeants								exp 3 armour 0 weapon_lvl 0
+                    unit		Hospitaller Knights Bodyguards								exp 3 armour 0 weapon_lvl 0
                     unit		Rhodian Crossbowmen									exp 0 armour 0 weapon_lvl 0
                     unit		Rhodian Crossbowmen									exp 0 armour 0 weapon_lvl 0
                     unit		Viglai Pezoi										exp 0 armour 0 weapon_lvl 0
@@ -34958,7 +34958,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 306, y 145,
                     traits ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -34975,7 +34975,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 278, y 154,
                     traits LoyaltyStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -34993,7 +34993,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 244, y 140,
                     traits LoyaltyStarter 1, ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35012,7 +35012,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 291, y 143,
                     traits LoyaltyStarter 1, ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35031,7 +35031,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 287, y 175,
                     traits ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35049,7 +35049,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 287, y 175,
                     traits LoyaltyStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35068,7 +35068,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 227, y 140,
                     traits LoyaltyStarter 1, ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35088,7 +35088,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 209, y 132,
                     traits LoyaltyStarter 1, ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35107,7 +35107,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 209, y 151,
                     traits ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35125,7 +35125,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 202, y 185,
                     traits LoyaltyStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35144,7 +35144,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 247, y 190,
                     traits LoyaltyStarter 1, ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -35164,7 +35164,7 @@ end_monitor
                     faction ottoman
                     character random_name, named character, age 50, x 216, y 201,
                     traits LoyaltyStarter 1, ReligionStarter 1, Ethnic_Akinci 1, Raider 1, EthnoDetermined 1
-                    unit Sipahi Lancers				exp 2 armour 0 weapon_lvl 0
+                    unit Sipahi Lancers Bodyguards				exp 2 armour 0 weapon_lvl 0
                     unit Turkmen Tribal Horsemen	exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
                     unit Yayas						exp 1 armour 1 weapon_lvl 0
@@ -37408,7 +37408,7 @@ monitor_conditions I_EventCounter bohemia_conversion_accepted = 1
 			faction bohemia
 			character	Jan Zizka, named character, age 42, x 132, y 299, label Jan_Zizka1, portrait Jan_Zizka, battle_model jan_zizka
 			traits 		Biography_Jan_Zizka2 1, Ethnic_Bohemian 1, LoyaltyStarter 1, ReligionStarter 1, Rabblerouser 4, NaturalMilitarySkill 3, GoodCommander 4, StrategicSkill 2, Loyal 2, GoodDefender 4, Hatescatholic 2, BattleDread 2, CaptorDread 2, HarshRuler 1, Brave 2, PublicFaith 2, HaleAndHearty 7, Loyalty_Bonus 2, EthnoDetermined 1
-			unit 		Hussite Halberdiers			exp 6 armour 0 weapon_lvl 0
+			unit 		Hussite Halberdiers Bodyguards			exp 6 armour 0 weapon_lvl 0
 		end
 		console_command give_ancillary Jan_Zizka1 Hussites
 
@@ -37424,7 +37424,7 @@ monitor_conditions I_EventCounter bohemia_conversion_accepted = 1
 			faction bohemia
 			character	Prokop, named character, age 30, x 136, y 299, label Prokop1, portrait Prokop
 			traits 		Biography_Prokop 1, Ethnic_Bohemian 1, LoyaltyStarter 1, ReligionStarter 1, BattleDread 2, NaturalMilitarySkill 2, GoodCommander 2, TacticalSkill 1, Loyal 2, Brave 2, PublicFaith 2, HaleAndHearty 4, EthnoDetermined 1
-			unit 		Hussite Halberdiers			exp 4 armour 0 weapon_lvl 0
+			unit 		Hussite Halberdiers Bodyguards			exp 4 armour 0 weapon_lvl 0
 		end
 		console_command give_ancillary Prokop1 Hussites
 
@@ -37487,7 +37487,7 @@ monitor_conditions I_EventCounter bohemia_conversion_declined = 1
 			faction slave
 			character	JanZizka, named character, age 42, x 115, y 304, label Jan_Zizka1, portrait Jan_Zizka, battle_model jan_zizka
 			traits 		Biography_Jan_Zizka 1, Ethnic_Bohemian 1, LoyaltyStarter 1, ReligionStarter 1, Rabblerouser 4, NaturalMilitarySkill 3, GoodCommander 4, Loyal 2, GoodDefender 4, Hatescatholic 2, BattleDread 2, CaptorDread 2, HarshRuler 1, Brave 2, PublicFaith 2, HaleAndHearty 7, Loyalty_Bonus 2, EthnoDetermined 1
-			unit		Hussite Halberdiers			exp 6 armour 0 weapon_lvl 0
+			unit		Hussite Halberdiers Bodyguards			exp 6 armour 0 weapon_lvl 0
 		end
 		console_command give_ancillary Jan_Zizka1 Hussites
 
@@ -37501,7 +37501,7 @@ monitor_conditions I_EventCounter bohemia_conversion_declined = 1
 			faction slave
 			character	Prokop, named character, age 33, x 128, y 304, label Prokop1, portrait Prokop
 			traits 		Biography_Prokop_AI 1, Ethnic_Bohemian 1, Hussite 1, LoyaltyStarter 1, ReligionStarter 1, BattleDread 2, NaturalMilitarySkill 3, GoodCommander 2, Loyal 2, Brave 2, PublicFaith 2, HaleAndHearty 4, EthnoDetermined 1
-			unit		Hussite Halberdiers			exp 4 armour 0 weapon_lvl 0
+			unit		Hussite Halberdiers Bodyguards			exp 4 armour 0 weapon_lvl 0
 		end
 		console_command give_ancillary Prokop1 Hussites
 

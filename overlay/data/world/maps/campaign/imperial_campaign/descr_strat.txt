@@ -3549,7 +3549,7 @@ character	Vuk Kosaca, named character, male, age 28, x 147, y 185
 traits		Biography_Vuk_Kosaca 1 , Ethnic_Humlian 1 , LoyaltyStarter 1 , ReligionStarter 1 , MilitaryInclination 1 , Military_Edu 1 , NaturalMilitarySkill 2 , GoodCommander 2 , BattleChivalry 1 , Loyal 1 , GoodFarmer 3 , House_Bosnia_3_Kosaca_t 1 , EthnoDetermined 1
 ancillaries	House_Bosnia_3_Kosaca, grand_voivode_of_hum
 army
-unit		Bosnian Bodyguard				exp 1 armour 0 weapon_lvl 0
+unit		Bosnian Vlastella Bodyguards				exp 1 armour 0 weapon_lvl 0
 unit		Bosnian Vlastella				exp 1 armour 0 weapon_lvl 0
 unit		Serbian Horsemen				exp 0 armour 0 weapon_lvl 0
 unit		Serbian Horsemen				exp 0 armour 0 weapon_lvl 0
@@ -3565,7 +3565,7 @@ character	Vukac Hrvatinic, named character, male, age 30, x 137, y 207
 traits		Biography_Vukac_Hrvatinic 1 , Ethnic_Croat 1 , LoyaltyStarter 1 , ReligionStarter 1 , MilitaryInclination 1 , Military_Edu 1 , NaturalMilitarySkill 2 , GoodDefender 2 , Loyal 2 , Obedient 1 , House_Bosnia_2_Hrvatinic_t 1 , Loyalty_Bonus 1 , EthnoDetermined 1
 ancillaries	House_Bosnia_2_Hrvatinic, grand_voivode_of_donj_kraji
 army
-unit		Bosnian Bodyguard					exp 1 armour 0 weapon_lvl 0
+unit		Bosnian Vlastella Bodyguards					exp 1 armour 0 weapon_lvl 0
 unit		Bosnian Spearmen					exp 0 armour 0 weapon_lvl 0
 unit		Bosnian Spearmen					exp 0 armour 0 weapon_lvl 0
 unit		Bosnian Archers						exp 0 armour 0 weapon_lvl 0
@@ -3580,7 +3580,7 @@ character	Sanko Sankovic, named character, male, age 20, x 147, y 216
 traits		Biography_Sanko_Miltenovic 1 ,  Ethnic_Humlian 1 , MiltenovicDisplay 1 , LoyaltyStarter 1 , ReligionStarter 1 , GovernorInclination 1 , Western_Edu 1 , Haemophobic 1 , NaturalMilitarySkill 1 , GoodAdministrator 2 , Gambling 1 , House_Bosnia_4_Sankovic_t 1 , EthnoDetermined 1
 ancillaries	House_Bosnia_4_Sankovic, ban_of_usora
 army
-unit		Bosnian Bodyguard					exp 1 armour 0 weapon_lvl 0
+unit		Bosnian Vlastella Bodyguards					exp 1 armour 0 weapon_lvl 0
 unit		Balkan Peasant Spearmen				exp 0 armour 0 weapon_lvl 0
 unit		Balkan Peasant Spearmen				exp 0 armour 0 weapon_lvl 0
 unit		Bosnian Bowmen						exp 0 armour 0 weapon_lvl 0
@@ -7775,7 +7775,7 @@ character	Qulpa Borjigin, named character, male, age 17, x 355, y 252
 traits		Biography_Qulpa_Borjigin 1 , LoyaltyStarter 1 , Ethnic_Borjigin 1 , ReligionStarter 1 , Royal_Blood_Tatar 1 , MilitaryInclination 1 , NaturalMilitarySkill 2 , Disloyal 2 , BattleDread 1 , PublicFaith 2 , House_Tatars_1_Borjigin_t 1 , EthnoDetermined 1
 ancillaries	House_Tatars_1_Borjigin, master_of_archers_turk
 army
-unit		Tatar Heavy Horse Archers						exp 1 armour 0 weapon_lvl 0
+unit		Tatar Heavy Horse Archers Bodyguards						exp 1 armour 0 weapon_lvl 0
 unit		Nuker Horse Archers				exp 0 armour 0 weapon_lvl 0
 unit		Tatar Light Lancers				exp 0 armour 0 weapon_lvl 0
 unit		Tatar Light Lancers				exp 0 armour 0 weapon_lvl 0
@@ -7792,7 +7792,7 @@ character	Baltychak Manghud, named character, male, age 20, x 322, y 244
 traits		Biography_Baltychak_Manghud 1 , LoyaltyStarter 1 , Ethnic_Mangud 1 , ReligionStarter 1 , NaturalMilitarySkill 2 , House_Tatars_4_Manghud_t 1 , EthnoDetermined 1
 ancillaries	House_Tatars_4_Manghud
 army
-unit		Tatar Heavy Horse Archers						exp 1 armour 0 weapon_lvl 0
+unit		Tatar Heavy Horse Archers Bodyguards						exp 1 armour 0 weapon_lvl 0
 unit		Nuker Horse Archers				exp 0 armour 0 weapon_lvl 0
 unit		Cuman Horse Archers				exp 0 armour 0 weapon_lvl 0
 unit		Tatar Foot Archers				exp 0 armour 0 weapon_lvl 0
@@ -7808,7 +7808,7 @@ character	Mamai Kiyat, named character, male, age 14, x 339, y 254, portrait Mam
 traits		Biography_Mamai_Kiyat 1 , Ethnic_Tatar 1 , LoyaltyStarter 1 , ReligionStarter 1 , MilitaryInclination 1 , NaturalMilitarySkill 3 , PoliticsSkill 3 , StrategyDread 1 , House_Tatars_3_Kiyat_t 1 , EthnoDetermined 1 , Loyalty_Bonus 1
 ancillaries	House_Tatars_3_Kiyat
 army
-unit		Tatar Heavy Horse Archers						exp 1 armour 0 weapon_lvl 0
+unit		Tatar Heavy Horse Archers Bodyguards						exp 1 armour 0 weapon_lvl 0
 unit		Tatar Horse Archers				exp 0 armour 0 weapon_lvl 0
 unit		Tatar Horse Archers				exp 0 armour 0 weapon_lvl 0
 unit		Tribal Skirmishers				exp 0 armour 0 weapon_lvl 0
@@ -7822,7 +7822,7 @@ character	Tash-Timur Giray, named character, male, age 14, x 363, y 249
 traits		LoyaltyStarter 1 , Ethnic_Borjigin 1 , ReligionStarter 1 , GovernorInclination 1 , NaturalMilitarySkill 2 , House_Tatars_2_Giray_t 1 , EthnoDetermined 1
 ancillaries	House_Tatars_2_Giray
 army
-unit		Tatar Heavy Horse Archers						exp 1 armour 0 weapon_lvl 0
+unit		Tatar Heavy Horse Archers Bodyguards						exp 1 armour 0 weapon_lvl 0
 
 
 ;---------------------------------------------------------------------------------------------------------------
@@ -16366,7 +16366,8 @@ settlement
 ;---------------------------------------------------------------------------------------------------------------
 
 
-;;; Off map
+;;; Off map
+
 settlement castle
 {
 	level town
@@ -18248,7 +18249,7 @@ unit		Burg Crossbowmen				exp 0 armour 0 weapon_lvl 0
 character	Msciwuj Tarnowski, named character, male, age 34, x 194, y 317
 traits		Ethnic_Polish 1 , ReligionStarter 1 , LoyaltyStarter 1
 army
-unit		Bohemian Bodyguard				exp 0 armour 0 weapon_lvl 0
+unit		Polish Feudal Knights Bodyguards				exp 0 armour 0 weapon_lvl 0
 unit		Polish Lancers				exp 0 armour 0 weapon_lvl 0
 unit		Burg Halberdiers				exp 0 armour 0 weapon_lvl 0
 unit		Burg Spearmen				exp 0 armour 0 weapon_lvl 0
@@ -18259,7 +18260,7 @@ unit		Burg Crossbowmen				exp 0 armour 0 weapon_lvl 0
 character	Stanislaw Sandomierski, named character, male, age 32, x 198, y 316
 traits		Ethnic_Polish 1 , ReligionStarter 1 , LoyaltyStarter 1
 army
-unit		Bohemian Bodyguard				exp 0 armour 0 weapon_lvl 0
+unit		Polish Feudal Knights Bodyguards				exp 0 armour 0 weapon_lvl 0
 unit		Burg Halberdiers				exp 0 armour 0 weapon_lvl 0
 unit		Burg Spearmen					exp 0 armour 0 weapon_lvl 0
 unit		Burg Crossbowmen				exp 0 armour 0 weapon_lvl 0

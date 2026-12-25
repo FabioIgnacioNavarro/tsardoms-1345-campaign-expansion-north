@@ -693,7 +693,7 @@ battle_equip	gladius, chainmail shirt helmet and rectangular shield
 faction			poland
 dictionary		2
 strat_model		hun_captain
-battle_model	hun_captain
+battle_model	pol_captain
 battle_equip	gladius, chainmail shirt helmet and rectangular shield
 
 
