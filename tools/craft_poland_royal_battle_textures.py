@@ -147,6 +147,9 @@ def craft_pol_king_and_heir(syms: dict[str, Image.Image]):
     king = bk.copy()
     # Copy crimson cape from boh_heir (x=0..340, y=0..582) — exact same UV & gold braided trim!
     king.paste(bh.crop((0, 0, 340, 582)), (0, 0))
+    # Fix crown UV bug inherited from boh_king.texture (which had a face/hair pasted over the crown band)
+    # by restoring the clean golden crown band & arches from boh_heir.texture (identical to hun_king.texture)
+    king.paste(bh.crop((428, 796, 838, 1024)), (428, 796))
     # Stamp large regal Piast Eagle on the King's crimson cape
     king = stamp_emblem_modulated(king, syms["piast_eagle"], (174, 265), (210, 225), brightness=0.90, fold_strength=0.28)
 

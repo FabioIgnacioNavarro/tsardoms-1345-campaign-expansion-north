@@ -2,6 +2,13 @@
 
 Registro cronológico de cambios del submod para **Medieval II: Total War (`Tsardoms-3.0` / `M2EX`)**.
 
+## [2026-12-25] — Caparazón real de caballos polacos + biblioteca heráldica RGBA (21 símbolos)
+- **Caparazón real polaco (`poland_royal_barded_horse.texture`, `tools/craft_poland_royal_barded_horse.py`):**
+  - Creada textura propia `1024×1024` (DDS BGRA8 + mipmaps) en `data/unit_models/Mounts/Barded_Horse/textures/poland_royal_barded_horse.texture` y conectada a `6 poland` en `mount_royal_barded_horse` (`battle_models.modeldb`, `986/986` modelos válidos).
+  - 4 variantes heráldicas alineadas 1:1 con el UV de `bohemia_royal_barded_horse.texture`: (1) Casa Piast carmesí plisado con 4 Águilas Piast, (2) Casa Poraj carmesí/negro con rosa blanca de 5 pétalos transparente respetando correas y testeras, (3) Casa Niesobia rojo/oro acolchado, y (4) Casa Zadora azul con león escupiendo fuego.
+- **Biblioteca heráldica polaco-lituana (`assets/heraldry/poland/`, `tools/extract_poland_heraldry_library.py`):**
+  - Extraídos 21 componentes heráldicos independientes con fondo transparente (`RGBA`) en el repositorio (sin alterar los archivos del juego), incluyendo Águilas Piast, Cruz Jagellónica, Vytis, Topór, Lis, Sol de Podolia, Odrowąż, Niesobia, Zadora limpio, Columnas de Gediminas, Jastrzębiec, Łodzia, Wieniawa, Rawicz, Wąż, Ślepowron, Rosa Poraj y Grifo Gryf, junto a `_OVERVIEW_ALL_SYMBOLS.png`.
+
 ## [2026-12-24] — Rey, Heredero y General polacos en batalla + mejoras FoC 2.0
 - **Rey (`hun_king`) y Heredero (`eur_heir`) polacos (`tools/craft_poland_royal_battle_textures.py`):**
   - Añadidas entradas `6 poland` en `battle_models.modeldb` y monitores `ROYAL BATTLE MODELS` en `campaign_script.txt` (`change_battle_model poland leader hun_king` / `heir eur_heir`).
